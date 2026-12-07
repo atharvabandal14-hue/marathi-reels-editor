@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marathi Reels Editor</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff8e8;
+            color: #5b2600;
+            text-align: center;
+        }
+        header {
+            background: #a84300;
+            color: gold;
+            padding: 25px 10px;
+        }
+        h1 {
+            font-size: 28px;
+        }
+        .hero {
+            padding: 60px 15px;
+        }
+        .hero h2 {
+            color: #a84300;
+            font-size: 30px;
+        }
+        .hero p {
+            font-size: 18px;
+        }
+        button {
+            background: #d99a20;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        footer {
+            background: #a84300;
+            color: white;
+            padding: 20px;
+        }
+        .reel-card {
+            background: #fff8e8;
+            color: #5b2600;
+            border: 1px solid #E5E7EB;
+            border-radius: 17px;
+            margin: 16px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .reel-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+        .reel-card img:active {
+            border-color: #a84300;
+        }
+
+        /* Applies to ALL images on your webpage automatically */
+        img {
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            display: block;
+            margin: 0 auto 12px auto;
+            border-radius: 16px;
+            border: 3px solid #d49a2a;
+            box-shadow: 0 8px 20px rgba(139, 69, 19, 0.25);
+            transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        img:hover,
+        img:active {
+            transform: scale(1.04) translateY(-4px);
+            box-shadow: 0 12px 28px rgba(212, 154, 42, 0.45);
+            filter: brightness(1.05);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .watch-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #FFD700, #D4AF37, #B8860B);
+            color: #2b1d00;
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            margin: 10px 0;
+            font-weight: bold;
+            border: 1px solid #996515;
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.45);
+            transition: 0.3s ease;
+        }
+        .watch-btn:hover {
+            background: #a84300;
+            color: white;
+            transform: scale(1.05);
+        }
+        .about-title {
+            color: #7c3806;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 6px;
+            text-align: center;
+        }
+        .dual-img-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .dual-img-row img {
+            width: 48%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* Desktop & Desktop Mode Fix (keeps mobile view 100% unchanged) */
+        @media (min-width: 768px) {
+            body {
+                font-size: 20px;
+            }
+            header h1 {
+                font-size: 38px;
+            }
+            .hero {
+                max-width: 800px;
+                margin: 0 auto;
+            }
+            .hero h2 {
+                font-size: 36px;
+            }
+            .hero p {
+                font-size: 20px;
+                line-height: 1.6;
+            }
+            .reel-card {
+                max-width: 650px;
+                margin: 30px auto;
+                padding: 30px;
+            }
+            .reel-card h2 {
+                font-size: 32px;
+            }
+            .reel-card h3,
+            .reel-card h4 {
+                font-size: 26px;
+            }
+            .reel-card p {
+                font-size: 20px;
+                line-height: 1.6;
+            }
+            .dual-img-row img {
+                height: 360px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>॥ श्री स्वामी समर्थ ॥</h1>
+        <p>Marathi Reels Editor</p>
+    </header>
+
+    <section class="hero">
+        <h2>भक्ती • श्रद्धा • अध्यात्म</h2>
+        <p>Welcome to my devotional world!</p>
+        <p>मराठी भक्तीमय रील्सचा सुंदर प्रवास</p>
+        <h3 style="color: #c2590a; font-size: 18px; margin-top: 20px; margin-bottom: 6px; text-align: center;">आमच्याबद्दल (About Website)</h3>
+        <p class="website-about">
+            नमस्कार! <strong>Marathi Reels Editor</strong> मध्ये तुमचे स्वागत आहे. भक्ती, श्रद्धा आणि अध्यात्म यांचा सुंदर संगम साधणारे मराठी रील्स तयार करणे हा आमचा प्रयत्न आहे. येथे तुम्हाला श्री स्वामी समर्थ, गणपती बाप्पा, विठुराया आणि हनुमानाचे मन प्रसन्न करणारे भक्तीमय रील्स, आरती आणि सुविचार पाहायला मिळतील.
+        </p>
+
+        <button onclick="window.open('https://www.instagram.com/marathi_reels_editor__bhakti/', '_blank')">
+            Follow on Instagram
+        </button>
+    </section>
+
+    <section class="reels">
+        <div style="max-width:600px; margin:20px auto; background:#fff9eb; border-left:4px solid #c2590a; padding:14px 18px; border-radius:8px; text-align:center;">
+            <strong style="color:#c2590a;">🙏 आजचा भक्ती संदेश 🙏</strong>
+            <p style="margin:6px 0 0 0; color:#4a2e16; font-size:16px;">"भिऊ नकोस मी तुझ्या पाठीशी आहे" — श्री स्वामी समर्थ</p>
+        </div>
+
+        <h2>माझ्या भक्तीमय रील्स</h2>
+        <p>आमच्या भक्तीमय विश्वात आपले स्वागत आहे 🙏</p>
+
+        <div style="text-align:center; margin: 15px 0;">
+            <a href="#swami" style="background:#f3e5ab; color:#5c3a21; padding:6px 14px; border-radius:15px; text-decoration:none; margin:4px; display:inline-block; font-size:14px;">स्वामी समर्थ</a>
+            <a href="#ganpati" style="background:#f3e5ab; color:#5c3a21; padding:6px 14px; border-radius:15px; text-decoration:none; margin:4px; display:inline-block; font-size:14px;">गणपती बाप्पा</a>
+            <a href="#vitthal" style="background:#f3e5ab; color:#5c3a21; padding:6px 14px; border-radius:15px; text-decoration:none; margin:4px; display:inline-block; font-size:14px;">विठ्ठल</a>
+            <a href="#hanuman" style="background:#f3e5ab; color:#5c3a21; padding:6px 14px; border-radius:15px; text-decoration:none; margin:4px; display:inline-block; font-size:14px;">हनुमान</a>
+        </div>
+
+        <!-- श्री स्वामी समर्थ -->
+        <div id="swami" class="reel-card">
+            <h2>॥ श्री स्वामी समर्थ ॥</h2>
+            <img src="Swami.png" alt="Shri Swami Samarth">
+            <h3>श्री स्वामी समर्थ</h3>
+            <p>स्वामींचे सुंदर दर्शन</p>
+            <a href="https://www.instagram.com/reel/DTwVQ4_jF_T/" target="_blank" class="watch-btn">▶ Watch Reel</a>
+            <p class="section-desc">
+                अक्कलकोट निवासी श्री स्वामी समर्थांचे दिव्य दर्शन, प्रेरणादायी विचार आणि मनाला शांती देणारे भक्तीमय रील्स.
+            </p>
+            <p>🙏🙏 Shree swami samarth ❤️🙏🙏</p>
+            <p>स्वामी भक्ती रील्स</p>
+        </div>
+
+        <!-- गणपती बाप्पा -->
+        <div id="ganpati" class="reel-card">
+            <img src="Ganpati.png" alt="Ganpati Bappa Morya">
+            <h2>॥ गणपती बाप्पा मोरया ॥</h2>
+            <p>गणेश भक्ती रील्स</p>
+            <a href="https://www.instagram.com/reel/DTs2EFSjPed/?gwpx=amQxOXpwdzF0eHE0" target="_blank" class="watch-btn">▶ Watch Reel</a>
+            <p class="section-desc">
+                सुखकर्ता आणि दुःखहर्ता श्री गणरायाचे मंगलमय दर्शन, आरती आणि संकष्टी चतुर्थी विशेष भक्ती रील्स.
+            </p>
+        </div>
+
+        <!-- विठ्ठल -->
+        <div id="vitthal" class="reel-card">
+            <h2>॥ जय हरी विठ्ठल ॥</h2>
+            <div class="dual-img-row">
+                <img src="Vithumauli.png" alt="Vitthal 1">
+                <img src="Vithumauli.png" alt="Vitthal 2" onclick="if(!this.dataset.z){this.style.transform='scale(1.06)';this.style.zIndex='99';this.dataset.z='1'}else{document.getElementById('mediumImgView').src=this.src;document.getElementById('mediumImageModal').style.display='flex';this.style.transform='scale(1)';this.dataset.z=''}" style="cursor: pointer; position: relative;">
+            </div>
+            <h3>जय हरी विठ्ठल</h3>
+            <p>विठ्ठल भक्ती रील्स</p>
+            <a href="https://www.instagram.com/reel/DSSFhJBDAQZ/?dmpr=Z2xrZGl2eW81bHg=" target="_blank" class="watch-btn">▶ Watch Reel</a>
+            <p>पंढरपूरच्या पांडुरंगाचे विलोभनीय रूप, संतांचे अभंग आणि वारीची भक्ती अनुभवण्यासाठी खास विठ्ठल रील्स.</p>
+        </div>
+
+        <!-- हनुमान -->
+        <div id="hanuman" class="reel-card">
+            <h2>॥ जय श्री हनुमान ॥</h2>
+            <div class="dual-img-row">
+                <img src="Hanumanji.png" alt="Hanuman 1" onclick="if(!this.dataset.z){this.style.transform='scale(1.06)';this.style.zIndex='99';this.dataset.z='1'}else{document.getElementById('mediumImgView').src=this.src;document.getElementById('mediumImageModal').style.display='flex';this.style.transform='scale(1)';this.dataset.z=''}" style="cursor: pointer; position: relative;">
+                <img src="Hanumanji2.png" alt="Hanuman 2" onclick="if(!this.dataset.z){this.style.transform='scale(1.06)';this.style.zIndex='99';this.dataset.z='1'}else{document.getElementById('mediumImgView').src=this.src;document.getElementById('mediumImageModal').style.display='flex';this.style.transform='scale(1)';this.dataset.z=''}" style="cursor: pointer; position: relative;">
+            </div>
+            <p>हनुमान भक्ती रील्स</p>
+            <a href="https://www.instagram.com/reel/DUkwiiJDJA9/?gwpx=MTU3M2VjZXY0ZXU3dw==" target="_blank" class="watch-btn">▶ Watch Reel</a>
+            <p class="section-desc">
+                संकटमोचन वीर हनुमानाची भक्ती, ताकद आणि सकारात्मक ऊर्जा देणारे खास हनुमान भक्ती रील्स.
+            </p>
+        </div>
+
+        <!-- नवीन विषयांची ओळ -->
+        <p style="text-align: center; font-weight: bold; margin: 25px 15px;">आम्ही खाली दिलेल्या विषयांवरही खास भक्तीमय रील्स बनवतो 🙏</p>
+
+        <!-- छत्रपती शिवाजी महाराज -->
+        <div class="reel-card">
+            <h2>॥ जय जिजाऊ जय शिवराय ॥</h2>
+            <h3>छत्रपती शिवाजी महाराज</h3>
+            <p>शिवभक्ती रील्स</p>
+            <a href="https://www.instagram.com/reel/DU2sLJvjNdO/?lqvp=eWxsb24xeWJtNjQy" target="_blank" class="watch-btn">▶ Watch Reel</a>
+            <p>स्वराज्याचे संस्थापक छत्रपती शिवाजी महाराजांचे पराक्रम व शिवभक्ती रील्स.</p>
+        </div>
+
+        <!-- श्री दत्तगुरु -->
+        <div class="reel-card">
+            <h2>॥ दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा ॥</h2>
+            <h3>श्री दत्तगुरु</h3>
+            <p>दत्त भक्ती रील्स</p>
+            <a href="https://www.instagram.com/reel/DSKwP_1jCQe/?bqrl=cGpsNG5kcHh5OG02" target="_blank" class="watch-btn">▶ Watch Reel</a>
+            <p>श्री दत्त महाराजांचे पावन दर्शन आणि भक्तीमय रील्स.</p>
+        </div>
+
+        <!-- श्री शंकर महाराज -->
+        <div class="reel-card">
+            <h2>॥ श्री सद्गुरू शंकर महाराज की जय ॥</h2>
+            <h3>श्री शंकर महाराज</h3>
+            <p>शंकर महाराज भक्ती रील्स</p>
+            <a href="https://www.instagram.com/reel/Df2YOY8syiV/?gwpx=MTJuZGx3NXI1ZWliaw==" target="_blank" class="watch-btn">▶ Watch Reel</a>
+            <p>धनकवडी समाधी मंदिरातील श्री शंकर महाराजांचे दिव्य दर्शन व रील्स.</p>
+        </div>
+
+        <!-- महादेव -->
+        <div class="reel-card">
+            <h2>॥ हर हर महादेव ॥</h2>
+            <h3>महादेव</h3>
+            <p>शिवशंकर भक्ती रील्स</p>
+            <a href="https://www.instagram.com/reel/DcIa4gGs5X5/?bqrl=ejdndmR2Njliamxy" target="_blank" class="watch-btn">▶ Watch Reel</a>
+            <p>श्री शिवशंकराचे दिव्य दर्शन आणि भक्ती रील्स.</p>
+        </div>
+
+        <!-- तुळजाभवानी माता -->
+        <div class="reel-card">
+            <h2>॥ आई राजा उदो उदो ॥</h2>
+            <h3>तुळजाभवानी माता</h3>
+            <p>देवी भक्ती रील्स</p>
+            <a href="https://www.instagram.com/reel/DfcWmQDsgt8/?gwpx=eXN2amVjaWp6em05" target="_blank" class="watch-btn">▶ Watch Reels</a>
+            <p>देवी भक्ती आणि नवरात्री विशेष रील्स.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p><a href="#" style="color: gold; text-decoration:none; font-weight:bold;">⬆ वर जा (Back to Top)</a></p>
+        <p>© 2026 Marathi Reels Editor</p>
+        <p>जय श्री स्वामी समर्थ 🙏</p>
+    </footer>
+
+    <div id="mediumImageModal" onclick="this.style.display='none'" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.75); justify-content: center; align-items: center; z-index: 9999;">
+        <img id="mediumImgView" src="" style="width: 300px; max-width: 75%; max-height: 55vh; object-fit: contain; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,0.6);">
+    </div>
+
+</body>
+</html>
