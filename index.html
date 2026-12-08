@@ -210,10 +210,31 @@
              margin: 10px 0;
              border: 1px solid #d4af37;
              border-radius: 8px;
-           }
+          }
+          
+      .rating-stars {
+           display: flex;
+           flex-direction: row-reverse;
+           justify-content: center;
+       }
 
-          #feedback button {
-            background: #a84300;
+      .rating-stars input {
+           display: none;
+       }
+
+       .rating-stars label {
+           font-size: 40px;
+           color: #ccc;
+           cursor: pointer;
+       }
+
+      .rating-stars label:hover,
+      .rating-stars label:hover ~ label,
+      .rating-stars input:checked ~ label {
+          color: #ffc107;
+       }
+       #feedback button {
+            background: #ff9800;
             color: white;
             padding: 12px 25px;
             border: none;
@@ -391,13 +412,56 @@
         placeholder="Write your comment here..."
         required></textarea>
 
-        <textarea name="message"
-        placeholder="Write your feedback here..."
-        required></textarea>
+        
+<section id="feedback">
+  <h2>💬 Share Your Feedback</h2>
+  <p>🙏 How was your experience with our website?</p>
 
+  <form action="https://formsubmit.co/YOUR_EMAIL"
+        method="POST">
+
+    <input type="hidden" name="_subject"
+           value="New Website Feedback">
+
+    <input type="text" name="name"
+           placeholder="Your Name" required>
+
+    <p>⭐ Rate Our Website</p>
+
+    <div class="rating-stars">
+      <input type="radio" id="star5" name="rating"
+             value="5 Stars" required>
+      <label for="star5">★</label>
+
+      <input type="radio" id="star4" name="rating"
+             value="4 Stars">
+      <label for="star4">★</label>
+
+      <input type="radio" id="star3" name="rating"
+             value="3 Stars">
+      <label for="star3">★</label>
+
+      <input type="radio" id="star2" name="rating"
+             value="2 Stars">
+      <label for="star2">★</label>
+
+      <input type="radio" id="star1" name="rating"
+             value="1 Star">
+      <label for="star1">★</label>
+    </div>
+
+    <textarea name="message"
+       placeholder="Write your feedback here..."
+       required></textarea>
+
+    <button type="submit">Submit Feedback ❤️</button>
+  </form>
+</section>
+        
         <button type="submit">Submit Feedback</button>
     </form>
 </section>
+    
 
 </body>
 </html>
