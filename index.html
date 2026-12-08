@@ -496,18 +496,34 @@
         devotional reels, spirituality and positivity.
     </p>
     <p>Thank you for visiting ❤️</p>
-</section>
-    <footer>
-        <p><a href="#" style="color: gold; text-decoration:none; font-weight:bold;">⬆ वर जा (Back to Top)</a></p>
-        <p>© 2026 Marathi Reels Editor</p>
-        <p>जय श्री स्वामी समर्थ 🙏</p>
-    </footer>
-
-    <div id="mediumImageModal" onclick="this.style.display='none'" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.75); justify-content: center; align-items: center; z-index: 9999;">
-        <img id="mediumImgView" src="" style="width: 300px; max-width: 75%; max-height: 55vh; object-fit: contain; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,0.6);">
-    </div>  
+</section> 
     
-   <section id="feedback">
+<section id="share-website">
+    <h2>📲 Share Our Website</h2>
+    <p>Share our devotional website with your friends and family!</p>
+
+    <button onclick="shareWebsite()">
+        📤 Share Website
+    </button>
+</section>
+
+<script>
+function shareWebsite() {
+    if (navigator.share) {
+        navigator.share({
+            title: 'Marathi Reels Editor',
+            text: 'Visit our devotional website!',
+            url: 'https://atharvabandal14-hue.github.io/marathi-reels-editor/'
+        });
+    } else {
+        navigator.clipboard.writeText(
+            'https://atharvabandal14-hue.github.io/marathi-reels-editor/'
+        ).then(() => alert('Website link copied!'));
+    }
+}
+</script>
+
+    <section id="feedback">
     <h2>💬 Share Your Feedback</h2>
     <p>We would love to hear from you!</p>
 
@@ -538,7 +554,19 @@
         </div>
 
         <button type="submit">Submit Feedback</button>
-    </form> 
+    </form>  
+    </section>
+    <footer>
+        <p><a href="#" style="color: gold; text-decoration:none; font-weight:bold;">⬆ वर जा (Back to Top)</a></p>
+        <p>© 2026 Marathi Reels Editor</p>
+        <p>जय श्री स्वामी समर्थ 🙏</p>
+    </footer>
+
+    <div id="mediumImageModal" onclick="this.style.display='none'" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.75); justify-content: center; align-items: center; z-index: 9999;">
+        <img id="mediumImgView" src="" style="width: 300px; max-width: 75%; max-height: 55vh; object-fit: contain; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,0.6);">
+    </div>  
+    
+   
    
    </section>
         
