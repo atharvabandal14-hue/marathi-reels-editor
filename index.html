@@ -184,8 +184,35 @@
             .dual-img-row img {
                 height: 360px;
             }
-        }
-    </style>
+        } 
+      
+    
+#feedback {
+    background: #fff0d5;
+    padding: 30px 15px;
+    margin: 30px 10px;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+}
+
+#feedback input,
+#feedback textarea {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+}
+
+#feedback button {
+    background: #a84300;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+</style>
 </head>
 <body>
 
@@ -334,6 +361,25 @@
     <div id="mediumImageModal" onclick="this.style.display='none'" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.75); justify-content: center; align-items: center; z-index: 9999;">
         <img id="mediumImgView" src="" style="width: 300px; max-width: 75%; max-height: 55vh; object-fit: contain; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,0.6);">
     </div>
+    
+<section id="feedback">
+    <h2>💬 Share Your Feedback</h2>
+    <p>We would love to hear from you!</p>
+
+    <form action="https://formsubmit.co/YOUR_EMAIL" method="POST">
+        <input type="text" name="name"
+        placeholder="Your Name" required>
+
+        <input type="email" name="email"
+        placeholder="Your Email" required>
+
+        <textarea name="message"
+        placeholder="Write your feedback here..."
+        required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+</section>
 
 </body>
 </html>
