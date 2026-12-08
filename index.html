@@ -431,7 +431,30 @@
         </div>
 
         <button type="submit">Submit Feedback</button>
-    </form>
+    </form> 
+       <!-- Visitor Comments Section -->
+<section id="public-comments">
+  <h2>💬 Visitor Comments</h2>
+  <p>Share your thoughts with us! 🙏</p>
+
+  <h3>💬 Total Comments:
+    <span id="comment-count">0</span>
+  </h3>
+
+  <form id="comment-form">
+    <input type="text" id="visitor-name"
+      placeholder="Enter your name" required>
+
+    <textarea id="visitor-comment"
+      placeholder="Write your comment..." required></textarea>
+
+    <button type="submit">Submit Comment</button>
+  </form>
+
+  <h3>All Visitors' Comments</h3>
+  <div id="comments-list">
+    Loading comments...
+  </div>
    </section>
         
 </body>
