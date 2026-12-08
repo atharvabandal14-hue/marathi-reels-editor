@@ -300,6 +300,47 @@
     margin: 5px;
     text-decoration: none;
 }
+      
+/* Multiple page navigation */
+
+.main-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #fff3e0;
+    border-bottom: 2px solid #e0b878;
+}
+
+.main-navigation a {
+    color: #8b4513;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.main-navigation a:hover {
+    background: #8b4513;
+    color: white;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 600px) {
+    .main-navigation {
+        gap: 5px;
+    }
+
+    .main-navigation a {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
+
 
 </style>
 </head>
