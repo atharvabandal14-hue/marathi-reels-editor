@@ -804,8 +804,4 @@ nav.main-navigation a {
     justify-content: flex-start;
     text-align: left;
 }
-header {
-    background-color: #000000;
-    color: #ffd700;
-    padding: 25px 10px;
-}
+
