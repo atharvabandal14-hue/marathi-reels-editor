@@ -772,4 +772,13 @@ footer {
   padding: 15px;
   font-size: 14px;
 }
+/* Keep headings centered */
+h1, h2 {
+  text-align: center;
+}
 
+/* Make paragraphs left-aligned for easier reading */
+p {
+  text-align: left;
+  line-height: 1.6;
+}
