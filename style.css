@@ -823,26 +823,53 @@ footer {
 }
 
 
-
-.nav-links {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-  background-color: #f5ebd6;
-  padding: 12px;
-  border-radius: 12px;
-  margin: 12px auto;
-  max-width: 340px;
+/* Navigation Menu */
+.menu-container {
+    margin: 20px auto;
+    max-width: 900px;
+    padding: 10px;
 }
 
-.nav-links a {
-  background-color: #ffffff;
-  color: #854d0e;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-  padding: 8px 10px;
-  border-radius: 8px;
-  text-align: center;
-  border: 1px solid #e5d3b3;
+/* Navigation Links */
+.menu-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    background: #ffe0a3;
+    padding: 15px;
+    border-radius: 12px;
 }
+
+/* Individual Links */
+.menu-links a {
+    display: block;
+    background: #fff0ce;
+    color: #5b2600;
+    padding: 13px 20px;
+    text-decoration: none;
+    border: 1px solid #d99112;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.menu-links a:hover {
+    background: #a84300;
+    color: gold;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    .menu-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu-links a {
+        text-align: left;
+    }
+
+
+
