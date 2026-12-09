@@ -762,35 +762,6 @@ footer {
     font-size: 14px;
 
 
-xc
-/* Headings */
-.info-page h1,
-.info-page h2,
-.info-page h3,
-.terms-container h1,
-.terms-container h2,
-.contact-section h2 {
-    text-align: left;
-    color: #A84300;
-}
-
-/* Paragraphs */
-.info-page p,
-.terms-container p,
-.contact-section p {
-    text-align: left;
-}
-
-/* Bullet Points */
-.info-page ul,
-.info-page ol,
-.info-page li,
-.terms-container ul,
-.terms-container ol,
-.terms-container li {
-    text-align: left;
-}
-
 /* Navigation */
 .main-navigation,
 .info-nav {
@@ -869,4 +840,21 @@ nav a {
 nav {
     transition: all 0.3s ease;
 } 
+.page-content {
+    background-color: #fff8e8;
+    color: #5b2600;
+    text-align: left;
+    line-height: 1.8;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 10px;
+}
 
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-content p,
+.page-content ul,
+.page-content ol {
+    text-align: left;
+}
