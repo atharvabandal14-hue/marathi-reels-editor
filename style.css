@@ -781,7 +781,8 @@ footer {
     flex-wrap: wrap;
     gap: 20px;
     padding: 15px;
-    text-align: left;
+    text-align: left; 
+    backround colour: black;
 }
 
 .main-navigation a {
@@ -796,33 +797,37 @@ footer {
 } 
 
 nav.main-navigation a {
-    color: black;
+    color: black; 
+    backround-colour:black;
 } 
 .main-navigation {
     justify-content: flex-start;
     text-align: left;
 } 
+/* Header Styling */
+
 header {
-    background-color: #FFE5A0;
-    color: gold;
+    background-color: #FAF5E4;
+    color: #3D2106;
     padding: 25px 10px;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-   
-
 }
+
 header h1 {
     text-align: center;
-    margin: 0 0 15px 0;;
-    width: 100%; 
+    margin: 0 0 15px 0;
+    width: 100%;
     font-size: 28px;
+    color: #3D2106;
 }
 
 header h2 {
+    text-align: center;
     margin: 0;
     font-size: 23px;
-    color: #FFE5A0;
-
-
+    color: #3D2106;
+}
