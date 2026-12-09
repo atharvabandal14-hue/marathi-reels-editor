@@ -779,7 +779,7 @@ footer {
     align-items: center;
     gap: 15px;
     padding: 15px;
-    background-color: black;
+    background-color: #FBF2DC;
 }
 
 .main-navigation a {
@@ -790,7 +790,7 @@ footer {
 }
 
 .main-navigation a:hover {
-    background-color: #a84300;
+    background-color: #FBF2DC;
     color: white;
     border-radius: 5px;
 
