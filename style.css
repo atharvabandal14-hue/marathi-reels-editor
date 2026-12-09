@@ -820,23 +820,82 @@ header h2 {
     font-size: 23px;
     color: #FFF2CC;
 }  
-.navbar {
-  text-align: left;
-  background-color: #f5deb3;   /* Light warm gold/cream background */
-  padding: 12px 16px;
-  border-bottom: 2px solid #d97706; /* Subtle saffron bottom border */
+
+body {
+    background-color: #fdf6e3;
+    color: #3e2723;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
 }
 
-.navbar a {
-  color: #7c2d12;              /* Deep brown-saffron text */
-  text-decoration: none;
-  margin-right: 16px;
-  font-weight: bold;
-  display: inline-block;
-  padding: 4px 0;
+/* Header & Navigation */
+header {
+    background-color: #3e2723;
+    color: #fdf6e3;
+    padding: 16px 20px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
-.navbar a:hover {
-  color: #d97706;
-  text-decoration: underline;
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+    color: #ffcc80;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fdf6e3;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #ffcc80;
+}
+
+/* Disclaimer Content */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #3e2723;
+    margin-top: 28px;
+}
+
+.page-title {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+a.email-link {
+    color: #b71c1c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    border-top: 1px solid #d7ccc8;
+    font-size: 14px;
 }
