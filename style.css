@@ -851,36 +851,17 @@ header h2 {
     color: #5B2600;
 }
 
+/* If using standard text alignment */
+nav {
+  text-align: left;
+  padding: 15px 20px;
+}
 
+/* OR if your nav uses display: flex */
+nav {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 15px 20px;
+}
  
-/* Left Align Information in All Navigation Pages */
-
-.page-content,
-.about-section,
-.contact-section,
-.privacy-section,
-.disclaimer-section,
-.terms-section {
-    text-align: left;
-    line-height: 1.8;
-}
-
-/* Left Align Headings and Paragraphs */
-
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.page-content p,
-.page-content ul,
-.page-content ol,
-.about-section h1,
-.about-section h2,
-.about-section p,
-.contact-section h1,
-.contact-section h2,
-.contact-section p,
-.privacy-section p,
-.disclaimer-section p,
-.terms-section p {
-    text-align: left;
-}
