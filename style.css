@@ -876,4 +876,19 @@ nav {
   flex-wrap: wrap;                /* Wraps neatly on mobile screens */
   gap: 8px;
   border-radius: 8px;
- }
+ } 
+/* Keep headings and footer centered */
+h1, h2, footer {
+  text-align: center;
+}
+
+/* Left-align paragraphs and lists */
+p, ul {
+  text-align: left;
+}
+
+/* Keep the bullet list block nicely positioned */
+ul {
+  display: inline-block; /* Or use max-width with margin: 0 auto; */
+  text-align: left;
+}
