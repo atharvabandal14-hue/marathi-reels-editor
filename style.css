@@ -820,78 +820,23 @@ header h2 {
     font-size: 23px;
     color: #FFF2CC;
 }  
-
-/* Navigation Background - Soft Cream */
-
-.top-nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-    padding: 12px;
-    background: #FFF8E8;
-}
-
-/* Navigation Links */
-
-.top-nav a {
-    text-decoration: none;
-    color: #754421;
-    font-weight: bold;
-    font-size: 14px;
-    background: #FFF1DC;
-    padding: 10px 14px;
-    border-radius: 8px;
-}
-
-/* Hover Effect */
-
-.top-nav a:hover {
-    background: #F5DFBF;
-    color: #5B2600;
-}
-
-/* If using standard text alignment */
-nav {
+.navbar {
   text-align: left;
-  padding: 15px 20px;
+  background-color: #f5deb3;   /* Light warm gold/cream background */
+  padding: 12px 16px;
+  border-bottom: 2px solid #d97706; /* Subtle saffron bottom border */
 }
 
-/* OR if your nav uses display: flex */
-nav {
-  display: flex;
-  justify-content: flex-start;
-  gap: 15px;
-  padding: 15px 20px;
-}
-.about-section {
-  text-align: left;
+.navbar a {
+  color: #7c2d12;              /* Deep brown-saffron text */
+  text-decoration: none;
+  margin-right: 16px;
+  font-weight: bold;
+  display: inline-block;
+  padding: 4px 0;
 }
 
- .navbar {
-  background-color: #d36b00;
-  padding: 12px 15px;
-  display: flex;
-  justify-content: space-between; /* Spreads links across the bar */
-  flex-wrap: wrap;                /* Wraps neatly on mobile screens */
-  gap: 8px;
-  border-radius: 8px;
- } 
-/* Keep headings and footer centered */
-h1, h2, footer {
-  text-align: center;
-}
-
-/* Left-align paragraphs and lists */
-p, ul {
-  text-align: left;
-}
-
-/* Keep the bullet list block nicely positioned */
-ul {
-  display: inline-block; /* Or use max-width with margin: 0 auto; */
-  text-align: left;
-}
-.nav-links {
-  text-align: left;
+.navbar a:hover {
+  color: #d97706;
+  text-decoration: underline;
 }
