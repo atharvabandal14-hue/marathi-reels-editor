@@ -762,51 +762,62 @@ footer {
     font-size: 14px;
 
 
-/* Navigation */
-.main-navigation,
-.info-nav {
-    display: block;
-    background: #3b2116;
+/* Background for all information pages */
+
+body {
+    background-color: #fff8e8;
+}
+
+.page-content {
+    background-color: #fff0ce;
+    color: #5b2600;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 1000px;
+    border-radius: 12px;
+    text-align: left !important;
+    line-height: 1.8;
+    box-sizing: border-box;
+}
+
+/* Headings */
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+    text-align: left !important;
+    color: #a84300;
+}
+
+/* Paragraphs */
+.page-content p,
+.page-content ul,
+.page-content ol {
+    text-align: left !important;
+}
+/* Navigation Bar */
+.main-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: #000000;
+}
+
+.main-navigation a {
+    color: #ffcc66;
+    text-decoration: none;
+    font-weight: bold;
     padding: 10px 15px;
 }
 
-/* Menu Button */
-.menu-btn {
-    display: block;
-    background: #A84300;
-    color: #FFD700;
-    border: none;
-    padding: 10px 16px;
-    font-size: 25px;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-/* Navigation Links */
-.main-navigation a,
-.info-nav a {
-    display: block;
-    background: #4a2818;
-    color: #FFD700;
-    text-align: left;
-    text-decoration: none;
-    padding: 13px 16px;
-    border-bottom: 1px solid #704326;
-    font-weight: bold;
-}
-
-/* Hide Menu */
-.main-navigation,
-.info-nav {
-    position: relative;
-}
-
-/* Hover */
-.main-navigation a:hover,
-.info-nav a:hover {
-    background: #A84300;
+.main-navigation a:hover {
+    background-color: #a84300;
     color: white;
-} 
+    border-radius: 5px;
+}
+
 .page-content {
     text-align: left;
     padding: 20px;
@@ -848,10 +859,7 @@ footer {
     transition: 0.3s;
 }
 
-.main-navigation a:hover {
-    background: #a84300;
-    color: gold;
-}
+
 
 /* Menu Button */
 .menu-btn {
