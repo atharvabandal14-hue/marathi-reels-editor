@@ -892,3 +892,6 @@ ul {
   display: inline-block; /* Or use max-width with margin: 0 auto; */
   text-align: left;
 }
+.nav-links {
+  text-align: left;
+}
