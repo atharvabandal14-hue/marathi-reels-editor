@@ -821,76 +821,6 @@ header h2 {
     color: #FFF2CC;
 }  
 
-body {
-    background-color: #fdf6e3;
-    color: #3e2723;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin: 0;
-    padding: 0;
-    line-height: 1.6;
-}
-
-/* Header & Navigation */
-header {
-    background-color: #3e2723;
-    color: #fdf6e3;
-    padding: 16px 20px;
-    text-align: center;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-}
-
-header h1 {
-    margin: 0;
-    font-size: 24px;
-    letter-spacing: 0.5px;
-    color: #ffcc80;
-}
-
-nav {
-    margin-top: 10px;
-}
-
-nav a {
-    color: #fdf6e3;
-    text-decoration: none;
-    margin: 0 12px;
-    font-size: 15px;
-    font-weight: 500;
-    transition: color 0.2s;
-}
-
-nav a:hover {
-    color: #ffcc80;
-}
-
-/* Disclaimer Content */
-.container {
-    max-width: 800px;
-    margin: 30px auto;
-    padding: 0 20px;
-}
-
-h2 {
-    text-align: center;
-    color: #3e2723;
-    margin-top: 28px;
-}
-
-.page-title {
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-p {
-    font-size: 16px;
-    margin-bottom: 16px;
-}
-
-a.email-link {
-    color: #b71c1c;
-    font-weight: bold;
-    text-decoration: none;
-}
 
 footer {
     text-align: center;
@@ -899,7 +829,52 @@ footer {
     border-top: 1px solid #d7ccc8;
     font-size: 14px;
 } 
-header { 
-text-align: left; 
-backround: #FFF8E8;
-colour: golden;
+
+/* All Navigation Pages - Left Alignment */
+
+main,
+main section,
+.page-content,
+.website-about,
+.contact-section,
+.privacy-section,
+.disclaimer-section,
+.terms-section {
+    text-align: left ;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+main h1,
+main h2,
+main h3,
+main p,
+main ul,
+main ol,
+main li,
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-content p,
+.page-content li {
+    text-align: left;
+}
+
+main ul,
+main ol {
+    padding-left: 25px;
+}
+body {
+    background-color: #FFF8E8 !important;
+    color: #5B2600;
+}
+
+.hero {
+    background-color: #FFF8E8;
+    color: #5B2600;
+}
+
+.home-content {
+    background-color: #FFF8E8;
+    color: #5B2600;
+}
