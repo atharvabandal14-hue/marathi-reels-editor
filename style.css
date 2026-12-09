@@ -877,4 +877,100 @@ body {
 .home-content {
     background-color: #FFF8E8;
     color: #5B2600;
+} 
+
+/* Cream Home Page */
+body {
+    background-color: #FFF8E8;
+}
+
+/* Navigation Background */
+nav {
+    background-color: #5B2600;
+    padding: 12px;
+}
+
+/* Individual Navigation Links */
+nav a {
+    display: block;
+    background-color: #A84300;
+    color: #FFD700;
+    text-align: left;
+    text-decoration: none;
+    padding: 14px 20px;
+    margin: 7px 0;
+    border-radius: 6px;
+}
+
+/* Hover Effect */
+nav a:hover {
+    background-color: #713000;
+    color: white;
+}
+/* ALL NAVIGATION PAGES - LEFT ALIGNMENT */
+
+.page-content,
+.website-about,
+.contact-section,
+.privacy-section,
+.disclaimer-section,
+.terms-section {
+    text-align: left !important;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* All Headings */
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.website-about h1,
+.website-about h2,
+.website-about h3,
+.contact-section h1,
+.contact-section h2,
+.privacy-section h1,
+.disclaimer-section h1,
+.terms-section h1 {
+    text-align: left !important;
+}
+
+/* All Paragraphs */
+.page-content p,
+.website-about p,
+.contact-section p,
+.privacy-section p,
+.disclaimer-section p,
+.terms-section p {
+    text-align: left !important;
+}
+
+/* All Points and Lists */
+.page-content ul,
+.page-content ol,
+.page-content li,
+.website-about ul,
+.website-about li {
+    text-align: left !important;
+}
+
+/* Navigation Link Text */
+nav a {
+    text-align: left !important;
+}
+
+/* Cream Background */
+body {
+    background-color: #FFF8E8;
+}
+
+/* Navigation Link Background */
+nav a {
+    display: block;
+    background-color: #A84300;
+    color: #FFD700;
+    padding: 14px 20px;
+    margin: 7px 0;
+    text-decoration: none;
+    border-radius: 6px;
 }
