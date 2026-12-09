@@ -31,7 +31,7 @@
 </head> 
     
 <body> 
- 
+ <nav>
     <div class="nav-links" id="navLinks">
 
         <a href="index.html">Home</a>
@@ -109,7 +109,7 @@
             <h2>॥ जय हरी विठ्ठल ॥</h2>
             <div class="dual-img-row">
                 <img src="Vithumauli.png" alt="Vitthal 1">
-                <img src="Vithumauliru.png" alt="Vitthal 2" onclick="if(!this.dataset.z){this.style.transform='scale(1.06)';this.style.zIndex='99';this.dataset.z='1'}else{document.getElementById('mediumImgView').src=this.src;document.getElementById('mediumImageModal').style.display='flex';this.style.transform='scale(1)';this.dataset.z=''}" style="cursor: pointer; position: relative;">
+                <img src="Vithumauliru.png" alt="Vitthal 2" onclick="document.getElementById('mediumImgView').src=this.src; document.getElementById('mediumImageModal').style.display='flex';" style="cursor: pointer;">
             </div>
             <h3>जय हरी विठ्ठल</h3>
             <p>विठ्ठल भक्ती रील्स</p>
@@ -121,9 +121,12 @@
         <div id="hanuman" class="reel-card">
             <h2>॥ जय श्री हनुमान ॥</h2>
             <div class="dual-img-row">
-                <img src="Hanumanji.png" alt="Hanuman 1" onclick="if(!this.dataset.z){this.style.transform='scale(1.06)';this.style.zIndex='99';this.dataset.z='1'}else{document.getElementById('mediumImgView').src=this.src;document.getElementById('mediumImageModal').style.display='flex';this.style.transform='scale(1)';this.dataset.z=''}" style="cursor: pointer; position: relative;">
-                <img src="Hanumanji2.png" alt="Hanuman 2" onclick="if(!this.dataset.z){this.style.transform='scale(1.06)';this.style.zIndex='99';this.dataset.z='1'}else{document.getElementById('mediumImgView').src=this.src;document.getElementById('mediumImageModal').style.display='flex';this.style.transform='scale(1)';this.dataset.z=''}" style="cursor: pointer; position: relative;">
-            </div>
+                <img src="Hanumanji.png" alt="Hanuman 1"
+             onclick="document.getElementById('mediumImgView').src=this.src; document.getElementById('mediumImageModal').style.display='flex';"
+            style="cursor: pointer;"> 
+             <img src="Hanumanji2.png" alt="Hanuman 2"
+            onclick="document.getElementById('mediumImgView').src=this.src; document.getElementById('mediumImageModal').style.display='flex';"
+            style="cursor: pointer;">
             <p>हनुमान भक्ती रील्स</p>
             <a href="https://www.instagram.com/reel/DUkwiiJDJA9/?gwpx=MTU3M2VjZXY0ZXU3dw==" target="_blank" class="watch-btn">▶ Watch Reel</a>
             <p class="section-desc">
@@ -258,11 +261,7 @@ function shareWebsite() {
         <img id="mediumImgView" src="" style="width: 300px; max-width: 75%; max-height: 55vh; object-fit: contain; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,0.6);">
     </div>  
    </section>
-    <script>
-
-    document.body.classList.add(view + "-view");
-
-    </script> 
+    
 
 </body>
 </html>
