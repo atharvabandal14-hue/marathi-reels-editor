@@ -858,3 +858,22 @@ nav {
 .page-content ol {
     text-align: left;
 }
+/* Background for all 6 navigation links */
+.main-navigation a,
+.info-nav a {
+    display: block;
+    background-color: #3b2116;
+    color: white;
+    padding: 12px 18px;
+    margin: 8px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    text-align: left;
+}
+
+/* Hover effect */
+.main-navigation a:hover,
+.info-nav a:hover {
+    background-color: #A84300;
+    color: gold;
+}
