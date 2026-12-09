@@ -801,5 +801,16 @@ nav.main-navigation a {
 .main-navigation {
     justify-content: flex-start;
     text-align: left;
+} 
+header {
+    background-color: black;
+    color: gold;
+    padding: 25px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
 }
 
