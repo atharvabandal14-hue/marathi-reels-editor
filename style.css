@@ -1,0 +1,460 @@
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff8e8;
+            color: #5b2600;
+            text-align: center;
+        }
+        header {
+            background: #a84300;
+            color: gold;
+            padding: 25px 10px;
+        }
+        h1 {
+            font-size: 28px;
+        }
+        .hero {
+            padding: 60px 15px;
+        }
+        .hero h2 {
+            color: #a84300;
+            font-size: 30px;
+        }
+        .hero p {
+            font-size: 18px;
+        }
+        button {
+            background: #d99a20;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        footer {
+            background: #a84300;
+            color: white;
+            padding: 20px;
+        }
+        .reel-card {
+            background: #fff8e8;
+            color: #5b2600;
+            border: 1px solid #E5E7EB;
+            border-radius: 17px;
+            margin: 16px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .reel-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+        .reel-card img:active {
+            border-color: #a84300;
+        }
+
+        /* Applies to ALL images on your webpage automatically */
+        img {
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            display: block;
+            margin: 0 auto 12px auto;
+            border-radius: 16px;
+            border: 3px solid #d49a2a;
+            box-shadow: 0 8px 20px rgba(139, 69, 19, 0.25);
+            transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        img:hover,
+        img:active {
+            transform: scale(1.04) translateY(-4px);
+            box-shadow: 0 12px 28px rgba(212, 154, 42, 0.45);
+            filter: brightness(1.05);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .watch-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #FFD700, #D4AF37, #B8860B);
+            color: #2b1d00;
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            margin: 10px 0;
+            font-weight: bold;
+            border: 1px solid #996515;
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.45);
+            transition: 0.3s ease;
+        }
+        .watch-btn:hover {
+            background: #a84300;
+            color: white;
+            transform: scale(1.05);
+        }
+        .about-title {
+            color: #7c3806;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 6px;
+            text-align: center;
+        }
+        .dual-img-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .dual-img-row img {
+            width: 48%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* Desktop & Desktop Mode Fix (keeps mobile view 100% unchanged) */
+       @media (min-width: 768px) {
+            body {
+                font-size: 20px;
+            }
+            header h1 {
+                font-size: 38px;
+            }
+            .hero {
+                max-width: 800px;
+                margin: 0 auto;
+            }
+            .hero h2 {
+                font-size: 36px;
+            }
+            .hero p {
+                font-size: 20px;
+                line-height: 1.6;
+            }
+            .reel-card {
+                max-width: 650px;
+                margin: 30px auto;
+                padding: 30px;
+            }
+            .reel-card h2 {
+                font-size: 32px;
+            }
+            .reel-card h3,
+            .reel-card h4 {
+                font-size: 26px;
+            }
+            .reel-card p {
+                font-size: 20px;
+                line-height: 1.6;
+            }
+            .dual-img-row img {
+                height: 360px;
+            }
+        }   
+           #feedback {
+              background: #fff0d5;
+              padding: 30px 15px;
+              margin: 30px 10px;
+              border: 2px solid #d4af37;
+              border-radius: 15px; 
+          }
+  
+          #feedback input,
+          #feedback textarea {
+             width: 90%;
+             padding: 12px;
+             margin: 10px 0;
+             border: 1px solid #d4af37;
+             border-radius: 8px;
+          }
+          
+      .rating-stars {
+           display: flex;
+           flex-direction: row-reverse;
+           justify-content: center;
+       }
+
+      .rating-stars input {
+           display: none;
+       }
+
+       .rating-stars label {
+           font-size: 40px;
+           color: #ccc;
+           cursor: pointer;
+       }
+
+      .rating-stars label:hover,
+      .rating-stars label:hover ~ label,
+      .rating-stars input:checked ~ label {
+          color: #ffc107;
+       }
+       #feedback button {
+            background: #ff9800;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+           } 
+      
+/* Website information pages */
+
+.info-page {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    line-height: 1.8;
+    color: #333;
+    background: #fff;
+    border-radius: 12px;
+}
+
+.info-page h1 {
+    color: #8b4513;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.info-page h2 {
+    color: #a0522d;
+    margin-top: 25px;
+}
+
+.info-page p {
+    margin-bottom: 15px;
+}
+
+.info-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px 10px;
+    background: #fff3e0;
+}
+
+.info-nav a {
+    color: #8b4513;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.info-nav a:hover {
+    text-decoration: underline;
+}
+
+.info-footer {
+    text-align: center;
+    padding: 20px;
+    background: #fff3e0;
+    margin-top: 30px;
+}
+
+.info-footer a {
+    color: #8b4513;
+    margin: 5px;
+    text-decoration: none;
+}
+      
+/* Multiple page navigation */
+
+.main-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #fff3e0;
+    border-bottom: 2px solid #e0b878;
+}
+
+.main-navigation a {
+    color: #8b4513;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.main-navigation a:hover {
+    background: #8b4513;
+    color: white;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 600px) {
+    .main-navigation {
+        gap: 5px;
+    }
+
+    .main-navigation a {
+        font-size: 13px;
+        padding: 8px;
+    }
+      } 
+     
+/* God Navigation */
+
+  .god-navigation {
+       display: flex;
+       flex-wrap: nowrap;
+       overflow-x: auto;
+       gap: 12px;
+       padding: 15px;
+       background: #fff8e7;
+       border-bottom: 2px solid #e0b878;       
+}
+
+
+  .god-navigation a {
+        flex: 0 0 auto;
+        text-decoration: none;
+        color: #8b4513;
+        font-weight: bold;
+        padding: 10px 15px;
+        background: white;
+        border: 1px solid #e0b878;
+        border-radius: 20px;
+        white-space: nowrap;
+}
+.swami-image {
+    width: 220px;
+    max-width: 85%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 15px;
+    border: 3px solid #d4af37;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+} 
+.watch-reel {
+    display: inline-block;
+    background: linear-gradient(135deg, #ffd700, #daa520);
+    color: #5c3200;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    border: 2px solid #b8860b;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.watch-reel:hover {
+    background: #e6ac00;
+    transform: scale(1.05);
+}
+
+/* =========================
+   RESPONSIVE DESKTOP VIEW
+========================= */
+
+@media (min-width: 768px) {
+
+    body {
+        font-size: 18px;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 30px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 30px;
+        margin: 25px auto;
+    }
+
+    .swami-image {
+        width: 350px;
+        max-width: 100%;
+    }
+
+    .god-navigation {
+        justify-content: center;
+        flex-wrap: wrap;
+        overflow-x: visible;
+    }
+}
+
+
+/* =========================
+   RESPONSIVE MOBILE VIEW
+========================= */
+
+@media (max-width: 767px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    .swami-image {
+        width: 220px;
+        max-width: 85%;
+    }
+
+    .god-navigation {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .watch-reel {
+        font-size: 15px;
+        padding: 10px 18px;
+    }
+} 
+     /* View Options */
+
+   .view-options {
+        text-align: center;
+        padding: 15px;
+        background: #fff3e0;
+}
+
+    .view-options button {
+         padding: 10px 15px;
+         margin: 5px;
+         border: 1px solid #d4af37;
+         border-radius: 20px;
+         background: #fff;
+         color: #8b4513;
+         font-weight: bold;
+         cursor: pointer;
+}
