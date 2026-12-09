@@ -858,22 +858,25 @@ nav {
 .page-content ol {
     text-align: left;
 }
-/* Background for all 6 navigation links */
-.main-navigation a,
-.info-nav a {
-    display: block;
-    background-color: #3b2116;
-    color: white;
-    padding: 12px 18px;
-    margin: 8px 0;
-    border-radius: 6px;
-    text-decoration: none;
-    text-align: left;
+.nav-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  background-color: #f5ebd6;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 12px auto;
+  max-width: 340px;
 }
 
-/* Hover effect */
-.main-navigation a:hover,
-.info-nav a:hover {
-    background-color: #A84300;
-    color: gold;
+.nav-links a {
+  background-color: #ffffff;
+  color: #854d0e;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #e5d3b3;
 }
