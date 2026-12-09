@@ -523,3 +523,112 @@
     background: #ffe0a3;
 }
 
+/* Contact Us Page */
+
+.contact-section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px 20px;
+    background: #fff8e8;
+    color: #5b2600;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(91, 38, 0, 0.12);
+}
+
+.contact-section h2 {
+    color: #a84300;
+    font-size: 23px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.contact-section a {
+    color: #a84300;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-section a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Form */
+
+.contact-section form {
+    max-width: 550px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.contact-section label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 8px;
+    color: #5b2600;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d6b58a;
+    border-radius: 7px;
+    background: white;
+    color: #5b2600;
+    font-size: 16px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.contact-section input:focus,
+.contact-section textarea:focus {
+    outline: none;
+    border-color: #a84300;
+    box-shadow: 0 0 5px rgba(168, 67, 0, 0.3);
+}
+
+.contact-section textarea {
+    resize: vertical;
+}
+
+.contact-section button {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background: #a84300;
+    color: gold;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-section button:hover {
+    background: #7d3100;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .contact-section {
+        margin: 15px 10px;
+        padding: 20px 15px;
+    }
+
+    .contact-section h2 {
+        font-size: 20px;
+    }
+
+    .contact-section p {
+        font-size: 15px;
+    }
+}
