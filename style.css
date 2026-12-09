@@ -496,3 +496,30 @@
     background: #ca6b16;
 }
 
+.devotional-navigation {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 12px;
+    padding: 15px;
+    background: #fff8e7;
+    border-bottom: 2px solid #e0b878;
+    scrollbar-width: thin;
+}
+
+.devotional-navigation a {
+    flex: 0 0 auto;
+    text-decoration: none;
+    color: #8b4513;
+    font-weight: bold;
+    padding: 10px 15px;
+    background: white;
+    border: 1px solid #e0b878;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.devotional-navigation a:hover {
+    background: #ffe0a3;
+}
+
