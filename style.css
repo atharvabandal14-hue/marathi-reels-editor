@@ -937,4 +937,45 @@ header h2 {
         padding: 15px;
         text-align: left;
     }
+} 
+/* Navigation Links - Center Alignment */
+.main-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+/* All Website Pages - Left Alignment */
+.page-content {
+    text-align: left;
+    line-height: 1.8;
+    padding: 20px;
+}
+
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-content p,
+.page-content ul,
+.page-content ol {
+    text-align: left;
+}
+
+/* About Us */
+.website-about {
+    text-align: left;
+    line-height: 1.8;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    .page-content {
+        padding: 15px;
+    }
+
+    .main-navigation {
+        justify-content: center;
+    }
 }
