@@ -471,6 +471,24 @@
         font-size: 15px;
         padding: 10px 18px;
     }
+} 
+     /* View Options */
+
+   .view-options {
+        text-align: center;
+        padding: 15px;
+        background: #fff3e0;
+}
+
+    .view-options button {
+         padding: 10px 15px;
+         margin: 5px;
+         border: 1px solid #d4af37;
+         border-radius: 20px;
+         background: #fff;
+         color: #8b4513;
+         font-weight: bold;
+         cursor: pointer;
 }
 </style>
 </head>
@@ -482,7 +500,8 @@
     <a href="privacy-policy.html">Privacy Policy</a>
     <a href="disclaimer.html">Disclaimer</a>
     <a href="terms.html">Terms & Conditions</a>
-</nav>
+</nav> 
+    
     <header>
         <h1>॥ श्री स्वामी समर्थ ॥</h1>
         <p>Marathi Reels Editor</p> 
@@ -494,7 +513,15 @@
     <a href="swami-samarth.html">श्री स्वामी समर्थ</a>
     <a href="hanuman.html">हनुमानजी</a>
     <a href="vithumauli.html">विठ्ठल माऊली</a>
-</nav>
+</nav> 
+    <div class="view-options">
+    <button onclick="setView('mobile')"> 
+        📱 Mobile View 
+    </button>
+    <button onclick="setView('desktop')"> 
+        💻 Desktop View 
+    </button>
+    </div> 
     <section class="hero">
         <h2>भक्ती • श्रद्धा • अध्यात्म</h2>
         <p>Welcome to my devotional world!</p>
@@ -707,6 +734,16 @@ function shareWebsite() {
    
    
    </section>
-        
+    <script>
+function setView(view) {
+    document.body.classList.remove(
+        "mobile-view",
+        "desktop-view"
+    );
+
+    document.body.classList.add(view + "-view");
+}
+    </script>
+    
 </body>
 </html>
