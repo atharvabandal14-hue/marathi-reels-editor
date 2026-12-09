@@ -898,4 +898,37 @@ footer {
     padding: 20px;
     border-top: 1px solid #d7ccc8;
     font-size: 14px;
+} 
+/* Shared background for both navigation and title */
+.site-header {
+  background-color: #3b2618; /* Dark brown background */
+  color: #ffffff;
+  padding: 15px 20px;
+}
+
+/* Navigation links styling */
+.navbar {
+  margin-bottom: 15px;
+  text-align: left; /* Change to 'center' if you still want links centered */
+}
+
+.navbar a {
+  color: #f5e6cc; /* Light cream color so links are readable on dark brown */
+  text-decoration: none;
+  margin-right: 15px;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Left-align the header title text */
+.header-content {
+  text-align: left;
+}
+
+.header-content h2,
+.header-content h1 {
+  margin: 5px 0;
 }
