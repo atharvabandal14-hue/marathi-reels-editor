@@ -760,90 +760,9 @@ footer {
     padding: 20px;
     border-top: 1px solid #d7ccc8;
     font-size: 14px;
-} 
-.main-navigation a,
-.info-nav a {
-    display: block;
-    background: #4a2818;
-    color: #FFD700;
-    text-align: left;
-    text-decoration: none;
-    padding: 13px 16px;
-    border-bottom: 1px solid #704326;
-    font-weight: bold;
-}
 
-/* Hide Menu */
-.main-navigation,
-.info-nav {
-    position: relative;
-}
 
-/* Hover */
-.main-navigation a:hover,
-.info-nav a:hover {
-    background: #A84300;
-    color: white;
-}
-
-/* ALL NAVIGATION PAGES - LEFT ALIGNMENT */
-
-.page-content,
-.website-about,
-.contact-section,
-.privacy-section,
-.disclaimer-section,
-.terms-section {
-    text-align: left;
-    padding: 20px;
-    line-height: 1.8;
-}
-
-/* All Headings */
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.website-about h1,
-.website-about h2,
-.website-about h3,
-.contact-section h1,
-.contact-section h2,
-.privacy-section h1,
-.disclaimer-section h1,
-.terms-section h1 {
-    text-align: left;
-}
-
-/* All Paragraphs */
-.page-content p,
-.website-about p,
-.contact-section p,
-.privacy-section p,
-.disclaimer-section p,
-.terms-section p {
-    text-align: left;
-}
-
-/* All Points and Lists */
-.page-content ul,
-.page-content ol,
-.page-content li,
-.website-about ul,
-.website-about li {
-    text-align: left;
-}
-
-/* Navigation Link Text */
-nav a {
-    text-align: left;
-}
-
-/* Cream Background */
-body {
-    background-color: #FFF8E8;
-}
-
-/
+xc
 /* Headings */
 .info-page h1,
 .info-page h2,
@@ -917,29 +836,20 @@ body {
     background: #A84300;
     color: white;
 } 
-/* Left Align All Page Information */
-
-.page-content,
-.about-section,
-.contact-section,
-.privacy-section,
-.terms-section {
+.page-content {
     text-align: left;
     padding: 20px;
     line-height: 1.8;
 }
 
-.page-content p,
-.about-section p,
-.contact-section p,
-.privacy-section p,
-.terms-section p,
 .page-content h1,
 .page-content h2,
 .page-content h3,
+.page-content p,
 .page-content ul,
-.page-content ol {
+.page-content li {
     text-align: left;
+}
 }
 /* Navigation Menu */
 nav {
@@ -959,19 +869,4 @@ nav a {
 nav {
     transition: all 0.3s ease;
 } 
-/* Left Align All Navigation Page Content */
 
-.page-content {
-    text-align: left;
-    padding: 20px;
-    line-height: 1.8;
-}
-
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.page-content p,
-.page-content ul,
-.page-content ol {
-    text-align: left;
-}
