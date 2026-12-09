@@ -786,7 +786,7 @@ footer {
 
 .main-navigation a {
     text-decoration: none;
-    color: ##000000;
+    color: #000000;
     font-size: 16px;
     font-weight: bold;
 }
@@ -797,4 +797,10 @@ footer {
 body {
     text-align: left;
 }
-
+nav.main-navigation a {
+    color: black;
+} 
+.main-navigation {
+    justify-content: flex-start;
+    text-align: left;
+}
