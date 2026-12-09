@@ -809,8 +809,17 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;header {
+    background-color: black;
+    color: gold;
+    padding: 25px 10px;
     text-align: center;
-    width: 100%;
-    box-sizing: border-box;
 }
+
+header h1 {
+    text-align: center;
+    margin: 0;
+    width: 100%;
+}
+
 
