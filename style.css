@@ -269,45 +269,6 @@
     text-decoration: none;
 }
       
-/* Multiple page navigation */
-
-.main-navigation {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    padding: 15px;
-    background: #fff3e0;
-    border-bottom: 2px solid #e0b878;
-}
-
-.main-navigation a {
-    color: #8b4513;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 14px;
-    border-radius: 8px;
-    transition: 0.3s;
-}
-
-.main-navigation a:hover {
-    background: #8b4513;
-    color: white;
-}
-
-/* Mobile navigation */
-
-@media (max-width: 600px) {
-    .main-navigation {
-        gap: 5px;
-    }
-
-    .main-navigation a {
-        font-size: 13px;
-        padding: 8px;
-    }
-      } 
      
 /* God Navigation */
 
@@ -736,7 +697,7 @@ footer {
 
 .terms-container h1,
 .terms-container h2 {
-  color: #8b4513;
+  color: black;
   margin-top: 24px;
   margin-bottom: 10px;
 }
@@ -758,7 +719,7 @@ footer {
 }
 
 .terms-container a {
-  color: #1a0dab;
+  color: black;
   text-decoration: underline;
   word-break: break-word;
 }
@@ -767,36 +728,9 @@ footer {
   background-color: #8b4513;
   color: #ffd700;
   text-align: left;
-  padding: 15px;
-  font-size: 14px;
-}
-/* Navigation Bar */
-.main-navigation {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    padding: 15px;
-    background-color: #FBF2DC;
+ 
 }
 
-.main-navigation a {
-    color: #A84300;
-    text-decoration: none;
-    font-weight: 600;
-    padding: 10px 15px;
-}
-
-.main-navigation a:hover {
-    background-color: #A84300;
-    color: white;
-    border-radius: 5px;
-}
-.main-navigation {
-    justify-content: flex-start;
-    text-align: left;
-} 
 header {
     background-color: #D96B00;
     padding: 25px 10px;
@@ -827,55 +761,31 @@ footer {
     border-top: 1px solid #d7ccc8;
     font-size: 14px;
 } 
-
-
-main ul,
-main ol {
-    padding-left: 25px;
-}
-body {
-    background-color: #FFF8E8;
-    color: #5B2600;
-}
-
-.hero {
-    background-color: #FFF8E8;
-    color: #5B2600;
-}
-
-.home-content {
-    background-color: #FFF8E8;
-    color: #5B2600;
-} 
-
-/* Cream Home Page */
-body {
-    background-color: #FFF8E8;
-}
-
-/* Navigation Background */
-nav {
-    background-color: #5B2600;
-    padding: 12px;
-}
-
-/* Individual Navigation Links */
-nav a {
+.main-navigation a,
+.info-nav a {
     display: block;
-    background-color: #A84300;
+    background: #4a2818;
     color: #FFD700;
     text-align: left;
     text-decoration: none;
-    padding: 14px 20px;
-    margin: 7px 0;
-    border-radius: 6px;
+    padding: 13px 16px;
+    border-bottom: 1px solid #704326;
+    font-weight: bold;
 }
 
-/* Hover Effect */
-nav a:hover {
-    background-color: #713000;
+/* Hide Menu */
+.main-navigation,
+.info-nav {
+    position: relative;
+}
+
+/* Hover */
+.main-navigation a:hover,
+.info-nav a:hover {
+    background: #A84300;
     color: white;
 }
+
 /* ALL NAVIGATION PAGES - LEFT ALIGNMENT */
 
 .page-content,
@@ -1008,10 +918,6 @@ body {
     color: white;
 } 
 /* Left Align All Page Information */
-
-body {
-    text-align: left;
-}
 
 .page-content,
 .about-section,
