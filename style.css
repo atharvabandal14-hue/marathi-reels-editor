@@ -772,6 +772,7 @@ footer {
   padding: 15px;
   font-size: 14px;
 }
+/* Navigation Bar */
 .main-navigation {
     display: flex;
     flex-wrap: wrap;
@@ -783,17 +784,17 @@ footer {
 }
 
 .main-navigation a {
-    color: #FFD700;
+    color: #A84300;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 600;
     padding: 10px 15px;
 }
 
 .main-navigation a:hover {
-    background-color: #FBF2DC;
+    background-color: #A84300;
     color: white;
     border-radius: 5px;
-
+}
 .main-navigation {
     justify-content: flex-start;
     text-align: left;
