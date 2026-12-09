@@ -824,9 +824,10 @@ header h2 {
 /* Responsive Desktop and Mobile Navigation */
 
 .main-navigation {
-    background: #3b1d0e;
+    background: #FBF2DC;
     padding: 12px;
     text-align: center;
+    border-bottom: 2px solid #e0b878;
 }
 
 .nav-links {
@@ -838,7 +839,7 @@ header h2 {
 }
 
 .nav-links a {
-    color: #ffd580;
+    color: #5b2600;
     text-decoration: none;
     padding: 12px 18px;
     font-size: 16px;
@@ -849,14 +850,14 @@ header h2 {
 
 .nav-links a:hover {
     background: #a84300;
-    color: white;
+    color: gold;
 }
 
 .menu-toggle {
     display: none;
     background: #a84300;
-    color: white;
-    border: none;
+    color: gold;
+    border: 1px solid #5b2600;
     padding: 12px 20px;
     font-size: 17px;
     border-radius: 6px;
@@ -902,7 +903,7 @@ header h2 {
         width: 100%;
         box-sizing: border-box;
         padding: 14px;
-        border-top: 1px solid #70401f;
+        border-top: 1px solid #e0b878;
     }
-
+}
 
