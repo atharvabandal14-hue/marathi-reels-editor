@@ -864,4 +864,16 @@ nav {
   gap: 15px;
   padding: 15px 20px;
 }
- 
+.about-section {
+  text-align: left;
+}
+
+ .navbar {
+  background-color: #d36b00;
+  padding: 12px 15px;
+  display: flex;
+  justify-content: space-between; /* Spreads links across the bar */
+  flex-wrap: wrap;                /* Wraps neatly on mobile screens */
+  gap: 8px;
+  border-radius: 8px;
+ }
