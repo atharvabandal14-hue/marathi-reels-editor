@@ -863,7 +863,7 @@ main ol {
     padding-left: 25px;
 }
 body {
-    background-color: #FFF8E8 !important;
+    background-color: #FFF8E8;
     color: #5B2600;
 }
 
@@ -913,7 +913,7 @@ nav a:hover {
 .privacy-section,
 .disclaimer-section,
 .terms-section {
-    text-align: left !important;
+    text-align: left;
     padding: 20px;
     line-height: 1.8;
 }
@@ -930,7 +930,7 @@ nav a:hover {
 .privacy-section h1,
 .disclaimer-section h1,
 .terms-section h1 {
-    text-align: left !important;
+    text-align: left;
 }
 
 /* All Paragraphs */
@@ -940,7 +940,7 @@ nav a:hover {
 .privacy-section p,
 .disclaimer-section p,
 .terms-section p {
-    text-align: left !important;
+    text-align: left;
 }
 
 /* All Points and Lists */
@@ -949,12 +949,12 @@ nav a:hover {
 .page-content li,
 .website-about ul,
 .website-about li {
-    text-align: left !important;
+    text-align: left;
 }
 
 /* Navigation Link Text */
 nav a {
-    text-align: left !important;
+    text-align: left;
 }
 
 /* Cream Background */
@@ -1021,31 +1021,45 @@ body {
 /* Navigation */
 .main-navigation,
 .info-nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 10px;
-    background: #5B2600;
-    padding: 15px;
+    display: block;
+    background: #3b2116;
+    padding: 10px 15px;
+}
+
+/* Menu Button */
+.menu-btn {
+    display: block;
+    background: #A84300;
+    color: #FFD700;
+    border: none;
+    padding: 10px 16px;
+    font-size: 25px;
+    border-radius: 6px;
+    cursor: pointer;
 }
 
 /* Navigation Links */
 .main-navigation a,
 .info-nav a {
-    display: inline-block;
-    background: #A84300;
+    display: block;
+    background: #4a2818;
     color: #FFD700;
     text-align: left;
     text-decoration: none;
-    padding: 12px 16px;
-    border-radius: 6px;
+    padding: 13px 16px;
+    border-bottom: 1px solid #704326;
     font-weight: bold;
+}
+
+/* Hide Menu */
+.main-navigation,
+.info-nav {
+    position: relative;
 }
 
 /* Hover */
 .main-navigation a:hover,
 .info-nav a:hover {
-    background: #713000;
+    background: #A84300;
     color: white;
 }
