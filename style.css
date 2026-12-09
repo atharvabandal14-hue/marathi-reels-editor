@@ -819,5 +819,53 @@ header h2 {
     margin: 0;
     font-size: 23px;
     color: #FFF2CC;
-} 
+}  
+/* 1. Reset body alignment so text doesn't center everywhere */
+body {
+  background-color: #fbf5e6;
+  color: #3b2415;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 15px;
+  text-align: left; /* Keeps main paragraphs left-aligned */
+}
+
+/* 2. Style the top navigation links cleanly */
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.top-nav a {
+  text-decoration: none; /* Removes the underline */
+  color: #8c3b00; /* Matches your warm brown/rust theme */
+  font-weight: bold;
+  font-size: 14px;
+  background-color: #f3e4c8;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.top-nav a:hover {
+  background-color: #d49a1a;
+  color: #ffffff;
+}
+
+/* 3. Keep the top banner and main titles centered */
+.hero-banner,
+.center-section {
+  text-align: center;
+}
+
+/* 4. Align the About section to the left */
+.about-section {
+  text-align: left;
+  max-width: 600px;
+  margin: 25px auto;
+  line-height: 1.6;
+}
+
 
