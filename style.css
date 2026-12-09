@@ -777,7 +777,7 @@ footer {
 .main-navigation {
     display: flex;
     justify-content: flex-start;
-    align-items:left
+    align-items:left;
     flex-wrap: wrap;
     gap: 20px;
     padding: 15px;
@@ -786,12 +786,15 @@ footer {
 
 .main-navigation a {
     text-decoration: none;
-    color: #a84300;
+    color: ##000000;
     font-size: 16px;
     font-weight: bold;
 }
 
 .main-navigation a:hover {
-    color: #d4a017;
+    color: #a84300;
+} 
+body {
+    text-align: left;
 }
 
