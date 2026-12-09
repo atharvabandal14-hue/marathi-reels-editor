@@ -1063,12 +1063,31 @@ body {
     background: #A84300;
     color: white;
 } 
-/* Hide menu by default */
-.nav-links {
-    display: none;
+/* Left Align All Page Information */
+
+body {
+    text-align: left;
 }
 
-/* Show menu when clicked */
-.nav-links.show {
-    display: block;
+.page-content,
+.about-section,
+.contact-section,
+.privacy-section,
+.terms-section {
+    text-align: left;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.page-content p,
+.about-section p,
+.contact-section p,
+.privacy-section p,
+.terms-section p,
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-content ul,
+.page-content ol {
+    text-align: left;
 }
