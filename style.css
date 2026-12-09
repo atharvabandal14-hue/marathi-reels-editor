@@ -821,9 +821,7 @@ header h2 {
     color: #FFF2CC;
 }  
 
-
-
-/* Top Navigation */
+/* Navigation Background - Soft Cream */
 
 .top-nav {
     display: flex;
@@ -833,6 +831,8 @@ header h2 {
     padding: 12px;
     background: #FFF8E8;
 }
+
+/* Navigation Links */
 
 .top-nav a {
     text-decoration: none;
@@ -844,71 +844,15 @@ header h2 {
     border-radius: 8px;
 }
 
+/* Hover Effect */
+
 .top-nav a:hover {
     background: #F5DFBF;
     color: #5B2600;
 }
 
-/* Hero Banner */
 
-.hero-banner,
-.center-section {
-    text-align: center;
-}
-
-.hero-banner {
-    background: #c85a00;
-    color: white;
-    padding: 20px 10px;
-    border-radius: 8px;
-    margin-bottom: 20px;
-}
-
-/* Center Box */
-
-.center-box {
-    text-align: center;
-    margin: 20px 0;
-}
-
-/* Main Content */
-
-.main-content {
-    flex: 1;
-    min-width: 0;
-    padding: 15px;
-    text-align: left;
-}
-
-/* Page Information */
-
-.page-content,
-.about-section,
-.contact-section,
-.privacy-section,
-.disclaimer-section,
-.terms-section {
-    text-align: left;
-    padding: 20px;
-    line-height: 1.8;
-}
-
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.page-content p,
-.page-content ul,
-.page-content ol {
-    text-align: left;
-    line-height: 1.6;
-}
-
-/* About Section */
-
-.about-section {
-    max-width: 600px;
-    margin: 25px auto;
-} 
+ 
 /* Left Align Information in All Navigation Pages */
 
 .page-content,
