@@ -804,11 +804,11 @@ nav.main-navigation a {
     justify-content: flex-start;
     text-align: left;
 } 
+
 /* Header Styling */
 
 header {
-    background-color: #A23200;
-    color: golden;
+    background-color: #D96B00;
     padding: 25px 10px;
     display: flex;
     flex-direction: column;
@@ -818,16 +818,20 @@ header {
 }
 
 header h1 {
-    text-align: center;
-    margin: 0 0 15px 0;
+    display: block;
     width: 100%;
+    text-align: center;
+    color: #FFF2CC;
     font-size: 28px;
-    color: golden;
+    margin: 0 0 15px 0;
 }
 
 header h2 {
+    display: block;
+    width: 100%;
     text-align: center;
-    margin: 0;
+    color: #FFF2CC;
     font-size: 23px;
-    color: golden;
+    margin: 0;
 }
+
