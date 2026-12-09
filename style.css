@@ -941,3 +941,37 @@ body {
 .page-content ol {
     text-align: left;
 }
+/* Navigation Menu */
+nav {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+/* All 5 Navigation Links */
+nav a {
+    display: block;
+    text-align: left;
+    padding: 12px 15px;
+}
+
+/* Menu Open and Close */
+nav {
+    transition: all 0.3s ease;
+} 
+/* Left Align All Navigation Page Content */
+
+.page-content {
+    text-align: left;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-content p,
+.page-content ul,
+.page-content ol {
+    text-align: left;
+}
