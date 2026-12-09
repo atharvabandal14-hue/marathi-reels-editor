@@ -723,4 +723,53 @@ footer {
 }
 <footer style="color: #5c3a21; text-align: center; padding: 15px;">
   © 2026 Marathi Reels Editor. All Rights Reserved.
-</footer>
+</footer> 
+.terms-container {
+  max-width: 750px;
+  margin: 20px auto 30px auto;
+  background-color: #ffffff;
+  padding: 28px 20px;
+  border-radius: 16px;
+  border: 1px solid #f0d9b5;
+  box-shadow: 0 4px 12px rgba(139, 69, 19, 0.08);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.terms-container h1,
+.terms-container h2 {
+  color: #8b4513;
+  margin-top: 24px;
+  margin-bottom: 10px;
+}
+
+.terms-container h1 {
+  margin-top: 0;
+  font-size: 26px;
+}
+
+.terms-container h2 {
+  font-size: 20px;
+}
+
+.terms-container p {
+  margin: 0 auto 14px auto;
+  max-width: 600px;
+  font-size: 15px;
+  color: #333333;
+}
+
+.terms-container a {
+  color: #1a0dab;
+  text-decoration: underline;
+  word-break: break-word;
+}
+
+footer {
+  background-color: #8b4513;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
