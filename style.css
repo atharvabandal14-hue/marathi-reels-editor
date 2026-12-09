@@ -828,35 +828,6 @@ footer {
     font-size: 14px;
 } 
 
-/* All Navigation Pages - Left Alignment */
-
-main,
-main section,
-.page-content,
-.website-about,
-.contact-section,
-.privacy-section,
-.disclaimer-section,
-.terms-section {
-    text-align: left ;
-    padding: 20px;
-    line-height: 1.8;
-}
-
-main h1,
-main h2,
-main h3,
-main p,
-main ul,
-main ol,
-main li,
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.page-content p,
-.page-content li {
-    text-align: left;
-}
 
 main ul,
 main ol {
@@ -962,34 +933,7 @@ body {
     background-color: #FFF8E8;
 }
 
-/* Navigation Link Background */
-nav a {
-    display: block;
-    background-color: #A84300;
-    color: #FFD700;
-    padding: 14px 20px;
-    margin: 7px 0;
-    text-decoration: none;
-    border-radius: 6px;
-}
-/* Cream Background */
-body {
-    background: #FFF8E8;
-    margin: 0;
-    padding: 0;
-}
-
-/* Information Pages */
-.info-page,
-.terms-container,
-.contact-section {
-    text-align: left;
-    background: #FFF8E8;
-    color: #5B2600;
-    padding: 25px;
-    line-height: 1.8;
-}
-
+/
 /* Headings */
 .info-page h1,
 .info-page h2,
