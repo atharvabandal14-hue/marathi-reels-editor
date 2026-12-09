@@ -721,7 +721,6 @@ footer {
   text-align: center;
   padding: 15px;
 }
-footer {
-  color: #5c3a21;
-}
-
+<footer style="color: #5c3a21; text-align: center; padding: 15px;">
+  © 2026 Marathi Reels Editor. All Rights Reserved.
+</footer>
