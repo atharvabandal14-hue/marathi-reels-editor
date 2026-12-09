@@ -1062,4 +1062,13 @@ body {
 .info-nav a:hover {
     background: #A84300;
     color: white;
+} 
+/* Hide menu by default */
+.nav-links {
+    display: none;
+}
+
+/* Show menu when clicked */
+.nav-links.show {
+    display: block;
 }
