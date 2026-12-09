@@ -908,3 +908,38 @@ header h2 {
         border-top: 1px solid #e0b878;
     }
 }
+/* Website Information Left Alignment */
+
+.hero {
+    text-align: left;
+}
+
+.hero h2,
+.hero h3,
+.hero p {
+    text-align: left;
+}
+
+.website-about {
+    text-align: left;
+    line-height: 1.8;
+}
+
+/* Mobile View */
+
+@media (max-width: 600px) {
+    .hero {
+        text-align: left;
+        padding: 30px 20px;
+    }
+
+    .hero h2,
+    .hero h3,
+    .hero p {
+        text-align: left;
+    }
+
+    .website-about {
+        text-align: left;
+    }
+}
