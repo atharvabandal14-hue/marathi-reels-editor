@@ -819,4 +819,90 @@ header h2 {
     margin: 0;
     font-size: 23px;
     color: #FFF2CC;
+} 
+
+/* Responsive Desktop and Mobile Navigation */
+
+.main-navigation {
+    background: #3b1d0e;
+    padding: 12px;
+    text-align: center;
 }
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: #ffd580;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background: #a84300;
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: #a84300;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 17px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Tablet View */
+
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 5px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+}
+
+/* Mobile View */
+
+@media (max-width: 600px) {
+
+    .menu-toggle {
+        display: block;
+        margin: auto;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 12px;
+        gap: 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 14px;
+        border-top: 1px solid #70401f;
+    }
+
+
