@@ -907,75 +907,20 @@ header h2 {
         text-align: center;
         border-top: 1px solid #e0b878;
     }
-
-/* All Website Pages - Left Alignment */
-
-.page-content {
-    text-align: left;
-    line-height: 1.8;
-    padding: 20px;
+ 
+      body {
+  text-align: left;
+  padding: 20px;
 }
 
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.page-content p,
-.page-content ul,
-.page-content ol {
-    text-align: left;
+/* Optional: Keep only the navigation bar centered if you prefer */
+nav {
+  text-align: center;
 }
 
-/* About Us */
-.website-about {
-    text-align: left;
-    line-height: 1.8;
-}
-
-/* Mobile View */
-@media (max-width: 600px) {
-    .page-content {
-        padding: 15px;
-        text-align: left;
-    }
-} 
-/* Navigation Links - Center Alignment */
-.main-navigation {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    text-align: center;
-}
-
-/* All Website Pages - Left Alignment */
-.page-content {
-    text-align: left;
-    line-height: 1.8;
-    padding: 20px;
-}
-
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.page-content p,
-.page-content ul,
-.page-content ol {
-    text-align: left;
-}
-
-/* About Us */
-.website-about {
-    text-align: left;
-    line-height: 1.8;
-}
-
-/* Mobile View */
-@media (max-width: 600px) {
-    .page-content {
-        padding: 15px;
-    }
-
-    .main-navigation {
-        justify-content: center;
-    }
+/* Ensures clean left-aligned bullet points */
+ul {
+  text-align: left;
+  list-style-position: outside;
+  padding-left: 20px;
 }
