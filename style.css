@@ -822,54 +822,60 @@ footer {
     text-align: left;
 }
 
-
-/* Navigation Menu */
-.menu-container {
-    margin: 20px auto;
+/* Improved Main Navigation */
+.main-navigation {
     max-width: 900px;
-    padding: 10px;
-}
-
-/* Navigation Links */
-.menu-links {
+    margin: 15px auto;
+    padding: 15px;
+    background: #ffe0a3;
+    border-radius: 12px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px;
-    background: #ffe0a3;
-    padding: 15px;
-    border-radius: 12px;
 }
 
-/* Individual Links */
-.menu-links a {
+/* Navigation Links */
+.main-navigation a {
     display: block;
     background: #fff0ce;
     color: #5b2600;
     padding: 13px 20px;
-    text-decoration: none;
     border: 1px solid #d99112;
     border-radius: 8px;
+    text-decoration: none;
     font-weight: bold;
     transition: 0.3s;
 }
 
-/* Hover Effect */
-.menu-links a:hover {
+.main-navigation a:hover {
     background: #a84300;
     color: gold;
 }
 
-/* Mobile View */
+/* Menu Button */
+.menu-btn {
+    background: #a84300;
+    color: gold;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Open and Close Menu */
+.main-navigation.closed {
+    display: none;
+}
+
+/* Mobile Navigation */
 @media (max-width: 600px) {
-    .menu-links {
+    .main-navigation {
         flex-direction: column;
-        align-items: stretch;
     }
 
-    .menu-links a {
+    .main-navigation a {
         text-align: left;
     }
-
-
-
+}
