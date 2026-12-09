@@ -826,7 +826,7 @@ header h2 {
 .main-navigation {
     background: #FBF2DC;
     padding: 12px;
-    text-align: left;
+    text-align: center;
     border-bottom: 2px solid #e0b878;
 }
 
@@ -904,42 +904,37 @@ header h2 {
         width: 100%;
         box-sizing: border-box;
         padding: 14px;
-        text-align: left;
+        text-align: center;
         border-top: 1px solid #e0b878;
     }
-}
-/* Website Information Left Alignment */
 
-.hero {
+/* All Website Pages - Left Alignment */
+
+.page-content {
+    text-align: left;
+    line-height: 1.8;
+    padding: 20px;
+}
+
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-content p,
+.page-content ul,
+.page-content ol {
     text-align: left;
 }
 
-.hero h2,
-.hero h3,
-.hero p {
-    text-align: left;
-}
-
+/* About Us */
 .website-about {
     text-align: left;
     line-height: 1.8;
 }
 
 /* Mobile View */
-
 @media (max-width: 600px) {
-    .hero {
-        text-align: left;
-        padding: 30px 20px;
-    }
-
-    .hero h2,
-    .hero h3,
-    .hero p {
-        text-align: left;
-    }
-
-    .website-about {
+    .page-content {
+        padding: 15px;
         text-align: left;
     }
 }
