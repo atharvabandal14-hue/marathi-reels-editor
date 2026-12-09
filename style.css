@@ -807,8 +807,8 @@ nav.main-navigation a {
 /* Header Styling */
 
 header {
-    background-color: #FAF5E4;
-    color: #3D2106;
+    background-color: #A23200;
+    color: golden;
     padding: 25px 10px;
     display: flex;
     flex-direction: column;
@@ -822,12 +822,12 @@ header h1 {
     margin: 0 0 15px 0;
     width: 100%;
     font-size: 28px;
-    color: #3D2106;
+    color: golden;
 }
 
 header h2 {
     text-align: center;
     margin: 0;
     font-size: 23px;
-    color: #3D2106;
+    color: golden;
 }
