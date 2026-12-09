@@ -714,4 +714,14 @@ button {
     padding: 14px 36px;
     font-size: 18px;
   }
+} 
+footer {
+  background-color: #8b4513; /* Warm brown to match your headings */
+  color: #ffffff;            /* Crisp white text */
+  text-align: center;
+  padding: 15px;
 }
+footer {
+  color: #5c3a21;
+}
+
