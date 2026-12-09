@@ -457,7 +457,16 @@
          color: #8b4513;
          font-weight: bold;
          cursor: pointer;
-} 
+}  
+body.mobile-view .container {
+    max-width: 480px;
+    margin: auto;
+}
+
+body.desktop-view .container {
+    max-width: 1200px;
+    margin: auto;
+}
 
 /* Contact Form */
 
@@ -521,7 +530,8 @@
 
 .devotional-navigation a:hover {
     background: #ffe0a3;
-}
+} 
+
 
 /* Contact Us Page */
 
@@ -557,7 +567,8 @@
 
 .contact-section a:hover {
     text-decoration: underline;
-}
+} 
+
 
 /* Contact Form */
 
