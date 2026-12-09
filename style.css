@@ -721,9 +721,7 @@ footer {
   text-align: center;
   padding: 15px;
 }
-<footer style="color: #5c3a21; text-align: center; padding: 15px;">
-  © 2026 Marathi Reels Editor. All Rights Reserved.
-</footer> 
+
 .terms-container {
   max-width: 750px;
   margin: 20px auto 30px auto;
@@ -767,7 +765,7 @@ footer {
 
 footer {
   background-color: #8b4513;
-  color: ##ffd700;
+  color: #ffd700;
   text-align: left;
   padding: 15px;
   font-size: 14px;
@@ -973,4 +971,81 @@ nav a {
     margin: 7px 0;
     text-decoration: none;
     border-radius: 6px;
+}
+/* Cream Background */
+body {
+    background: #FFF8E8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Information Pages */
+.info-page,
+.terms-container,
+.contact-section {
+    text-align: left;
+    background: #FFF8E8;
+    color: #5B2600;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* Headings */
+.info-page h1,
+.info-page h2,
+.info-page h3,
+.terms-container h1,
+.terms-container h2,
+.contact-section h2 {
+    text-align: left;
+    color: #A84300;
+}
+
+/* Paragraphs */
+.info-page p,
+.terms-container p,
+.contact-section p {
+    text-align: left;
+}
+
+/* Bullet Points */
+.info-page ul,
+.info-page ol,
+.info-page li,
+.terms-container ul,
+.terms-container ol,
+.terms-container li {
+    text-align: left;
+}
+
+/* Navigation */
+.main-navigation,
+.info-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    background: #5B2600;
+    padding: 15px;
+}
+
+/* Navigation Links */
+.main-navigation a,
+.info-nav a {
+    display: inline-block;
+    background: #A84300;
+    color: #FFD700;
+    text-align: left;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Hover */
+.main-navigation a:hover,
+.info-nav a:hover {
+    background: #713000;
+    color: white;
 }
