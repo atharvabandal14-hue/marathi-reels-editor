@@ -821,43 +821,9 @@ footer {
 .page-content li {
     text-align: left;
 }
-}
-/* Navigation Menu */
-nav {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-}
 
-/* All 5 Navigation Links */
-nav a {
-    display: block;
-    text-align: left;
-    padding: 12px 15px;
-}
 
-/* Menu Open and Close */
-nav {
-    transition: all 0.3s ease;
-} 
-.page-content {
-    background-color: #fff8e8;
-    color: #5b2600;
-    text-align: left;
-    line-height: 1.8;
-    padding: 25px;
-    margin: 20px;
-    border-radius: 10px;
-}
 
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.page-content p,
-.page-content ul,
-.page-content ol {
-    text-align: left;
-}
 .nav-links {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
