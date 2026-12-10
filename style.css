@@ -500,7 +500,7 @@ body.desktop-view .container {
     max-width: 800px;
     margin: 30px auto;
     padding: 30px 20px;
-    background: #fff8e8;
+    background: #FFE0B2;
     color: #5b2600;
     text-align: center;
     border-radius: 12px;
@@ -686,7 +686,7 @@ footer {
 .terms-container {
   max-width: 750px;
   margin: 20px auto 30px auto;
-  background-color: #ffffff;
+  background-color: #FFE0B2;
   padding: 28px 20px;
   border-radius: 16px;
   border: 1px solid #f0d9b5;
