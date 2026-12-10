@@ -223,7 +223,7 @@
 }
 
 .info-page h1 {
-    color: #8b4513;
+    color: #FFD700;
     text-align: center;
     margin-bottom: 20px;
 }
@@ -247,7 +247,7 @@
 }
 
 .info-nav a {
-    color: #8b4513;
+    color: #FFD700;
     text-decoration: none;
     font-weight: bold;
 }
@@ -286,7 +286,7 @@
   .god-navigation a {
         flex: 0 0 auto;
         text-decoration: none;
-        color: #8b4513;
+        color: #8B4513; ;
         font-weight: bold;
         padding: 10px 15px;
         background: white;
@@ -415,7 +415,7 @@
          border: 1px solid #d4af37;
          border-radius: 20px;
          background: #fff;
-         color: #8b4513;
+         color: #FFD700;
          font-weight: bold;
          cursor: pointer;
 }  
@@ -732,7 +732,7 @@ footer {
 }
 
 header {
-    background-color: #D96B00;
+    background-color: #FFE0B2;
     padding: 25px 10px;
     display: flex;
     flex-direction: column;
@@ -765,7 +765,7 @@ footer {
 
 .page-content {
     background-color: #FFE0B2;
-    color: #5b2600;
+    color: #FFD700;
     padding: 25px;
     margin: 20px auto;
     max-width: 1000px;
