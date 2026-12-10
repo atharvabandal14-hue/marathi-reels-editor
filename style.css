@@ -984,3 +984,15 @@ p {
 .terms-container h1 {
     color: #FFD700;
 }
+.contact-section,
+.contact-section p,
+.contact-section label,
+.contact-section h2,
+.contact-section h3 {
+    color: #8B5A2B !important;
+}
+
+.contact-section input,
+.contact-section textarea {
+    color: #8B5A2B !important;
+}
