@@ -909,3 +909,27 @@ footer {
     border-radius: 15px;
     margin: 10px 0;
 }
+.devotional-categories {
+    background: #fff3e0;
+    border: 2px solid #d4af37;
+    border-radius: 18px;
+    padding: 18px;
+    margin: 20px auto;
+    max-width: 1000px;
+    text-align: center;
+}
+
+.devotional-categories a {
+    display: inline-block;
+    background: #a84300;
+    color: gold;
+    padding: 12px 18px;
+    margin: 7px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.devotional-categories a:hover {
+    background: #d4af37;
+    color: #5b2600;
+}
