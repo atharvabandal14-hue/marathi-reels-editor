@@ -791,8 +791,8 @@ footer {
 
 .main-navigation a {
     display: inline-block;
-    color: white !important;
-    background: transparent !important;
+    color: white;
+    background: transparent;
     text-decoration: none;
     padding: 10px 12px;
     font-size: 14px;
@@ -800,8 +800,8 @@ footer {
 }
 
 .main-navigation a:hover {
-    background: #ffbf00 !important;
-    color: #4b2600 !important;
+    background: #ffbf00;
+    color: #4b2600;
     border-radius: 5px;
 } 
 
@@ -810,7 +810,7 @@ footer {
 .info-page,
 .contact-section,
 .terms-container {
-    text-align: left !important;
+    text-align: left;
     max-width: 900px;
     margin: 20px auto;
     padding: 20px;
@@ -848,4 +848,49 @@ footer {
     padding-left: 25px;
 }
 
+
+/* FINAL INFORMATION PAGE ALIGNMENT */
+
+.page-content,
+.info-page,
+.contact-section,
+.terms-container {
+    text-align: left;
+}
+
+/* All headings */
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.info-page h1,
+.info-page h2,
+.info-page h3,
+.contact-section h1,
+.contact-section h2,
+.contact-section h3,
+.terms-container h1,
+.terms-container h2,
+.terms-container h3 {
+    text-align: left;
+}
+
+/* All paragraphs */
+.page-content p,
+.info-page p,
+.contact-section p,
+.terms-container p {
+    text-align: left;
+    line-height: 1.7;
+}
+
+/* Lists */
+.page-content ul,
+.page-content ol,
+.info-page ul,
+.info-page ol,
+.terms-container ul,
+.terms-container ol {
+    text-align: left;
+    padding-left: 25px;
+}
 
