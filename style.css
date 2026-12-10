@@ -761,11 +761,6 @@ footer {
     border-top: 1px solid #d7ccc8;
     font-size: 14px;
 
-
-/* Background for all information pages */
-
-body {
-    background-color: #fff8e8;
 }
 
 .page-content {
@@ -775,61 +770,82 @@ body {
     margin: 20px auto;
     max-width: 1000px;
     border-radius: 12px;
-    text-align: left !important;
+    text-align: left;
     line-height: 1.8;
-    box-sizing: border-box;
+    box-sizing: border-box; 
+        text-align:left;
 }
 
-/* Headings */
-.page-content h1,
-.page-content h2,
-.page-content h3 {
-    text-align: left !important;
-    color: #a84300;
-}
 
-/* Paragraphs */
-.page-content p,
-.page-content ul,
-.page-content ol {
-    text-align: left !important;
-}
-/* Navigation Bar */
 .main-navigation {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 15px;
-    padding: 15px;
-    background-color: #000000;
+    background: #a84300;
+    padding: 12px 8px;
+    margin: 10px;
+    border-radius: 8px;
+    gap: 5px;
 }
 
 .main-navigation a {
-    color: #ffcc66;
+    display: inline-block;
+    color: white !important;
+    background: transparent !important;
     text-decoration: none;
+    padding: 10px 12px;
+    font-size: 14px;
     font-weight: bold;
-    padding: 10px 15px;
 }
 
 .main-navigation a:hover {
-    background-color: #a84300;
-    color: white;
+    background: #ffbf00 !important;
+    color: #4b2600 !important;
     border-radius: 5px;
-}
+} 
 
-.page-content {
-    text-align: left;
+/* Information pages - Left Alignment */
+
+.info-page,
+.contact-section,
+.terms-container {
+    text-align: left !important;
+    max-width: 900px;
+    margin: 20px auto;
     padding: 20px;
-    line-height: 1.8;
+    box-sizing: border-box;
 }
 
-.page-content h1,
-.page-content h2,
-.page-content h3,
-.page-content p,
-.page-content ul,
-.page-content li {
+/* All headings */
+.info-page h1,
+.info-page h2,
+.info-page h3,
+.contact-section h1,
+.contact-section h2,
+.contact-section h3,
+.terms-container h1,
+.terms-container h2,
+.terms-container h3 {
     text-align: left;
 }
+
+/* All paragraphs */
+.info-page p,
+.contact-section p,
+.terms-container p {
+    text-align: left;
+    line-height: 1.7;
+}
+
+/* Bullet points and numbered lists */
+.info-page ul,
+.info-page ol,
+.contact-section ul,
+.terms-container ul,
+.terms-container ol {
+    text-align: left;
+    padding-left: 25px;
+}
+
 
