@@ -989,10 +989,10 @@ p {
 .contact-section label,
 .contact-section h2,
 .contact-section h3 {
-    color: #8B5A2B !important;
+    color: #8B5A2B;
 }
 
 .contact-section input,
 .contact-section textarea {
-    color: #8B5A2B !important;
+    color: #8B5A2B;
 }
