@@ -933,3 +933,50 @@ footer {
     background: #d4af37;
     color: #5b2600;
 }
+/* Vithumauli Page Design */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff3d6, #ffe0a3, #fff8e8);
+    color: #5b2600;
+    text-align: center;
+}
+
+/* Main Heading */
+
+h1 {
+    background: linear-gradient(90deg, #a84300, #e68a00, #a84300);
+    color: gold;
+    padding: 25px 10px;
+    margin: 0;
+    font-size: 30px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px #4a2100;
+    border-bottom: 4px solid gold;
+}
+
+/* Welcome Text */
+
+p {
+    font-size: 19px;
+    line-height: 1.8;
+    margin: 30px 15px;
+    color: #793800;
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 23px;
+        padding: 20px 8px;
+    }
+
+    p {
+        font-size: 16px;
+        margin: 20px 10px;
+    }
+}
