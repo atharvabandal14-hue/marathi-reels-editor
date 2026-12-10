@@ -979,4 +979,8 @@ p {
         font-size: 16px;
         margin: 20px 10px;
     }
+} 
+.about-page h1,
+.terms-container h1 {
+    color: #FFD700;
 }
