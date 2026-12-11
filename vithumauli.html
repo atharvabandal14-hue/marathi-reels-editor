@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="vithumauli.css">
 </head>
 
-<body>
+<body id="top">
 
 <header class="main-header">
     <h1>॥ जय हरी विठ्ठल ॥</h1>
@@ -107,45 +107,37 @@
   <a href="hanuman.html" style="text-decoration: none; background: #fff8e8; color: #5b2600; border: 2px solid #d4af37; padding: 10px 18px; border-radius: 10px; font-weight: bold; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
     🙏 हनुमान
   </a> 
-    <div class="share-box">
-    <h2>🙏 विठ्ठल भक्ती मित्रांसोबत शेअर करा 🙏</h2>
-    <p>श्री विठ्ठल रखुमाई यांचे दर्शन आणि भक्तीमय माहिती आपल्या मित्रांसोबत शेअर करा.</p>
 
-    <button class="whatsapp-button" onclick="shareWebsite()">
-        📲share Vithumauli page 
-        
-    </button>
-    </div> 
-<script>
-function shareWebsite() {
-    if (navigator.share) {
-        navigator.share({
-            title: 'विठुमाऊली | Marathi Reels Editor',
-            text: 'श्री विठ्ठल रखुमाई दर्शन आणि भक्तीमय माहितीसाठी ही वेबसाइट पहा! 🙏',
-            url: 'https://atharvabandal14-hue.github.io/marathi-reels-editor/vithumauli.html'
-        });
-    } else {
-        navigator.clipboard.writeText(
-            'https://atharvabandal14-hue.github.io/marathi-reels-editor/vithumauli.html'
-        ).then(() => alert('विठुमाऊली पेजची लिंक कॉपी झाली आहे!'));
-    }
-}
-</script>
-    
+<div class="share-box">
+    <h2>🙏 विठ्ठल भक्ती मित्रांसोबत शेअर करा 🙏</h2>
+
+    <p>
+        श्री विठ्ठल रखुमाई यांचे दर्शन आणि भक्तीमय माहिती
+        आपल्या मित्रांसोबत शेअर करा.
+    </p>
+
+    <a class="whatsapp-button"
+       href="https://api.whatsapp.com/send?text=श्री%20विठ्ठल%20रखुमाई%20दर्शन%20आणि%20भक्तीमय%20माहितीसाठी%20ही%20वेबसाइट%20पहा!"
+       target="_blank">
+       📲 विठूमाऊली पेज शेअर करा
+    </a>
+</div>
+
     <div style="text-align: center; margin: 18px auto;">
   <a href="index.html" style="display: inline-block; text-decoration: none; background: #fff8e8; color: #5b2600; border: 2px solid #d4af37; padding: 10px 22px; border-radius: 10px; font-weight: bold; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
     ⬅ Back to Home
   </a>
 </div>
-    </section>
+    </section> 
+    
 <footer class="footer">
     <p>🙏 जय हरी विठ्ठल 🙏</p>
     <p>© 2026 Marathi Reels Editor</p>
-    <p>सर्व हक्क राखीव "All Rights Reserved"</p>
-    <button id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-        ⬆ वर जा "back to top"
-    </button>
+    <p>सर्व हक्क राखीव | All Rights Reserved</p>
 </footer>
+
+<a href="#top" class="back-to-top">⬆ वर जा</a>
+
 
 </body>
 </html>
