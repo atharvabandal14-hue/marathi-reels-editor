@@ -248,11 +248,20 @@ body {
         padding: 9px 13px;
         font-size: 14px;
     }
-}
-.share-text {
+.share-box p {
     color: #008B8B;
+    margin-bottom: 15px;
 }
 
-.share-heading {
-    color: #007F86;
+.share-btn {
+    background-color: #008B8B;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.share-btn:hover {
+    background-color: #006666;
 }
