@@ -731,8 +731,9 @@ footer {
  
 }
 
+
 header {
-    background-color: #FFE0B2;
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
     padding: 25px 10px;
     display: flex;
     flex-direction: column;
@@ -744,15 +745,14 @@ header {
 header h1 {
     margin: 0 0 15px 0;
     font-size: 28px;
-    color: #FFF2CC;
+    color: #4A2000;
 }
 
 header h2 {
     margin: 0;
     font-size: 23px;
-    color: #FFF2CC;
-}  
-
+    color: #4A2000;
+}
 
 footer {
     text-align: center;
@@ -1035,3 +1035,95 @@ footer {
     margin-top: 30px;
 }
 
+nav {
+    background: linear-gradient(135deg, #B34700, #FF8C00);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    display: inline-block;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+nav a:hover,
+nav a.active {
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    color: #5B2600;
+} 
+label {
+    color: #8B4513;
+} 
+/* FINAL ORANGE GRADIENT THEME */
+
+header {
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+}
+
+header h1,
+header h2 {
+    color: #4A2000;
+}
+
+/* Main navigation */
+.main-navigation {
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+}
+
+.main-navigation a {
+    color: #4A2000;
+}
+
+.main-navigation a:hover {
+    background: #FFD700;
+    color: #4A2000;
+}
+
+/* Information page navigation */
+.info-nav {
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+}
+
+.info-nav a {
+    color: #4A2000;
+}
+
+/* Contact form labels */
+.contact-section label {
+    color: #4A2000;
+}
+
+/* Information headings */
+.info-page h1,
+.info-page h2,
+.about-page h1,
+.terms-container h1,
+.terms-container h2 {
+    color: #4A2000;
+}
+
+/* Page content */
+.page-content {
+    background: #FFE0B2;
+    color: #4A2000;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+    color: #4A2000;
+} 
+.god-navigation,
+.devotional-navigation {
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+}
+
+.god-navigation a,
+.devotional-navigation a {
+    color: #4A2000;
+}
