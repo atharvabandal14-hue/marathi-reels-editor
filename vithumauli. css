@@ -253,51 +253,68 @@ footer {
   background: #d4af37;
   color: #ffffff;
 } 
+/* Beautiful Vitthal Quotes */
 
-body {
-  background-color: #fdf6e3;
-  color: #5b2600;
-  font-family: 'Noto Sans Devanagari', sans-serif;
-  line-height: 1.7;
-  margin: 0;
-  padding: 0 15px;
+.quotes-section {
+    margin: 35px 0;
 }
 
-h1, h2 {
-  color: #a84300;
-  text-align: center;
+.quotes-section h2 {
+    color: #8b2500;
+    font-size: 23px;
+    margin-bottom: 22px;
 }
 
-/* Card style for Suvichar quotes */
-.suvichar-card {
-  background: #fff8e8;
-  border-left: 5px solid #d4af37;
-  border-radius: 10px;
-  padding: 14px 18px;
-  margin: 14px auto;
-  max-width: 600px;
-  box-shadow: 0 3px 8px rgba(91, 38, 0, 0.08);
-  font-size: 1.05rem;
-  text-align: left;
+.quote {
+    background: linear-gradient(135deg, #fff8e8, #ffe3b8);
+    border: 2px solid #e6ae35;
+    border-left: 5px solid #d65a00;
+    border-radius: 15px;
+    padding: 20px 12px;
+    margin: 18px 0;
+    color: #713400;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(91, 38, 0, 0.10);
 }
 
-/* Chanting / Namsmaran box */
-.mantra-box {
-  background: linear-gradient(135deg, #fff8e8, #ffefc2);
-  border: 2px solid #d4af37;
-  border-radius: 14px;
-  padding: 18px;
-  margin: 20px auto;
-  max-width: 500px;
-  text-align: center;
-  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.2);
+.quote span {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 8px;
 }
 
-/* Keeps the chants inside .mantra-box neatly spaced */
-.mantra-box h2,
-.mantra-box p {
-  margin: 8px 0;
-  font-size: 1.25rem;
-  color: #a84300;
+.quote p {
+    line-height: 1.8;
 } 
+.naam-box {
+    background: linear-gradient(135deg, #8b2500, #d65a00, #ffad42);
+    border: 3px solid #d4a017;
+    border-radius: 18px;
+    padding: 20px 12px;
+    margin: 30px 0;
+}
 
+.naam-box h2 {
+    color: #ffdf75;
+    font-size: 22px;
+    margin: 5px 0 20px;
+}
+
+.naam-list {
+    background: #fff8e8;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.naam-list p {
+    background: #fff1d6;
+    color: #8b2500;
+    border: 1px solid #e6ae35;
+    border-radius: 10px;
+    padding: 12px 5px;
+    margin: 10px 0;
+    font-size: 17px;
+    font-weight: bold;
+}
