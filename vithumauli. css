@@ -56,15 +56,16 @@ h2 {
 
 .vitthal-image {
     display: block;
-    width: 90%;
-    max-width: 420px;
+    width: 70%;
+    max-width: 300px;
+    max-height: 400px;
     height: auto;
+    object-fit: contain;
     border: 4px solid #d4a017;
     border-radius: 15px;
     margin: 15px auto;
     box-shadow: 0 5px 18px rgba(91, 38, 0, 0.25);
 }
-
 .hero-caption {
     color: #b34b00;
     font-weight: bold;
@@ -198,7 +199,6 @@ footer {
 }
 
 /* Mobile Responsive */
-
 @media (max-width: 600px) {
 
     .main-header h1 {
@@ -215,7 +215,9 @@ footer {
     }
 
     .vitthal-image {
-        width: 96%;
+        width: 75%;
+        max-width: 260px;
+        max-height: 350px;
     }
 
     .info-box p {
