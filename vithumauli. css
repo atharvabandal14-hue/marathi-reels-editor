@@ -300,16 +300,4 @@ h1, h2 {
   font-size: 1.25rem;
   color: #a84300;
 } 
-.main-footer {
-  background: #fff8e8;
-  border-top: 2px solid #d4af37;
-  text-align: center;
-  padding: 18px 15px;
-  margin-top: 30px;
-  color: #5b2600;
-  font-weight: 600;
-}
 
-.main-footer p {
-  margin: 5px 0;
-}
