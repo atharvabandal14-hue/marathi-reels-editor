@@ -1118,6 +1118,48 @@ footer {
 .god-navigation a,
 .devotional-navigation a {
     color: #4A2000;
-} 
+}  
 
+/* Navigation Menu */
 
+.page-navigation {
+    background: linear-gradient(135deg, #ff9500, #ffc266);
+    padding: 25px 15px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 25px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px 35px;
+}
+
+.page-navigation a {
+    color: #542500;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px;
+}
+
+.page-navigation a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .page-navigation {
+        width: 90%;
+        gap: 15px 20px;
+        padding: 20px 10px;
+    }
+
+    .page-navigation a {
+        font-size: 15px;
+    }
+}
