@@ -189,13 +189,14 @@ h2 {
 }
 
 /* Footer */
-
 footer {
-    background: linear-gradient(135deg, #702000, #a84300);
+    background: linear-gradient(135deg, #702000, #a84300, #d65a00);
     color: #ffdf75;
-    padding: 22px 10px;
+    padding: 25px 12px;
     margin-top: 30px;
     border-top: 4px solid #d4a017;
+    text-align: center;
+    line-height: 1.8;
 }
 
 /* Mobile Responsive */
