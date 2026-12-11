@@ -253,9 +253,10 @@ footer {
   background: #d4af37;
   color: #ffffff;
 } 
+
 body {
-  background-color: #fdf6e3; /* Soft warm cream page background instead of stark white */
-  color: #5b2600; /* Deep warm brown text for easier reading */
+  background-color: #fdf6e3;
+  color: #5b2600;
   font-family: 'Noto Sans Devanagari', sans-serif;
   line-height: 1.7;
   margin: 0;
@@ -263,7 +264,7 @@ body {
 }
 
 h1, h2 {
-  color: #a84300; /* Rich saffron-maroon headings */
+  color: #a84300;
   text-align: center;
 }
 
@@ -277,6 +278,7 @@ h1, h2 {
   max-width: 600px;
   box-shadow: 0 3px 8px rgba(91, 38, 0, 0.08);
   font-size: 1.05rem;
+  text-align: left;
 }
 
 /* Chanting / Namsmaran box */
@@ -289,4 +291,12 @@ h1, h2 {
   max-width: 500px;
   text-align: center;
   box-shadow: 0 4px 12px rgba(212, 175, 55, 0.2);
+}
+
+/* Keeps the chants inside .mantra-box neatly spaced */
+.mantra-box h2,
+.mantra-box p {
+  margin: 8px 0;
+  font-size: 1.25rem;
+  color: #a84300;
 }
