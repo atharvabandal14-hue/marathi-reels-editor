@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -43,7 +44,7 @@ body {
     margin: 25px auto;
 }
 
-/* Vithumauli Hero Section */
+/* Hero */
 
 .hero {
     background: #fffaf0;
@@ -74,7 +75,7 @@ body {
     color: #a84300;
 }
 
-/* Vithumauli Information */
+/* Information */
 
 .info-box {
     background: #fff8e8;
@@ -99,7 +100,7 @@ body {
     font-size: 16px;
 }
 
-/* Quotes Section */
+/* Quotes */
 
 .quotes-section {
     background: linear-gradient(135deg, #fffaf0, #ffe9c7);
@@ -128,7 +129,7 @@ body {
     color: #713300;
 }
 
-/* Vitthal Naam Smaran */
+/* Naam Smaran */
 
 .naam-box {
     background: linear-gradient(135deg, #fff1d5, #ffdfad);
@@ -149,7 +150,7 @@ body {
     max-width: 500px;
 }
 
-/* Pages Section */
+/* Pages */
 
 .pages-section {
     background: #fff8e8;
@@ -178,7 +179,7 @@ body {
     transform: translateY(-2px);
 }
 
-/* WhatsApp Share Box */
+/* Share */
 
 .share-box {
     background: linear-gradient(135deg, #fff1d5, #ffe0b2);
@@ -191,7 +192,6 @@ body {
 .share-box h2 {
     color: #a84300;
     font-size: 21px;
-    margin-bottom: 12px;
 }
 
 .share-box p {
@@ -208,12 +208,10 @@ body {
     text-decoration: none;
     font-weight: bold;
     box-shadow: 0 3px 8px rgba(0,0,0,0.15);
-    transition: 0.3s;
 }
 
 .whatsapp-button:hover {
     background: #128C7E;
-    transform: translateY(-2px);
 }
 
 /* Footer */
