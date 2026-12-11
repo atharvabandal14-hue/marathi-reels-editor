@@ -353,18 +353,6 @@ footer {
     color: #5b2600;
     line-height: 1.6;
 }
-/* CSS */
-.whatsapp-btn {
-  display: inline-block;
-  background-color: #25D366; /* Or your cream/gold button style: #fff8e8 */
-  color: #ffffff;            /* Or #5b2600 if using cream background */
-  border: 2px solid #d4af37;
-  padding: 12px 24px;
-  border-radius: 25px;
-  text-decoration: none;
-  font-weight: bold;
-  margin-bottom: 15px;
-}
 
 /* CSS */
 .site-footer {
@@ -375,4 +363,25 @@ footer {
   padding: 20px 15px;
   margin-top: 30px;
 }
+.share-btn {
+  background-color: #fff8e8;
+  color: #5b2600;
+  border: 2px solid #d4af37;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
 
+.share-btn:hover,
+.share-btn:active {
+  background-color: #fdf0d5;
+  transform: scale(0.98);
+}
