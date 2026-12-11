@@ -248,20 +248,3 @@ body {
         padding: 9px 13px;
         font-size: 14px;
     }
-.share-section p {
-    color: #008B8B;
-    margin-bottom: 15px;
-}
-
-.whatsapp-button {
-    background-color: #008B8B;
-    color: white;
-    padding: 12px 20px;
-    border-radius: 8px;
-    text-decoration: none;
-    display: inline-block;
-}
-
-.whatsapp-button:hover {
-    background-color: #006666;
-}
