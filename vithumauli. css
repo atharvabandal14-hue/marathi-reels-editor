@@ -5,8 +5,12 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Noto Sans Devanagari', Arial, sans-serif;
     background: linear-gradient(135deg, #fff8e8, #ffe2b5);
     color: #5b2600;
     text-align: center;
@@ -16,332 +20,173 @@ body {
 /* Header */
 
 .main-header {
-    background: linear-gradient(135deg, #8b2500, #d65a00, #ffad42);
-    color: #fff8dc;
-    padding: 35px 15px;
-    border-bottom: 4px solid #e6ae35;
+    background: linear-gradient(135deg, #8b2500, #c45b00, #a84300);
+    color: gold;
+    padding: 30px 15px;
+    border-bottom: 5px solid #d4af37;
 }
 
 .main-header h1 {
     font-size: 30px;
-    color: #ffdf75;
     margin-bottom: 8px;
 }
 
 .main-header p {
-    font-size: 15px;
-    color: white;
+    color: #fff3d0;
+    font-size: 16px;
 }
 
-/* Main Container */
+/* Container */
 
 .container {
     width: 92%;
-    max-width: 850px;
+    max-width: 1000px;
     margin: 25px auto;
-    padding: 20px;
-    background: #fffdf6;
-    border: 3px solid #d4a017;
+}
+
+/* Hero */
+
+.hero {
+    background: #fffaf0;
+    padding: 25px 15px;
+    border: 2px solid #d4af37;
     border-radius: 18px;
-    box-shadow: 0 5px 20px rgba(91, 38, 0, 0.15);
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(91,38,0,0.12);
 }
 
-h2 {
-    color: #8b4513;
-    font-size: 23px;
-    margin: 22px 0 16px;
+.hero h2 {
+    color: #a84300;
+    font-size: 25px;
 }
 
-/* Vitthal Image */
-
-.vitthal-image {
-    display: block;
-    width: 70%;
-    max-width: 300px;
-    max-height: 400px;
+.hero img {
+    max-width: 450px;
+    width: 90%;
     height: auto;
-    object-fit: contain;
     border: 4px solid #d4a017;
     border-radius: 15px;
     margin: 15px auto;
-    box-shadow: 0 5px 18px rgba(91, 38, 0, 0.25);
-}
-.hero-caption {
-    color: #b34b00;
-    font-weight: bold;
-    font-size: 19px;
-    margin-bottom: 20px;
 }
 
-/* Information Section */
+.hero-caption {
+    font-size: 20px;
+    font-weight: bold;
+    color: #a84300;
+}
+
+/* Information */
 
 .info-box {
-    background: linear-gradient(135deg, #fff1d6, #ffe0aa);
-    border-left: 5px solid #c76a00;
-    border-radius: 12px;
-    padding: 20px;
-    margin: 25px 0;
-    text-align: left;
+    background: #fff8e8;
+    padding: 25px 20px;
+    border: 2px solid #e0b84f;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
 }
 
-.info-box h2 {
-    text-align: center;
-    margin-top: 0;
+.info-box h2,
+.quotes-section h2,
+.naam-box h2,
+.pages-section h2 {
+    color: #a84300;
+    margin-bottom: 18px;
+    font-size: 23px;
 }
 
 .info-box p {
-    font-size: 16px;
     margin: 12px 0;
-    color: #653000;
+    font-size: 16px;
 }
 
-/* Devotional Quotes */
+/* Quotes */
 
 .quotes-section {
-    margin: 30px 0;
+    background: linear-gradient(135deg, #fffaf0, #ffe9c7);
+    padding: 25px 18px;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    margin-bottom: 25px;
 }
 
 .quote {
-    background: linear-gradient(135deg, #fff8e8, #ffe3b8);
-    border: 1px solid #e6ae35;
-    border-radius: 12px;
-    padding: 18px 12px;
+    background: #fff;
+    border-left: 5px solid #e87516;
+    border-radius: 10px;
+    padding: 15px;
     margin: 15px 0;
-    color: #8b4513;
-    font-size: 18px;
-    font-weight: bold;
-    box-shadow: 0 3px 10px rgba(91, 38, 0, 0.08);
+    box-shadow: 0 2px 7px rgba(0,0,0,0.08);
 }
 
 .quote span {
-    font-size: 22px;
+    font-size: 24px;
+}
+
+.quote p {
+    font-size: 17px;
+    font-weight: 600;
+    color: #713300;
 }
 
 /* Naam Smaran */
 
 .naam-box {
-    background: linear-gradient(135deg, #8b2500, #d65a00, #f6a33a);
-    border: 3px solid #e6ae35;
+    background: linear-gradient(135deg, #fff1d5, #ffdfad);
+    padding: 25px 15px;
+    border: 2px solid #d4af37;
     border-radius: 15px;
-    padding: 20px 10px;
-    margin: 30px 0;
-}
-
-.naam-box h2 {
-    color: #ffdf75;
-}
-
-.naam-list {
-    background: #fff8e8;
-    border-radius: 10px;
-    padding: 15px;
-}
-
-.naam-list h3 {
-    color: #9b3500;
-    font-size: 18px;
-    margin: 12px 0;
-}
-
-/* Navigation */
-
-.pages-section {
-    margin: 30px 0;
-}
-
-.god-box {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    margin: 20px 0;
-}
-
-.god-box a {
-    display: inline-block;
-    text-decoration: none;
-    color: white;
-    background: linear-gradient(135deg, #a83200, #ed7900);
-    border: 2px solid #d4a017;
-    border-radius: 10px;
-    padding: 11px 17px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.god-box a:hover {
-    background: linear-gradient(135deg, #702000, #bd4a00);
-    transform: translateY(-3px);
-}
-
-/* Back Button */
-
-.back-button {
-    display: inline-block;
-    text-decoration: none;
-    background: linear-gradient(135deg, #8b2500, #e87500);
-    color: white;
-    padding: 12px 25px;
-    border-radius: 25px;
-    border: 2px solid #d4a017;
-    font-weight: bold;
-    margin: 20px 0;
-}
-
-/* Footer */
-footer {
-    background: linear-gradient(135deg, #702000, #a84300, #d65a00);
-    color: #ffdf75;
-    padding: 25px 12px;
-    margin-top: 30px;
-    border-top: 4px solid #d4a017;
-    text-align: center;
-    line-height: 1.8;
-}
-
-/* Mobile Responsive */
-@media (max-width: 600px) {
-
-    .main-header h1 {
-        font-size: 25px;
-    }
-
-    .container {
-        width: 94%;
-        padding: 13px;
-    }
-
-    h2 {
-        font-size: 20px;
-    }
-
-    .vitthal-image {
-        width: 75%;
-        max-width: 260px;
-        max-height: 350px;
-    }
-
-    .info-box p {
-        font-size: 15px;
-    }
-
-    .quote {
-        font-size: 16px;
-    }
-
-    .god-box {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .god-box a {
-        text-align: center;
-    }
-} 
-.nav-box {
-  text-decoration: none;
-  background: #fff8e8;
-  color: #5b2600;
-  border: 2px solid #d4af37;
-  padding: 10px 18px;
-  border-radius: 10px;
-  font-weight: bold;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-  transition: 0.2s;
-}
-
-.nav-box:hover {
-  background: #d4af37;
-  color: #ffffff;
-} 
-/* Beautiful Vitthal Quotes */
-
-.quotes-section {
-    margin: 35px 0;
-}
-
-.quotes-section h2 {
-    color: #8b2500;
-    font-size: 23px;
-    margin-bottom: 22px;
-}
-
-.quote {
-    background: linear-gradient(135deg, #fff8e8, #ffe3b8);
-    border: 2px solid #e6ae35;
-    border-left: 5px solid #d65a00;
-    border-radius: 15px;
-    padding: 20px 12px;
-    margin: 18px 0;
-    color: #713400;
-    font-size: 17px;
-    font-weight: bold;
-    text-align: center;
-    box-shadow: 0 4px 12px rgba(91, 38, 0, 0.10);
-}
-
-.quote span {
-    display: block;
-    font-size: 25px;
-    margin-bottom: 8px;
-}
-
-.quote p {
-    line-height: 1.8;
-} 
-.naam-box {
-    background: linear-gradient(135deg, #8b2500, #d65a00, #ffad42);
-    border: 3px solid #d4a017;
-    border-radius: 18px;
-    padding: 20px 12px;
-    margin: 30px 0;
-}
-
-.naam-box h2 {
-    color: #ffdf75;
-    font-size: 22px;
-    margin: 5px 0 20px;
-}
-
-.naam-list {
-    background: #fff8e8;
-    border-radius: 12px;
-    padding: 12px;
+    margin-bottom: 25px;
 }
 
 .naam-list p {
-    background: #fff1d6;
-    color: #8b2500;
-    border: 1px solid #e6ae35;
+    background: #fffaf0;
+    color: #a84300;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px auto;
     border-radius: 10px;
-    padding: 12px 5px;
-    margin: 10px 0;
-    font-size: 17px;
-    font-weight: bold;
-} 
-
-/* Back To Top */
-
-#backToTop {
-    position: fixed;
-    bottom: 20px;
-    right: 15px;
-    background: linear-gradient(135deg, #8b2500, #e87500);
-    color: white;
-    border: 2px solid #d4a017;
-    border-radius: 25px;
-    padding: 11px 17px;
-    font-weight: bold;
-    cursor: pointer;
-    z-index: 1000;
+    max-width: 500px;
 }
-.share-box {
-    background: linear-gradient(135deg, #fff0d6, #ffe0b2);
-    border: 2px solid #d4a017;
-    border-radius: 18px;
+
+/* Pages */
+
+.pages-section {
+    background: #fff8e8;
     padding: 25px 15px;
-    margin: 30px 15px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.pages-section a {
+    display: inline-block;
+    text-decoration: none;
+    background: #fff8e8;
+    color: #5b2600;
+    border: 2px solid #d4af37;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.pages-section a:hover {
+    background: #a84300;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Share */
+
+.share-box {
+    background: linear-gradient(135deg, #fff1d5, #ffe0b2);
+    padding: 25px 15px;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    margin: 25px auto;
 }
 
 .share-box h2 {
@@ -350,38 +195,124 @@ footer {
 }
 
 .share-box p {
+    margin: 12px 0;
+}
+
+.whatsapp-button {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.whatsapp-button:hover {
+    background: #128C7E;
+}
+
+/* Footer */
+
+.footer {
+    background: linear-gradient(135deg, #8b2500, #a84300);
+    color: gold;
+    padding: 25px 10px;
+    border-top: 4px solid #d4af37;
+    margin-top: 25px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* Back To Top */
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 15px;
+    background: #a84300;
+    color: white;
+    padding: 10px 15px;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .main-header h1 {
+        font-size: 24px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .info-box h2,
+    .quotes-section h2,
+    .naam-box h2,
+    .pages-section h2 {
+        font-size: 20px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .quote p {
+        font-size: 15px;
+    }
+
+    .pages-section a {
+        padding: 9px 13px;
+        font-size: 14px;
+    }
+} 
+
+/* WhatsApp Share Box */
+
+.share-box {
+    background: linear-gradient(135deg, #fff1d5, #ffe0b2);
+    padding: 25px 15px;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    margin: 25px auto;
+}
+
+.share-box h2 {
+    color: #a84300;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.share-box p {
+    margin: 12px 0;
     color: #5b2600;
-    line-height: 1.6;
 }
 
-/* CSS */
-.site-footer {
-  background-color: #fff8e8; /* Warm cream matching your theme */
-  border-top: 2px solid #d4af37;
-  color: #5b2600;
-  text-align: center;
-  padding: 20px 15px;
-  margin-top: 30px;
-}
-.share-btn {
-  background-color: #fff8e8;
-  color: #5b2600;
-  border: 2px solid #d4af37;
-  border-radius: 12px;
-  padding: 12px 24px;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
-  transition: transform 0.2s ease, background-color 0.2s ease;
+.whatsapp-button {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    transition: 0.3s;
 }
 
-.share-btn:hover,
-.share-btn:active {
-  background-color: #fdf0d5;
-  transform: scale(0.98);
+.whatsapp-button:hover {
+    background: #128C7E;
+    transform: translateY(-2px);
 }
+
