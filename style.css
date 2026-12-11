@@ -1136,4 +1136,242 @@ footer {
 .god-navigation a,
 .devotional-navigation a {
     color: #4A2000;
+} 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff8e8, #ffe2b5);
+    color: #5b2600;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* Header */
+
+.main-header {
+    background: linear-gradient(135deg, #8b2500, #d65a00, #ffad42);
+    color: #fff8dc;
+    padding: 35px 15px;
+    border-bottom: 4px solid #e6ae35;
+}
+
+.main-header h1 {
+    font-size: 30px;
+    color: #ffdf75;
+    margin-bottom: 8px;
+}
+
+.main-header p {
+    font-size: 15px;
+    color: white;
+}
+
+/* Main Container */
+
+.container {
+    width: 92%;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 20px;
+    background: #fffdf6;
+    border: 3px solid #d4a017;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(91, 38, 0, 0.15);
+}
+
+h2 {
+    color: #8b4513;
+    font-size: 23px;
+    margin: 22px 0 16px;
+}
+
+/* Vitthal Image */
+
+.vitthal-image {
+    display: block;
+    width: 90%;
+    max-width: 420px;
+    height: auto;
+    border: 4px solid #d4a017;
+    border-radius: 15px;
+    margin: 15px auto;
+    box-shadow: 0 5px 18px rgba(91, 38, 0, 0.25);
+}
+
+.hero-caption {
+    color: #b34b00;
+    font-weight: bold;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+/* Information Section */
+
+.info-box {
+    background: linear-gradient(135deg, #fff1d6, #ffe0aa);
+    border-left: 5px solid #c76a00;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.info-box h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.info-box p {
+    font-size: 16px;
+    margin: 12px 0;
+    color: #653000;
+}
+
+/* Devotional Quotes */
+
+.quotes-section {
+    margin: 30px 0;
+}
+
+.quote {
+    background: linear-gradient(135deg, #fff8e8, #ffe3b8);
+    border: 1px solid #e6ae35;
+    border-radius: 12px;
+    padding: 18px 12px;
+    margin: 15px 0;
+    color: #8b4513;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(91, 38, 0, 0.08);
+}
+
+.quote span {
+    font-size: 22px;
+}
+
+/* Naam Smaran */
+
+.naam-box {
+    background: linear-gradient(135deg, #8b2500, #d65a00, #f6a33a);
+    border: 3px solid #e6ae35;
+    border-radius: 15px;
+    padding: 20px 10px;
+    margin: 30px 0;
+}
+
+.naam-box h2 {
+    color: #ffdf75;
+}
+
+.naam-list {
+    background: #fff8e8;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.naam-list h3 {
+    color: #9b3500;
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+/* Navigation */
+
+.pages-section {
+    margin: 30px 0;
+}
+
+.god-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.god-box a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #a83200, #ed7900);
+    border: 2px solid #d4a017;
+    border-radius: 10px;
+    padding: 11px 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.god-box a:hover {
+    background: linear-gradient(135deg, #702000, #bd4a00);
+    transform: translateY(-3px);
+}
+
+/* Back Button */
+
+.back-button {
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #8b2500, #e87500);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: 2px solid #d4a017;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Footer */
+
+footer {
+    background: linear-gradient(135deg, #702000, #a84300);
+    color: #ffdf75;
+    padding: 22px 10px;
+    margin-top: 30px;
+    border-top: 4px solid #d4a017;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .main-header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        width: 94%;
+        padding: 13px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .vitthal-image {
+        width: 96%;
+    }
+
+    .info-box p {
+        font-size: 15px;
+    }
+
+    .quote {
+        font-size: 16px;
+    }
+
+    .god-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .god-box a {
+        text-align: center;
+    }
+}
+
