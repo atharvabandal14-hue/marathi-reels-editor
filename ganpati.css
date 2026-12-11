@@ -247,4 +247,17 @@ body {
     .pages-section a {
         padding: 9px 13px;
         font-size: 14px;
-    }
+    } 
+    .whatsapp-button {
+    background-color: #008B8B;
+    color: white;
+    padding: 12px 20px;
+    border: 2px solid #006666;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.whatsapp-button:hover {
+    background-color: #006666;
+}
