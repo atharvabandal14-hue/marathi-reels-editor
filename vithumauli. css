@@ -44,7 +44,7 @@ body {
     margin: 25px auto;
 }
 
-/* Hero */
+/* Vithumauli Hero Section */
 
 .hero {
     background: #fffaf0;
@@ -75,7 +75,7 @@ body {
     color: #a84300;
 }
 
-/* Information */
+/* Vithumauli Information */
 
 .info-box {
     background: #fff8e8;
@@ -100,7 +100,7 @@ body {
     font-size: 16px;
 }
 
-/* Quotes */
+/* Quotes Section */
 
 .quotes-section {
     background: linear-gradient(135deg, #fffaf0, #ffe9c7);
@@ -129,7 +129,7 @@ body {
     color: #713300;
 }
 
-/* Naam Smaran */
+/* Vitthal Naam Smaran */
 
 .naam-box {
     background: linear-gradient(135deg, #fff1d5, #ffdfad);
@@ -150,7 +150,7 @@ body {
     max-width: 500px;
 }
 
-/* Pages */
+/* Pages Section */
 
 .pages-section {
     background: #fff8e8;
@@ -179,7 +179,7 @@ body {
     transform: translateY(-2px);
 }
 
-/* Share */
+/* WhatsApp Share Box */
 
 .share-box {
     background: linear-gradient(135deg, #fff1d5, #ffe0b2);
@@ -192,6 +192,7 @@ body {
 .share-box h2 {
     color: #a84300;
     font-size: 21px;
+    margin-bottom: 12px;
 }
 
 .share-box p {
@@ -208,10 +209,12 @@ body {
     text-decoration: none;
     font-weight: bold;
     box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    transition: 0.3s;
 }
 
 .whatsapp-button:hover {
     background: #128C7E;
+    transform: translateY(-2px);
 }
 
 /* Footer */
@@ -275,44 +278,4 @@ body {
         padding: 9px 13px;
         font-size: 14px;
     }
-} 
-
-/* WhatsApp Share Box */
-
-.share-box {
-    background: linear-gradient(135deg, #fff1d5, #ffe0b2);
-    padding: 25px 15px;
-    border: 2px solid #d4af37;
-    border-radius: 15px;
-    margin: 25px auto;
 }
-
-.share-box h2 {
-    color: #a84300;
-    font-size: 21px;
-    margin-bottom: 12px;
-}
-
-.share-box p {
-    margin: 12px 0;
-    color: #5b2600;
-}
-
-.whatsapp-button {
-    display: inline-block;
-    background: #25D366;
-    color: white;
-    padding: 12px 22px;
-    border-radius: 10px;
-    text-decoration: none;
-    font-weight: bold;
-    border: none;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
-    transition: 0.3s;
-}
-
-.whatsapp-button:hover {
-    background: #128C7E;
-    transform: translateY(-2px);
-}
-
