@@ -360,3 +360,57 @@ footer {
     cursor: pointer;
     z-index: 1000;
 }
+.share-box {
+    background: linear-gradient(135deg, #fff0d6, #ffe0b2);
+    border: 2px solid #d4a017;
+    border-radius: 18px;
+    padding: 25px 15px;
+    margin: 30px 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.share-box h2 {
+    color: #a84300;
+    font-size: 21px;
+}
+
+.share-box p {
+    color: #5b2600;
+    line-height: 1.6;
+}
+
+.whatsapp-button {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+.footer {
+    background: linear-gradient(135deg, #8B2500, #FF8C00);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 30px;
+    border-radius: 15px 15px 0 0;
+}
+
+.footer p {
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+.back-to-top {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    background: linear-gradient(135deg, #A84300, #FF8C00);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
