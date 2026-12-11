@@ -1002,12 +1002,22 @@ h2 {
     color: #8B4513;
 }
 
+
 .vitthal-image {
     width: 90%;
     max-width: 420px;
+    height: auto;
     border: 4px solid #D4A017;
-    border-radius: 15px;
-    margin: 15px auto;
+    border-radius: 20px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 6px 18px rgba(139, 69, 19, 0.30);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vitthal-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(139, 69, 19, 0.40);
 }
 
 .info-box {
