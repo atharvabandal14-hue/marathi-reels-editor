@@ -353,39 +353,26 @@ footer {
     color: #5b2600;
     line-height: 1.6;
 }
-
-.whatsapp-button {
-    display: inline-block;
-    background: #25D366;
-    color: white;
-    text-decoration: none;
-    padding: 13px 22px;
-    border-radius: 30px;
-    font-weight: bold;
-}
-.footer {
-    background: linear-gradient(135deg, #8B2500, #FF8C00);
-    color: white;
-    text-align: center;
-    padding: 25px 10px;
-    margin-top: 30px;
-    border-radius: 15px 15px 0 0;
+/* CSS */
+.whatsapp-btn {
+  display: inline-block;
+  background-color: #25D366; /* Or your cream/gold button style: #fff8e8 */
+  color: #ffffff;            /* Or #5b2600 if using cream background */
+  border: 2px solid #d4af37;
+  padding: 12px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-bottom: 15px;
 }
 
-.footer p {
-    margin: 8px 0;
-    font-weight: bold;
+/* CSS */
+.site-footer {
+  background-color: #fff8e8; /* Warm cream matching your theme */
+  border-top: 2px solid #d4af37;
+  color: #5b2600;
+  text-align: center;
+  padding: 20px 15px;
+  margin-top: 30px;
 }
 
-.back-to-top {
-    display: block;
-    width: fit-content;
-    margin: 20px auto;
-    background: linear-gradient(135deg, #A84300, #FF8C00);
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 25px;
-    font-weight: bold;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
-}
