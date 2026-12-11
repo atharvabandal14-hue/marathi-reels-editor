@@ -278,4 +278,23 @@ body {
         padding: 9px 13px;
         font-size: 14px;
     }
+} 
+
+.back-home {
+    display: inline-block;
+    background-color: #008B8B;
+    color: white;
+    padding: 10px 20px;
+    border: 2px solid #006666;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    background-color: #006666;
+}
+
+.back-home-section {
+    text-align: center;
+    margin: 18px auto;
 }
