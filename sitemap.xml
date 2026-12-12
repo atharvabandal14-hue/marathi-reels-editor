@@ -1,20 +1,45 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://atharvabandal14-hue.github.io/</loc>
-    <priority>1.0</priority>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/</loc>
   </url>
 
   <url>
-    <loc>https://atharvabandal14-hue.github.io/about.html</loc>
-    <priority>0.5</priority>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/about.html</loc>
   </url>
 
   <url>
-    <loc>https://atharvabandal14-hue.github.io/terms.html</loc>
-    <priority>0.5</priority>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/contact.html</loc>
+  </url>
+
+  <url>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/disclaimer.html</loc>
+  </url>
+
+  <url>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/ganpati.html</loc>
+  </url>
+
+  <url>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/hanuman.html</loc>
+  </url>
+
+  <url>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/privacy-policy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/swami-samarth.html</loc>
+  </url>
+
+  <url>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/terms.html</loc>
+  </url>
+
+  <url>
+    <loc>https://atharvabandal14-hue.github.io/marathi-reels-editor/vithumauli.html</loc>
   </url>
 
 </urlset>
+
