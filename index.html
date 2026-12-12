@@ -196,32 +196,53 @@
     </p>
     <p>Thank you for visiting ❤️</p>
 </section> 
-    
-<section id="share-website">
-    <h2>📲 Share Our Website</h2>
-    <p>Share our devotional website with your friends and family!</p>
+ 
+<div style="text-align:center;">
 
-    <button onclick="shareWebsite()">
-        📤 Share Website
-    </button>
-</section>
+<button onclick="shareWebsite()">
+📤 Share Website
+</button>
+
+<button onclick="shareOnInstagram()">
+📸 Share on Instagram
+</button>
+
+</div>
 
 <script>
-function shareWebsite() {
+const websiteURL =
+"https://atharvabandal14-hue.github.io/marathi-reels-editor/";
+
+async function shareWebsite() {
+    const data = {
+        title: "Marathi Reels Editor",
+        text: "🙏 Visit my devotional website!",
+        url: websiteURL
+    };
+
     if (navigator.share) {
-        navigator.share({
-            title: 'Marathi Reels Editor',
-            text: 'Visit our devotional website!',
-            url: 'https://atharvabandal14-hue.github.io/marathi-reels-editor/'
-        });
+        try {
+            await navigator.share(data);
+        } catch (err) {
+            console.log(err);
+        }
     } else {
-        navigator.clipboard.writeText(
-            'https://atharvabandal14-hue.github.io/marathi-reels-editor/'
-        ).then(() => alert('Website link copied!'));
+        await navigator.clipboard.writeText(websiteURL);
+        alert("Website link copied!");
+    }
+}
+
+async function shareOnInstagram() {
+    try {
+        await navigator.clipboard.writeText(websiteURL);
+        alert("Website link copied! Paste it in Instagram DM.");
+        window.location.href =
+        "https://www.instagram.com/direct/inbox/";
+    } catch (err) {
+        alert("Please copy the website link manually.");
     }
 }
 </script>
-
     <section id="feedback">
     <h2>💬 Share Your Feedback</h2>
     <p>We would love to hear from you!</p>
