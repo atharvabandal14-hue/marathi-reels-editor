@@ -363,4 +363,21 @@ footer p {
         font-size: 15px;
     }
 
+} 
+.watch-btn {
+    display: block;
+    width: fit-content;
+    margin: 15px auto;
+    padding: 12px 25px;
+    background: #c94f00;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.watch-btn:hover {
+    background: #812e00;
+    transform: translateY(-2px);
 }
