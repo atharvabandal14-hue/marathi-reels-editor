@@ -150,16 +150,19 @@ body {
 .content-card li {
     margin-bottom: 10px;
     padding-left: 4px;
-}  
+}   
 
-/* INSTAGRAM REELS */
+/* SWAMI SAMARTH INSTAGRAM REELS */
 
 .reels-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    align-items: flex-start;
     gap: 20px;
-    padding: 15px;
+    width: 100%;
+    padding: 20px 10px;
+    box-sizing: border-box;
 }
 
 .reel-box {
@@ -168,6 +171,8 @@ body {
     min-width: 0;
     display: flex;
     justify-content: center;
+    align-items: flex-start;
+    overflow: visible;
 }
 
 .reel-box .instagram-media {
@@ -175,16 +180,68 @@ body {
     max-width: 400px;
     min-width: 0;
     margin: 0 auto;
+    border: none;
+    border-radius: 12px;
 }
+
+/* MORE REELS TEXT */
 
 .more-reels {
     text-align: center;
-    margin: 20px 0;
+    margin: 20px 10px;
+    font-size: 16px;
+    line-height: 1.6;
 }
 
-@media (max-width: 600px) {
+/* INSTAGRAM BUTTON */
+
+.content-link {
+    display: block;
+    width: fit-content;
+    margin: 15px auto;
+    padding: 12px 25px;
+    background: #C13584;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.content-link:hover {
+    background: #833AB4;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .reels-container {
+        gap: 15px;
+    }
+
     .reel-box {
-        max-width: 100%;
+        max-width: 380px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .reels-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 10px 5px;
+    }
+
+    .reel-box {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .reel-box .instagram-media {
+        width: 100%;
+        max-width: 400px;
     }
 }
 
