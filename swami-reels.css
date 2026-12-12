@@ -1,0 +1,370 @@
+
+/* =================================
+   SWAMI SAMARTH REELS WEBSITE
+   Marathi Reels Editor
+================================= */
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    background: #fff8ed;
+    color: #44210c;
+    line-height: 1.7;
+}
+
+
+/* HEADER */
+
+.header {
+    background: linear-gradient(135deg, #a84300, #e87516, #ffad42);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    background: #7c2d00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 8px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #ffb347;
+    color: #572000;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 45px 20px;
+    background: linear-gradient(135deg, #fff0d5, #ffe0ad);
+}
+
+.hero h2 {
+    color: #a84300;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 16px;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+
+/* CONTENT CARDS */
+
+.content-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    border: 1px solid #f3d4ad;
+    box-shadow: 0 4px 14px rgba(120,55,0,0.08);
+    transition: 0.3s;
+}
+
+.content-card:hover {
+    box-shadow: 0 7px 20px rgba(120,55,0,0.13);
+}
+
+.content-card h2 {
+    color: #a84300;
+    font-size: 23px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ffcf91;
+    padding-bottom: 9px;
+}
+
+.content-card h3 {
+    color: #a84300;
+    margin: 18px 0 8px;
+    font-size: 19px;
+}
+
+.content-card p {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.content-card ul {
+    padding-left: 25px;
+}
+
+.content-card li {
+    margin-bottom: 10px;
+    padding-left: 4px;
+}
+
+
+/* INSTAGRAM REELS */
+
+.reels-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.reel-box {
+    width: 100%;
+    max-width: 330px;
+    min-width: 0;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.instagram-media {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+
+/* MORE REELS */
+
+.more-reels {
+    text-align: center;
+    color: #713000;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 22px 0 12px;
+}
+
+
+/* CONTENT LINK */
+
+.content-link {
+    display: block;
+    width: fit-content;
+    margin: 15px auto;
+    background: #c94f00;
+    color: white;
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.content-link:hover {
+    background: #812e00;
+    transform: translateY(-2px);
+}
+
+
+/* DEVOTIONAL MESSAGE */
+
+.devotional-message {
+    text-align: center;
+    background: linear-gradient(135deg, #a84300, #ed801e);
+    color: white;
+    padding: 30px 20px;
+    margin: 25px 0;
+    border-radius: 14px;
+    box-shadow: 0 5px 14px rgba(120,55,0,0.15);
+}
+
+.devotional-message h2 {
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.devotional-message p {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+
+/* SHARE BUTTON */
+
+button {
+    display: block;
+    margin: 18px auto 5px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #c94f00;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #812e00;
+    transform: translateY(-2px);
+}
+
+
+/* BACK TO HOME */
+
+.back-home {
+    text-align: center;
+    margin: 25px auto;
+}
+
+.back-home a {
+    display: inline-block;
+    background: #a84300;
+    color: white;
+    padding: 11px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-home a:hover {
+    background: #672400;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #652500;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 27px 12px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .navbar {
+        gap: 5px;
+        padding: 10px 5px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 7px 10px;
+    }
+
+    .hero {
+        padding: 32px 15px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .content-card {
+        padding: 18px;
+        margin-bottom: 18px;
+    }
+
+    .content-card h2 {
+        font-size: 20px;
+    }
+
+    .reel-box {
+        max-width: 100%;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+
+    .content-card {
+        padding: 14px;
+    }
+
+    .hero p,
+    .content-card p {
+        font-size: 15px;
+    }
+
+}
