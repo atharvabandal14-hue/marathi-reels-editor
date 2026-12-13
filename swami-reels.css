@@ -148,16 +148,7 @@ body {
 
 /* SWAMI SAMARTH INSTAGRAM REELS */  
 
-.reel-banner {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    margin: 15px auto 20px;
-    border-radius: 12px;
-    border: 2px solid #ffcf91;
-    box-shadow: 0 4px 12px rgba(120, 55, 0, 0.12);
-}
+
 .reel-thumb {
     width: 100%;
     height: auto;
@@ -224,19 +215,32 @@ body {
     font-size: 14px;
     transition: 0.3s;
 }
-
-.watch-btn:hover {
-    background: #812e00;
-    transform: translateY(-2px);
-}
-
+.reel-card img {
+  width: 100%;
+  max-width: 280px; /* Adjust to match your card width */
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+} 
 /* MORE REELS TEXT */
 
-.more-reels {
+/* Target this specific banner image or all images inside your main container */
+.reels-section img, 
+img[alt="श्री स्वामी समर्थ भक्ती Reel"] {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px; /* Matches your card style */
+  margin: 15px auto;
+}.more-reels {
     text-align: center;
     margin: 20px 10px;
     font-size: 16px;
     line-height: 1.6;
+}
+.watch-btn:hover {
+    background: #812e00;
+    transform: translateY(-2px);
 }
 
 /* CONTENT LINK */
