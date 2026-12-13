@@ -1,3 +1,4 @@
+
 /* =================================
    SWAMI SAMARTH REELS WEBSITE
    Marathi Reels Editor
@@ -13,7 +14,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 80px;
+    scroll-padding-top: 100px;
 }
 
 body {
@@ -21,6 +22,11 @@ body {
     background: #fff8ed;
     color: #44210c;
     line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
 }
 
 /* HEADER */
@@ -112,6 +118,7 @@ body {
     border: 1px solid #f3d4ad;
     box-shadow: 0 4px 14px rgba(120,55,0,0.08);
     transition: 0.3s;
+    overflow-wrap: break-word;
 }
 
 .content-card:hover {
@@ -146,37 +153,26 @@ body {
     padding-left: 4px;
 }
 
-/* SWAMI SAMARTH INSTAGRAM REELS */  
+/* REELS SECTION */
 
-
-.reel-thumb {
-    width: 100%;
-    height: auto;
-    border-radius: 10px;
-    margin-bottom: 12px;
-    border: 1px solid #ffcf91;
-    display: block;
-}
 .reels-container {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 300px));
     justify-content: center;
     align-items: stretch;
-    gap: 20px;
+    gap: 22px;
     width: 100%;
     padding: 20px 10px;
-    box-sizing: border-box;
 }
 
 .reel-card {
     background: #fff8ed;
     border: 1px solid #f3d4ad;
     border-radius: 12px;
-    padding: 22px 18px;
+    padding: 18px;
     width: 100%;
-    max-width: 300px;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(120, 55, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(120,55,0,0.08);
     transition: 0.3s;
     display: flex;
     flex-direction: column;
@@ -185,13 +181,12 @@ body {
 
 .reel-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 6px 16px rgba(120, 55, 0, 0.14);
+    box-shadow: 0 6px 16px rgba(120,55,0,0.14);
 }
 
 .reel-card h3 {
     color: #a84300;
     font-size: 18px;
-    margin-top: 0;
     margin-bottom: 8px;
 }
 
@@ -200,11 +195,36 @@ body {
     margin-bottom: 16px;
 }
 
+/* REEL IMAGES */
+
+.reel-thumb,
+.reel-card img,
+.reels-section img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    margin: 12px auto;
+    border: 1px solid #ffcf91;
+}
+
+/* INSTAGRAM EMBEDS */
+
+.instagram-media {
+    width: 100%;
+    max-width: 400px;
+    min-width: 0;
+    margin: 12px auto;
+}
+
 /* WATCH BUTTON */
 
 .watch-btn {
     display: inline-block;
     width: fit-content;
+    max-width: 100%;
     margin: 0 auto;
     padding: 11px 22px;
     background: #c94f00;
@@ -215,32 +235,19 @@ body {
     font-size: 14px;
     transition: 0.3s;
 }
-.reel-card img {
-  width: 100%;
-  max-width: 280px; /* Adjust to match your card width */
-  height: auto;
-  object-fit: cover;
-  border-radius: 10px;
-} 
-/* MORE REELS TEXT */
 
-/* Target this specific banner image or all images inside your main container */
-.reels-section img, 
-img[alt="श्री स्वामी समर्थ भक्ती Reel"] {
-  max-width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 12px; /* Matches your card style */
-  margin: 15px auto;
-}.more-reels {
+.watch-btn:hover {
+    background: #812e00;
+    transform: translateY(-2px);
+}
+
+/* MORE REELS */
+
+.more-reels {
     text-align: center;
     margin: 20px 10px;
     font-size: 16px;
     line-height: 1.6;
-}
-.watch-btn:hover {
-    background: #812e00;
-    transform: translateY(-2px);
 }
 
 /* CONTENT LINK */
@@ -248,6 +255,7 @@ img[alt="श्री स्वामी समर्थ भक्ती Reel"] 
 .content-link {
     display: block;
     width: fit-content;
+    max-width: 100%;
     margin: 15px auto;
     background: #c94f00;
     color: white;
@@ -290,6 +298,7 @@ img[alt="श्री स्वामी समर्थ भक्ती Reel"] 
 
 button {
     display: block;
+    max-width: 100%;
     margin: 18px auto 5px;
     padding: 12px 25px;
     border: none;
@@ -344,7 +353,7 @@ footer p {
     font-size: 15px;
 }
 
-/* RESPONSIVE DESIGN */
+/* TABLET */
 
 @media (max-width: 768px) {
 
@@ -357,7 +366,7 @@ footer p {
     }
 
     .navbar {
-        gap: 5px;
+        gap: 6px;
         padding: 10px 5px;
     }
 
@@ -389,25 +398,49 @@ footer p {
     }
 }
 
+/* MOBILE */
+
 @media (max-width: 600px) {
 
     .reels-container {
-        flex-direction: column;
-        align-items: center;
+        grid-template-columns: minmax(0, 1fr);
         gap: 16px;
         padding: 10px 5px;
     }
 
     .reel-card {
         width: 100%;
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .instagram-media {
         max-width: 100%;
     }
+
+    .devotional-message {
+        padding: 24px 14px;
+    }
+
+    .devotional-message h2 {
+        font-size: 21px;
+    }
 }
+
+/* SMALL MOBILE */
 
 @media (max-width: 400px) {
 
     .header h1 {
         font-size: 22px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .navbar {
+        gap: 4px;
     }
 
     .navbar a {
@@ -419,8 +452,36 @@ footer p {
         padding: 14px;
     }
 
+    .hero h2 {
+        font-size: 21px;
+    }
+
     .hero p,
     .content-card p {
         font-size: 15px;
     }
-} 
+
+    .reel-card {
+        padding: 14px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 11px 20px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
+    }
+}
