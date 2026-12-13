@@ -279,3 +279,19 @@ body {
         font-size: 14px;
     }
 }
+.swami-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px auto;
+}
+
+.swami-links a {
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+    color: #4A2000;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+}
