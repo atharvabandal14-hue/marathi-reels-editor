@@ -134,6 +134,21 @@ nav a {
     max-width: 400px;
     min-width: 0;
     margin: 10px auto;
+} 
+/* INSTAGRAM VIDEO */
+
+.instagram-video {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.instagram-video .instagram-media {
+    width: 100%;
+    max-width: 400px;
+    min-width: 0;
+    margin: 10px auto;
 }
 
 /* PHOTO GRID */
