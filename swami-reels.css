@@ -2,9 +2,13 @@
 /* =================================
    SWAMI SAMARTH REELS WEBSITE
    Marathi Reels Editor
+   FINAL RESPONSIVE CSS
 ================================= */
 
-/* GLOBAL */
+
+/* =================================
+   1. GLOBAL
+================================= */
 
 * {
     margin: 0;
@@ -27,12 +31,21 @@ body {
 
 img {
     max-width: 100%;
+    height: auto;
 }
 
-/* HEADER */
+
+/* =================================
+   2. HEADER
+================================= */
 
 .header {
-    background: linear-gradient(135deg, #a84300, #e87516, #ffad42);
+    background: linear-gradient(
+        135deg,
+        #a84300,
+        #e87516,
+        #ffad42
+    );
     color: white;
     text-align: center;
     padding: 35px 15px;
@@ -49,7 +62,10 @@ img {
     letter-spacing: 0.5px;
 }
 
-/* NAVIGATION */
+
+/* =================================
+   3. NAVIGATION
+================================= */
 
 .navbar {
     background: #7c2d00;
@@ -80,12 +96,19 @@ img {
     color: #572000;
 }
 
-/* HERO SECTION */
+
+/* =================================
+   4. HERO SECTION
+================================= */
 
 .hero {
     text-align: center;
     padding: 45px 20px;
-    background: linear-gradient(135deg, #fff0d5, #ffe0ad);
+    background: linear-gradient(
+        135deg,
+        #fff0d5,
+        #ffe0ad
+    );
 }
 
 .hero h2 {
@@ -100,7 +123,10 @@ img {
     font-size: 16px;
 }
 
-/* MAIN CONTAINER */
+
+/* =================================
+   5. MAIN CONTAINER
+================================= */
 
 .container {
     width: 92%;
@@ -108,10 +134,13 @@ img {
     margin: 30px auto;
 }
 
-/* CONTENT CARDS */
+
+/* =================================
+   6. CONTENT CARDS
+================================= */
 
 .content-card {
-    background: white;
+    background: #ffffff;
     padding: 25px;
     margin-bottom: 25px;
     border-radius: 14px;
@@ -153,11 +182,78 @@ img {
     padding-left: 4px;
 }
 
-/* REELS SECTION */
+
+/* =================================
+   7. SWAMI MANTRA BOX
+================================= */
+
+.mantra-box {
+    background: #ffffff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 20px;
+    border: 1px solid #f3d4ad;
+    box-shadow: 0 4px 14px rgba(120,55,0,0.08);
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+.mantra-box h2 {
+    color: #a84300;
+    font-size: 27px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #ffcf91;
+    padding-bottom: 12px;
+}
+
+.mantra-box p {
+    color: #44210c;
+    font-size: 20px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+
+/* =================================
+   8. MORE QUOTES BOX
+================================= */
+
+.more-quotes {
+    background: #ffffff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 20px;
+    border: 1px solid #f3d4ad;
+    box-shadow: 0 4px 14px rgba(120,55,0,0.08);
+    overflow-wrap: break-word;
+}
+
+.more-quotes h2 {
+    color: #a84300;
+    font-size: 28px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ffcf91;
+    padding-bottom: 12px;
+}
+
+.more-quotes p {
+    color: #44210c;
+    font-size: 20px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   9. REELS SECTION
+================================= */
 
 .reels-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 300px));
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 260px), 300px)
+    );
     justify-content: center;
     align-items: stretch;
     gap: 22px;
@@ -195,7 +291,10 @@ img {
     margin-bottom: 16px;
 }
 
-/* REEL IMAGES */
+
+/* =================================
+   10. REEL IMAGES
+================================= */
 
 .reel-thumb,
 .reel-card img,
@@ -210,7 +309,10 @@ img {
     border: 1px solid #ffcf91;
 }
 
-/* INSTAGRAM EMBEDS */
+
+/* =================================
+   11. INSTAGRAM EMBEDS
+================================= */
 
 .instagram-media {
     width: 100%;
@@ -219,7 +321,10 @@ img {
     margin: 12px auto;
 }
 
-/* WATCH BUTTON */
+
+/* =================================
+   12. WATCH BUTTON
+================================= */
 
 .watch-btn {
     display: inline-block;
@@ -241,7 +346,10 @@ img {
     transform: translateY(-2px);
 }
 
-/* MORE REELS */
+
+/* =================================
+   13. MORE REELS
+================================= */
 
 .more-reels {
     text-align: center;
@@ -250,7 +358,10 @@ img {
     line-height: 1.6;
 }
 
-/* CONTENT LINK */
+
+/* =================================
+   14. CONTENT LINK
+================================= */
 
 .content-link {
     display: block;
@@ -272,11 +383,18 @@ img {
     transform: translateY(-2px);
 }
 
-/* DEVOTIONAL MESSAGE */
+
+/* =================================
+   15. DEVOTIONAL MESSAGE
+================================= */
 
 .devotional-message {
     text-align: center;
-    background: linear-gradient(135deg, #a84300, #ed801e);
+    background: linear-gradient(
+        135deg,
+        #a84300,
+        #ed801e
+    );
     color: white;
     padding: 30px 20px;
     margin: 25px 0;
@@ -294,7 +412,10 @@ img {
     margin-bottom: 8px;
 }
 
-/* SHARE BUTTON */
+
+/* =================================
+   16. SHARE BUTTON
+================================= */
 
 button {
     display: block;
@@ -316,7 +437,10 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* BACK TO HOME */
+
+/* =================================
+   17. BACK TO HOME
+================================= */
 
 .back-home {
     text-align: center;
@@ -338,7 +462,10 @@ button:hover {
     background: #672400;
 }
 
-/* FOOTER */
+
+/* =================================
+   18. FOOTER
+================================= */
 
 footer {
     background: #652500;
@@ -353,7 +480,10 @@ footer p {
     font-size: 15px;
 }
 
-/* TABLET */
+
+/* =================================
+   19. TABLET RESPONSIVE
+================================= */
 
 @media (max-width: 768px) {
 
@@ -398,7 +528,10 @@ footer p {
     }
 }
 
-/* MOBILE */
+
+/* =================================
+   20. MOBILE RESPONSIVE
+================================= */
 
 @media (max-width: 600px) {
 
@@ -425,9 +558,28 @@ footer p {
     .devotional-message h2 {
         font-size: 21px;
     }
+
+    .mantra-box,
+    .more-quotes {
+        padding: 18px;
+        margin: 20px 0;
+    }
+
+    .mantra-box h2,
+    .more-quotes h2 {
+        font-size: 22px;
+    }
+
+    .mantra-box p,
+    .more-quotes p {
+        font-size: 17px;
+    }
 }
 
-/* SMALL MOBILE */
+
+/* =================================
+   21. SMALL MOBILE
+================================= */
 
 @media (max-width: 400px) {
 
@@ -471,9 +623,13 @@ footer p {
     }
 }
 
-/* ACCESSIBILITY */
+
+/* =================================
+   22. ACCESSIBILITY
+================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
@@ -483,82 +639,5 @@ footer p {
     *::after {
         transition-duration: 0.01ms;
         animation-duration: 0.01ms;
-    }
-}
-.more-quotes {
-    background: #ffffff;
-    padding: 25px;
-    margin: 25px 0;
-    border-radius: 20px;
-    border: 1px solid #f3d4ad;
-    box-shadow: 0 4px 14px rgba(120,55,0,0.08);
-}
-
-.more-quotes h2 {
-    color: #a84300;
-    font-size: 28px;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #ffcf91;
-    padding-bottom: 12px;
-}
-
-.more-quotes p {
-    color: #44210c;
-    font-size: 20px;
-    line-height: 1.9;
-    margin-bottom: 15px;
-}
-
-@media (max-width: 600px) {
-    .more-quotes {
-        padding: 18px;
-    }
-
-    .more-quotes h2 {
-        font-size: 22px;
-    }
-
-    .more-quotes p {
-        font-size: 17px;
-    }
-}
-/* MANTRA BOX */
-
-.mantra-box {
-    background: #ffffff;
-    padding: 25px;
-    margin: 25px 0;
-    border-radius: 20px;
-    border: 1px solid #f3d4ad;
-    box-shadow: 0 4px 14px rgba(120,55,0,0.08);
-    text-align: left;
-}
-
-.mantra-box h2 {
-    color: #a84300;
-    font-size: 27px;
-    margin-bottom: 18px;
-    border-bottom: 2px solid #ffcf91;
-    padding-bottom: 12px;
-}
-
-.mantra-box p {
-    color: #44210c;
-    font-size: 20px;
-    line-height: 1.9;
-    margin-bottom: 14px;
-}
-
-@media (max-width: 600px) {
-    .mantra-box {
-        padding: 18px;
-    }
-
-    .mantra-box h2 {
-        font-size: 22px;
-    }
-
-    .mantra-box p {
-        font-size: 17px;
     }
 }
