@@ -1,4 +1,3 @@
-
 /* =================================
    SWAMI SAMARTH REELS WEBSITE
    Marathi Reels Editor
@@ -167,16 +166,18 @@ body {
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    overflow: visible;
+    overflow: hidden;
+    border-radius: 12px;
 }
 
-.reel-box .instagram-media {
+.reel-box iframe {
     width: 100%;
     max-width: 400px;
     min-width: 0;
     margin: 0 auto;
-    border: none;
+    border: 1px solid #f3d4ad;
     border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(120, 55, 0, 0.1);
 }
 
 /* MORE REELS TEXT */
@@ -362,7 +363,7 @@ footer p {
         max-width: 400px;
     }
 
-    .reel-box .instagram-media {
+    .reel-box iframe {
         width: 100%;
         max-width: 400px;
     }
