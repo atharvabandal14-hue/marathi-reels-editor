@@ -121,6 +121,13 @@ nav a {
 
 .status-card p {
     margin-bottom: 12px;
+} 
+
+.instagram-status {
+    width: 100%;
+    max-width: 420px;
+    margin: 20px auto;
+    overflow: hidden;
 }
 
 /* PHOTO GRID */
@@ -214,4 +221,3 @@ footer a {
         font-size: 22px;
     }
 }
-
