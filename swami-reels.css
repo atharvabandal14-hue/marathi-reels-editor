@@ -146,7 +146,18 @@ body {
     padding-left: 4px;
 }
 
-/* SWAMI SAMARTH INSTAGRAM REELS */
+/* SWAMI SAMARTH INSTAGRAM REELS */  
+
+reel-banner {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    margin: 15px auto 5px;
+    border-radius: 12px;
+    border: 2px solid #ffcf91;
+    box-shadow: 0 4px 12px rgba(120, 55, 0, 0.12);
+}
 
 .reels-container {
     display: flex;
@@ -401,4 +412,4 @@ footer p {
     .content-card p {
         font-size: 15px;
     }
-}
+} 
