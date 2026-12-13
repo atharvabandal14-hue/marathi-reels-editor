@@ -125,14 +125,14 @@ nav a {
 
 .instagram-status {
     width: 100%;
-    max-width: 420px;
+    max-width: 450px;
     margin: 20px auto;
-    overflow: hidden;
-} 
-.instagram-media {
-    width: 100%;
-    min-width: 0;
+}
+
+.instagram-status .instagram-media {
+    width: 100% ;
     max-width: 400px;
+    min-width: 0;
     margin: 10px auto;
 }
 
