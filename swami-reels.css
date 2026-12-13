@@ -152,32 +152,64 @@ body {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: flex-start;
+    align-items: stretch;
     gap: 20px;
     width: 100%;
     padding: 20px 10px;
     box-sizing: border-box;
 }
 
-.reel-box {
-    width: 100%;
-    max-width: 400px;
-    min-width: 0;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    overflow: hidden;
-    border-radius: 12px;
-}
-
-.reel-box iframe {
-    width: 100%;
-    max-width: 400px;
-    min-width: 0;
-    margin: 0 auto;
+.reel-card {
+    background: #fff8ed;
     border: 1px solid #f3d4ad;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(120, 55, 0, 0.1);
+    padding: 22px 18px;
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(120, 55, 0, 0.08);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.reel-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(120, 55, 0, 0.14);
+}
+
+.reel-card h3 {
+    color: #a84300;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.reel-card p {
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+/* WATCH BUTTON */
+
+.watch-btn {
+    display: inline-block;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 11px 22px;
+    background: #c94f00;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.watch-btn:hover {
+    background: #812e00;
+    transform: translateY(-2px);
 }
 
 /* MORE REELS TEXT */
@@ -292,16 +324,6 @@ footer p {
 
 /* RESPONSIVE DESIGN */
 
-@media (max-width: 900px) {
-    .reels-container {
-        gap: 15px;
-    }
-
-    .reel-box {
-        max-width: 380px;
-    }
-}
-
 @media (max-width: 768px) {
 
     .header {
@@ -343,10 +365,6 @@ footer p {
     .content-card h2 {
         font-size: 20px;
     }
-
-    .reel-box {
-        max-width: 100%;
-    }
 }
 
 @media (max-width: 600px) {
@@ -354,18 +372,13 @@ footer p {
     .reels-container {
         flex-direction: column;
         align-items: center;
-        gap: 20px;
+        gap: 16px;
         padding: 10px 5px;
     }
 
-    .reel-box {
+    .reel-card {
         width: 100%;
-        max-width: 400px;
-    }
-
-    .reel-box iframe {
-        width: 100%;
-        max-width: 400px;
+        max-width: 100%;
     }
 }
 
@@ -388,24 +401,4 @@ footer p {
     .content-card p {
         font-size: 15px;
     }
-}
-
-/* WATCH BUTTON */
-
-.watch-btn {
-    display: block;
-    width: fit-content;
-    margin: 15px auto;
-    padding: 12px 25px;
-    background: #c94f00;
-    color: white;
-    text-decoration: none;
-    border-radius: 25px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.watch-btn:hover {
-    background: #812e00;
-    transform: translateY(-2px);
 }
