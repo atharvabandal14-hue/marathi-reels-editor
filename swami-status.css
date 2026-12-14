@@ -207,29 +207,6 @@ nav a:hover {
     background: #7B3000;
 }
 
-/* WATCH BUTTON */
-
-.watch-btn {
-    display: inline-block;
-    background: linear-gradient(135deg, #FF8C00, #FFC266);
-    color: #4A2000;
-    border: none;
-    padding: 12px 25px;
-    border-radius: 25px;
-    font-size: 16px;
-    font-weight: bold;
-    text-decoration: none;
-    cursor: pointer;
-    margin-top: 12px;
-    transition: 0.3s ease;
-}
-
-.watch-btn:hover {
-    background: #A84300;
-    color: #fff8e8;
-    transform: translateY(-2px);
-}
-
 /* DEVOTIONAL MESSAGE */
 
 .message-section {
@@ -340,6 +317,7 @@ footer a:hover {
         padding: 18px 12px;
     }
 }
+
 .watch-btn {
     display: block;
     width: fit-content;
@@ -354,7 +332,6 @@ footer a:hover {
     text-align: center;
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
-
 .watch-btn:hover {
     background: #a84300;
     color: white;
