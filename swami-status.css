@@ -407,15 +407,15 @@ img, video, iframe {
 }
 
 .status-card blockquote.instagram-media {
-    width: 100% !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-    margin: 0 auto !important;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 auto;
 }
 
 .status-card iframe {
-    width: 100% !important;
-    max-width: 100% !important;
+    width: 100%;
+    max-width: 100%;
 }
 
 /* MOBILE RESPONSIVE */
@@ -433,5 +433,46 @@ img, video, iframe {
 
     nav {
         flex-wrap: wrap;
+    }
+}
+/* RESPONSIVE PHOTO CARDS */
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.photo-card {
+    min-width: 0;
+    width: 100%;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.photo-card a {
+    display: inline-block;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    .photo-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .photo-card img {
+        width: 100%;
+        height: auto;
     }
 }
