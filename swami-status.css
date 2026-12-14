@@ -372,3 +372,66 @@ footer a:hover {
     background: #FF8C00;
     color: #4A2000;
 }
+/* FIX MOBILE LEFT-RIGHT SCROLLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+
+.status-section,
+.status-grid,
+.status-card,
+.photo-section,
+.photo-grid,
+.photo-card,
+.intro {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.status-grid,
+.photo-grid {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.status-card blockquote.instagram-media {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+}
+
+.status-card iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    header,
+    nav,
+    section,
+    footer {
+        max-width: 100%;
+    }
+
+    .status-card {
+        padding: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+}
