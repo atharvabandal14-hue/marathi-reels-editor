@@ -237,6 +237,24 @@
     <a href="contact.html">Contact Us</a>
 
 </footer>
+<!-- VIDEO PLAY FUNCTION -->
+<script>
+
+function playVideo(videoId) {
+
+    const video = document.getElementById(videoId);
+
+    if (video) {
+
+        video.play().catch(function(error) {
+            console.log("Video playback failed:", error);
+        });
+
+    }
+
+}
+
+</script>
 
 
 <!-- INSTAGRAM EMBED SCRIPT -->
