@@ -1,7 +1,10 @@
+
 /* =================================
    SWAMI SAMARTH STATUS PAGE
    Marathi Reels Editor
 ================================= */
+
+/* RESET */
 
 * {
     margin: 0;
@@ -56,9 +59,15 @@ nav a {
     text-decoration: none;
     padding: 9px 16px;
     border-radius: 7px;
+    transition: 0.3s ease;
 }
 
-/* INTRO */
+nav a:hover {
+    background: #FFC266;
+    color: #4A2000;
+}
+
+/* INTRODUCTION */
 
 .intro {
     text-align: center;
@@ -90,7 +99,7 @@ nav a {
     margin-bottom: 22px;
 }
 
-/* VIDEO GRID */
+/* STATUS GRID */
 
 .status-grid {
     display: grid;
@@ -100,18 +109,14 @@ nav a {
     margin: auto;
 }
 
+/* STATUS CARD */
+
 .status-card {
     background: #FFE0B2;
     padding: 15px;
     border-radius: 14px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.12);
-}
-
-.status-card video {
-    width: 100%;
-    max-height: 450px;
-    background: #000;
-    border-radius: 10px;
+    overflow: hidden;
 }
 
 .status-card h3 {
@@ -121,22 +126,24 @@ nav a {
 
 .status-card p {
     margin-bottom: 12px;
-} 
-
-.instagram-status {
-    width: 100%;
-    max-width: 450px;
-    margin: 20px auto;
 }
 
-.instagram-status .instagram-media {
-    width: 100% ;
-    max-width: 400px;
-    min-width: 0;
-    margin: 10px auto;
-} 
-/* INSTAGRAM VIDEO */
+/* VIDEO PLAYER */
 
+.status-card video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+    background: #000;
+    border-radius: 10px;
+}
+
+/* INSTAGRAM STATUS */
+
+.instagram-status,
 .instagram-video {
     width: 100%;
     max-width: 450px;
@@ -144,9 +151,11 @@ nav a {
     overflow: hidden;
 }
 
-.instagram-video .instagram-media {
+.instagram-status .instagram-media,
+.instagram-video .instagram-media,
+.status-card .instagram-media {
     width: 100%;
-    max-width: 400px;
+    max-width: 450px;
     min-width: 0;
     margin: 10px auto;
 }
@@ -161,6 +170,8 @@ nav a {
     margin: auto;
 }
 
+/* PHOTO CARD */
+
 .photo-card {
     background: #FFE0B2;
     padding: 15px;
@@ -170,6 +181,7 @@ nav a {
 
 .photo-card img {
     width: 100%;
+    height: auto;
     border-radius: 10px;
     display: block;
 }
@@ -179,7 +191,7 @@ nav a {
     margin: 12px 0;
 }
 
-/* DOWNLOAD LINKS */
+/* PHOTO DOWNLOAD BUTTON */
 
 .photo-card a {
     display: inline-block;
@@ -188,9 +200,37 @@ nav a {
     text-decoration: none;
     padding: 10px 18px;
     border-radius: 7px;
+    transition: 0.3s ease;
 }
 
-/* MESSAGE */
+.photo-card a:hover {
+    background: #7B3000;
+}
+
+/* WATCH BUTTON */
+
+.watch-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+    color: #4A2000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s ease;
+}
+
+.watch-btn:hover {
+    background: #A84300;
+    color: #fff8e8;
+    transform: translateY(-2px);
+}
+
+/* DEVOTIONAL MESSAGE */
 
 .message-section {
     text-align: center;
@@ -216,45 +256,87 @@ footer {
 }
 
 footer a {
+    display: inline-block;
     color: #fff8e8;
     margin: 5px 10px;
     text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
 }
 
 /* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
 
+    header {
+        padding: 28px 12px;
+    }
+
     header h1 {
         font-size: 24px;
     }
 
-    .status-grid,
-    .photo-grid {
-        grid-template-columns: 1fr;
+    header p {
+        font-size: 16px;
+    }
+
+    nav {
+        gap: 7px;
+        padding: 12px 8px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .intro {
+        padding: 28px 15px;
+    }
+
+    .intro h2 {
+        font-size: 22px;
+    }
+
+    .status-section {
+        padding: 25px 12px;
     }
 
     .status-section h2 {
         font-size: 21px;
     }
 
-    .intro h2 {
-        font-size: 22px;
+    .status-grid,
+    .photo-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
     }
-}
-.watch-btn {
-    background: linear-gradient(135deg, #FF8C00, #FFC266);
-    color: #4A2000;
-    border: none;
-    padding: 12px 25px;
-    border-radius: 25px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 12px;
-}
 
-.watch-btn:hover {
-    background: #A84300;
-    color: white;
+    .status-card {
+        padding: 12px;
+    }
+
+    .status-card video {
+        max-height: 550px;
+    }
+
+    .photo-card {
+        padding: 12px;
+    }
+
+    .watch-btn {
+        padding: 11px 22px;
+        font-size: 15px;
+    }
+
+    .message-section {
+        padding: 28px 15px;
+        margin: 20px 12px;
+    }
+
+    footer {
+        padding: 18px 12px;
+    }
 }
