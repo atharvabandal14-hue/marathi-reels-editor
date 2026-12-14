@@ -336,3 +336,39 @@ footer a:hover {
     background: #a84300;
     color: white;
 }
+/* SHARE BUTTON */
+.share-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+    color: #4A2000;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* GO TO TOP BUTTON */
+#goTopBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #A84300;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+#goTopBtn:hover {
+    background: #FF8C00;
+    color: #4A2000;
+}
