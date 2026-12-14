@@ -1,0 +1,266 @@
+
+/* SWAMI BHAKTI PAGE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8e8;
+    color: #4A2000;
+    line-height: 1.8;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+    color: #4A2000;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #a84300;
+    padding: 12px 8px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: #fff8e8;
+    text-decoration: none;
+    background: #c75a00;
+    padding: 7px 13px;
+    margin: 4px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #ffb347;
+    color: #4A2000;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 92%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+section {
+    background: #FFE0B2;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+    border-left: 5px solid #e87500;
+    box-shadow: 0 3px 10px rgba(91, 38, 0, 0.08);
+}
+
+section h2 {
+    color: #a84300;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+section h3 {
+    color: #8b3900;
+    font-size: 19px;
+    margin: 15px 0 8px;
+}
+
+section p {
+    font-size: 16px;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+section ul,
+section ol {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    background: linear-gradient(135deg, #ffb347, #ffe0b2);
+    border: 2px solid #e87500;
+    padding: 30px 20px;
+}
+
+.hero h2 {
+    font-size: 26px;
+    color: #7a3000;
+}
+
+.hero p {
+    text-align: center;
+}
+
+/* QUOTE / DEVOTIONAL BOX */
+
+.quote-box {
+    background: #fff8e8;
+    border-left: 5px solid #ff8c00;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #8b3900;
+}
+
+/* LINKS */
+
+a {
+    color: #a84300;
+}
+
+section a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
+
+/* FAQ */
+
+.faq-item {
+    background: #fff8e8;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border: 1px solid #f0bd7c;
+}
+
+.faq-item h3 {
+    margin-top: 0;
+}
+
+/* BUTTONS */
+
+button,
+.share-btn,
+.top-btn {
+    border: none;
+    background: #a84300;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin: 8px 5px;
+}
+
+button:hover,
+.share-btn:hover,
+.top-btn:hover {
+    background: #e87500;
+}
+
+/* FOOTER */
+
+footer {
+    background: #5b2600;
+    color: #fff8e8;
+    text-align: center;
+    padding: 22px 12px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+footer a {
+    color: #ffd28a;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+/* GO TO TOP */
+
+#goTop,
+#goToTop {
+    position: fixed;
+    right: 18px;
+    bottom: 20px;
+    z-index: 999;
+    display: none;
+    background: #a84300;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 21px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+
+    section p {
+        font-size: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+}
