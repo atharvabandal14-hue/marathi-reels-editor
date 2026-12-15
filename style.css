@@ -1270,3 +1270,41 @@ button:focus-visible {
         animation-iteration-count: 1;
     }
 }
+/* INFORMATION PAGE HEADING */
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+    text-align: left;
+    background: none;
+    color: #4A2000;
+    padding: 0;
+}
+
+/* INFORMATION PAGE CONTENT */
+.page-content {
+    text-align: left;
+    color: #4A2000;
+}
+
+/* STICKY NAVIGATION */
+.navigation-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+/* NAVIGATION LINKS */
+.main-navigation a {
+    background: #FFE0B2;
+    color: #5B2600;
+    border-radius: 6px;
+    padding: 10px 14px;
+    text-decoration: none;
+}
+
+/* NAVIGATION HOVER */
+.main-navigation a:hover {
+    background: #A84300;
+    color: #FFFFFF;
+}
