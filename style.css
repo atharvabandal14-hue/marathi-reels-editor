@@ -1399,3 +1399,68 @@ nav a:hover {
     color: #FFFFFF;
     transform: translateY(-2px);
 }
+/* CONTACT FORM DESIGN */
+
+.contact-form {
+    background: linear-gradient(135deg, #FFF0D5, #FFE0B2);
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #E9A52B;
+}
+
+/* Form Labels */
+
+.contact-form label {
+    display: block;
+    color: #702900;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* Input and Textarea */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    background: #FFF8E8;
+    color: #4A2000;
+    border: 2px solid #E9A52B;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* Placeholder Colour */
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #9A6A43;
+}
+
+/* Focus Effect */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #A84300;
+    background: #FFFFFF;
+}
+
+/* Send Message Button */
+
+.contact-form button {
+    background: linear-gradient(135deg, #A84300, #FF8C00);
+    color: #FFFFFF;
+    border: 1px solid #E9A52B;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #702900;
+    color: #FFFFFF;
+}
