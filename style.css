@@ -1,3 +1,4 @@
+
 /* =========================================
    MARATHI REELS EDITOR
    PREMIUM DEVOTIONAL WEBSITE
@@ -66,7 +67,9 @@ button {
     margin: auto;
 }
 
-/* HEADER */
+/* =========================================
+   HEADER
+========================================= */
 
 .site-header {
     background: linear-gradient(135deg,#ff8c00,#ffc266);
@@ -74,6 +77,8 @@ button {
     text-align: center;
     padding: 28px 15px 25px;
     border-bottom: 4px solid var(--gold);
+    position: relative;
+    z-index: 1;
 }
 
 .site-header h1 {
@@ -94,7 +99,9 @@ button {
     margin-top: 5px;
 }
 
-/* NAVIGATION */
+/* =========================================
+   HOMEPAGE NAVIGATION
+========================================= */
 
 .navigation-wrapper {
     position: sticky;
@@ -125,7 +132,9 @@ button {
     padding: 8px 5px;
 }
 
-.main-navigation {
+/* Homepage menu only */
+
+.navigation-wrapper .main-navigation {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -133,7 +142,7 @@ button {
     gap: 5px;
 }
 
-.main-navigation a {
+.navigation-wrapper .main-navigation a {
     color: #5b2600;
     background: #ffe0b2;
     font-size: 13px;
@@ -144,7 +153,7 @@ button {
     transition: .25s ease;
 }
 
-.main-navigation a:hover {
+.navigation-wrapper .main-navigation a:hover {
     background: #ffc266;
     color: #542000;
 }
@@ -161,7 +170,42 @@ button {
     border-radius: 9px;
 }
 
-/* HERO */
+/* =========================================
+   INFORMATION PAGE NAVIGATION
+========================================= */
+
+body > .main-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    padding: 15px 10px;
+    position: relative;
+    background: transparent;
+    box-shadow: none;
+}
+
+body > .main-navigation a {
+    color: #a84300;
+    background: transparent;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 4px 3px;
+    border: none;
+    border-radius: 0;
+}
+
+body > .main-navigation a:hover {
+    color: #ff8c00;
+    text-decoration: underline;
+}
+
+/* =========================================
+   HERO
+========================================= */
 
 .hero {
     position: relative;
@@ -236,7 +280,9 @@ button {
     box-shadow: var(--shadow);
 }
 
-/* DAILY MESSAGE */
+/* =========================================
+   DAILY MESSAGE
+========================================= */
 
 .daily-message {
     max-width: 850px;
@@ -267,7 +313,9 @@ button {
     margin-top: 5px;
 }
 
-/* COMMON SECTIONS */
+/* =========================================
+   COMMON SECTIONS
+========================================= */
 
 .section {
     padding: 65px 0 25px;
@@ -289,30 +337,44 @@ button {
     max-width: 750px;
 }
 
-/* INFORMATION PAGES */
+/* =========================================
+   INFORMATION PAGES
+========================================= */
 
 .page-content {
-    padding: 25px 0;
+    padding: 25px 4%;
     text-align: left;
     color: #4a2000;
 }
+
+/* No heading background on information pages */
 
 .page-content h1,
 .page-content h2,
 .page-content h3,
 .page-title,
 .info-heading {
+    background: transparent;
+    box-shadow: none;
+    border: none;
     color: #4a2000;
     text-align: left;
-    padding: 12px 18px;
-    border-radius: 10px;
+    padding: 0;
+    border-radius: 0;
     margin-bottom: 18px;
     font-weight: 900;
 }
 
+.page-content h1 {
+    font-size: 30px;
+}
+
+.page-content h2 {
+    font-size: 23px;
+    margin-top: 24px;
+}
+
 .page-content h3 {
-    background: none;
-    padding: 0;
     color: #923900;
     margin: 18px 0 8px;
 }
@@ -324,7 +386,15 @@ button {
     line-height: 1.9;
 }
 
-/* CATEGORY CARDS */
+.page-content a {
+    color: #a84300;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* =========================================
+   CATEGORY CARDS
+========================================= */
 
 .category-grid {
     display: grid;
@@ -367,7 +437,9 @@ button {
     font-weight: 600;
 }
 
-/* REELS GRID */
+/* =========================================
+   REELS GRID
+========================================= */
 
 .reels-grid {
     display: grid;
@@ -443,7 +515,9 @@ button {
     margin-top: 14px;
 }
 
-/* TWO IMAGES */
+/* =========================================
+   TWO IMAGES
+========================================= */
 
 .dual-img-row {
     display: flex;
@@ -462,7 +536,9 @@ button {
     border-radius: 12px;
 }
 
-/* WATCH REEL BUTTON */
+/* =========================================
+   WATCH REEL BUTTON
+========================================= */
 
 .watch-btn {
     display: inline-flex;
@@ -472,7 +548,7 @@ button {
     margin: 15px auto 5px;
     padding: 12px 24px;
     background: linear-gradient(135deg,#a84300,#d96500);
-    color: #fff8e8 !important;
+    color: #fff8e8;
     border: 2px solid #ffc266;
     border-radius: 12px;
     font-size: 14px;
@@ -487,7 +563,9 @@ button {
     transform: translateY(-3px);
 }
 
-/* MORE TOPICS */
+/* =========================================
+   MORE TOPICS
+========================================= */
 
 .more-topics {
     padding: 30px 22px;
@@ -527,7 +605,9 @@ button {
     color: #fff8e8;
 }
 
-/* POPULAR CONTENT */
+/* =========================================
+   POPULAR CONTENT
+========================================= */
 
 .popular-grid {
     display: grid;
@@ -561,7 +641,9 @@ button {
     font-weight: 600;
 }
 
-/* ABOUT CREATOR */
+/* =========================================
+   ABOUT CREATOR
+========================================= */
 
 .about-box {
     background: linear-gradient(145deg,#fff1d8,#ffdfb2);
@@ -588,7 +670,9 @@ button {
     color: #a84300;
 }
 
-/* SHARE BOX */
+/* =========================================
+   SHARE BOX
+========================================= */
 
 .share-box {
     background: linear-gradient(135deg,#ffdfad,#fff0d5);
@@ -618,14 +702,15 @@ button {
     border-radius: 30px;
     font-size: 15px;
     font-weight: 800;
-    box-shadow: 0 4px 12px rgba(91,38,0,.2);
 }
 
 .share-box button:hover {
     background: #702900;
 }
 
-/* FEEDBACK BOX */
+/* =========================================
+   FEEDBACK BOX
+========================================= */
 
 .feedback-box {
     width: 100%;
@@ -677,7 +762,9 @@ button {
     resize: vertical;
 }
 
-/* RATING STARS */
+/* =========================================
+   RATING STARS
+========================================= */
 
 .rating-stars {
     display: flex;
@@ -713,29 +800,59 @@ button {
     outline-offset: 4px;
 }
 
-/* SUBMIT BUTTON */
+/* =========================================
+   FEEDBACK SUBMIT BUTTON
+========================================= */
 
+#feedbackSubmit,
 .submit-btn {
     display: block;
     width: 100%;
-    padding: 14px 20px;
-    margin-top: 5px;
-    background: linear-gradient(135deg,#a84300,#d96500);
-    color: #fff8e8;
-    border: 2px solid #ffc266;
-    border-radius: 12px;
-    font-size: 16px;
+    padding: 15px 25px;
+    margin-top: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #a84300,
+        #ff8c00,
+        #ffc266
+    );
+
+    color: #ffffff;
+    font-size: 17px;
     font-weight: 800;
-    box-shadow: 0 5px 12px rgba(91,38,0,.18);
-    transition: .25s ease;
+
+    border: 2px solid #ffc266;
+    border-radius: 30px;
+
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(168,67,0,.25);
+    transition: all .3s ease;
 }
 
+#feedbackSubmit:hover,
 .submit-btn:hover {
-    background: #702900;
+    background: linear-gradient(135deg,#702900,#a84300);
     transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(168,67,0,.35);
 }
 
-/* FOOTER */
+#feedbackSubmit:active,
+.submit-btn:active {
+    transform: scale(.97);
+}
+
+/* FEEDBACK STATUS */
+
+#feedbackStatus {
+    color: #4a2000;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
 
 footer {
     margin-top: 65px;
@@ -766,7 +883,9 @@ footer p:last-child {
     margin-top: 17px;
 }
 
-/* IMAGE PREVIEW MODAL */
+/* =========================================
+   IMAGE PREVIEW MODAL
+========================================= */
 
 #imageModal {
     display: none;
@@ -806,7 +925,9 @@ footer p:last-child {
     font-weight: 800;
 }
 
-/* BACK TO TOP */
+/* =========================================
+   BACK TO TOP
+========================================= */
 
 #backToTop {
     display: none;
@@ -829,7 +950,9 @@ footer p:last-child {
     background: #702900;
 }
 
-/* ACCESSIBILITY */
+/* =========================================
+   ACCESSIBILITY
+========================================= */
 
 a:focus-visible,
 button:focus-visible {
@@ -852,11 +975,11 @@ button:focus-visible {
         font-size: 13px;
     }
 
-    .main-navigation {
+    .navigation-wrapper .main-navigation {
         gap: 2px;
     }
 
-    .main-navigation a {
+    .navigation-wrapper .main-navigation a {
         font-size: 11px;
         padding: 8px 5px;
     }
@@ -900,7 +1023,7 @@ button:focus-visible {
         font-size: 13px;
     }
 
-    /* MOBILE NAVIGATION */
+    /* HOMEPAGE MOBILE NAVIGATION */
 
     .navigation-wrapper {
         position: sticky;
@@ -924,7 +1047,7 @@ button:focus-visible {
         flex-shrink: 0;
     }
 
-    .main-navigation {
+    .navigation-wrapper .main-navigation {
         display: none;
         position: absolute;
         top: 100%;
@@ -941,11 +1064,11 @@ button:focus-visible {
         z-index: 10000;
     }
 
-    .main-navigation.open {
+    .navigation-wrapper .main-navigation.open {
         display: flex;
     }
 
-    .main-navigation a {
+    .navigation-wrapper .main-navigation a {
         display: block;
         width: 100%;
         padding: 11px 14px;
@@ -956,9 +1079,29 @@ button:focus-visible {
         color: #5b2600;
     }
 
-    .main-navigation a:hover {
+    .navigation-wrapper .main-navigation a:hover {
         background: #ffc266;
         color: #542000;
+    }
+
+    /* INFORMATION PAGE NAVIGATION */
+
+    body > .main-navigation {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 8px;
+        background: transparent;
+    }
+
+    body > .main-navigation a {
+        display: inline-block;
+        width: auto;
+        padding: 4px 2px;
+        font-size: 12px;
+        background: transparent;
+        color: #a84300;
     }
 
     /* HERO */
@@ -1140,8 +1283,28 @@ button:focus-visible {
         font-size: 34px;
     }
 
+    #feedbackSubmit,
     .submit-btn {
         width: 100%;
+    }
+
+    /* INFORMATION PAGE */
+
+    .page-content {
+        padding: 20px 5%;
+    }
+
+    .page-content h1 {
+        font-size: 25px;
+    }
+
+    .page-content h2 {
+        font-size: 20px;
+    }
+
+    .page-content p,
+    .page-content li {
+        font-size: 14px;
     }
 
     /* FOOTER */
@@ -1163,7 +1326,9 @@ button:focus-visible {
     }
 }
 
-/* SMALL MOBILE */
+/* =========================================
+   SMALL MOBILE
+========================================= */
 
 @media (max-width: 360px) {
 
@@ -1187,9 +1352,19 @@ button:focus-visible {
     .nav-brand {
         font-size: 13px;
     }
+
+    body > .main-navigation {
+        gap: 9px;
+    }
+
+    body > .main-navigation a {
+        font-size: 11px;
+    }
 }
 
-/* REDUCED MOTION */
+/* =========================================
+   REDUCED MOTION
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -1201,112 +1376,4 @@ button:focus-visible {
         animation-duration: .01ms;
         animation-iteration-count: 1;
     }
-}
-header {
-    position: relative;
-    z-index: 1;
-}
-
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 9999;
-    width: 100%;
-    background: #a84300;
-}
-/* FEEDBACK SUBMIT BUTTON */
-#feedbackSubmit {
-    display: block;
-    width: 100%;
-    padding: 15px 25px;
-    margin-top: 20px;
-
-    background: linear-gradient(
-        135deg,
-        #a84300,
-        #ff8c00,
-        #ffc266
-    );
-
-    color: #ffffff;
-    font-size: 17px;
-    font-weight: 700;
-
-    border: none;
-    border-radius: 30px;
-
-    cursor: pointer;
-
-    box-shadow: 0 5px 15px rgba(168, 67, 0, 0.25);
-
-    transition: all 0.3s ease;
-}
-
-#feedbackSubmit:hover {
-    background: linear-gradient(
-        135deg,
-        #702900,
-        #a84300
-    );
-
-    transform: translateY(-2px);
-
-    box-shadow: 0 7px 18px rgba(168, 67, 0, 0.35);
-}
-
-#feedbackSubmit:active {
-    transform: scale(0.97);
-
-.info-navigation {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 18px;
-    padding: 15px 5px;
-    background: transparent;
-}
-
-.info-navigation a {
-    color: #a84300;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 14px;
-}
-
-.info-navigation a:hover {
-    color: #ff8c00;
-    text-decoration: underline;
-} 
-   /* INFORMATION PAGE NAVIGATION */
-.main-navigation {
-    position: sticky;
-    top: 0;
-    z-index: 9999;
-
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 18px;
-
-    padding: 15px 10px;
-    background: transparent;
-    box-shadow: none;
-}
-
-.main-navigation a {
-    color: #a84300;
-    background: transparent;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 14px;
-}
-
-/* REMOVE HEADING BACKGROUND */
-.page-content h1,
-.page-content h2 {
-    background: transparent;
-    box-shadow: none;
-    border: none;
-    color: #4a2000;
-    padding: 0;
 }
