@@ -537,14 +537,8 @@ button {
     margin-bottom: 7px;
 }
 
-.topic-list {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.topic-list span {
+.topic-list a {
+    display: inline-block;
     padding: 10px 17px;
     background: #fff9ec;
     color: #713000;
@@ -552,6 +546,12 @@ button {
     border-radius: 25px;
     font-size: 14px;
     font-weight: 800;
+    transition: 0.25s ease;
+}
+
+.topic-list a:hover {
+    background: #a84300;
+    color: #fff8e8;
 }
 
 /* POPULAR CONTENT */
@@ -787,7 +787,7 @@ footer p:last-child {
 
 /* IMAGE PREVIEW MODAL */
 
-.image-modal {
+#imageModal {
     display: none;
     position: fixed;
     z-index: 3000;
@@ -826,8 +826,7 @@ footer p:last-child {
 }
 
 /* BACK TO TOP */
-
-.back-to-top {
+#backToTop {
     display: none;
     position: fixed;
     right: 20px;
@@ -858,35 +857,6 @@ button:focus-visible {
     outline-offset: 3px;
 }
 
-/* TABLET */
-
-@media (max-width: 900px) {
-
-    .nav-inner {
-        width: 94%;
-    }
-
-    .nav-brand {
-        font-size: 15px;
-    }
-
-    .main-navigation a {
-        font-size: 12px;
-        padding: 8px 7px;
-    }
-
-    .category-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .reels-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .popular-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
 
 /* MOBILE */
 
@@ -914,48 +884,6 @@ button:focus-visible {
 
     /* Mobile navigation */
 
-    .nav-inner {
-        min-height: 58px;
-        position: relative;
-    }
-
-    .nav-brand {
-        font-size: 15px;
-    }
-
-    .menu-toggle {
-        display: block;
-        flex-shrink: 0;
-    }
-
-    .main-navigation {
-        display: none;
-        position: absolute;
-        top: 58px;
-        left: -3.2%;
-        width: 106.4%;
-        padding: 12px 15px 17px;
-        background: #8f3500;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 5px;
-        box-shadow: 0 8px 12px rgba(0, 0, 0, 0.18);
-        max-height: calc(100vh - 120px);
-        overflow-y: auto;
-    }
-
-    .main-navigation.open {
-        display: flex;
-    }
-
-    .main-navigation a {
-        display: block;
-        width: 100%;
-        padding: 11px 14px;
-        font-size: 14px;
-        border-radius: 8px;
-        background: rgba(255, 255, 255, 0.07);
-    }
 
     .main-navigation a:hover {
         background: #ffc266;
