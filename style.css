@@ -1196,38 +1196,44 @@ button:focus-visible {
         animation-iteration-count: 1;
     }
 }
-/* =========================================
-   FIXED NAVIGATION BAR (स्क्रोल करताना हलणार नाही)
+
+  /* =========================================
+   FIXED NAVIGATION & MOBILE DROPDOWN FIX
    ========================================= */
 
 body {
-    /* वरच्या fixed नेव्हिगेशन बारमुळे पेजचा वरचा भाग झाकला जाऊ नये म्हणून ही जागा दिली आहे */
-    padding-top: 62px; 
+    padding-top: 58px;
 }
 
 .navigation-wrapper {
-    position: fixed; /* स्क्रोल करताना अजिबात हलणार नाही */
+    position: fixed;
     top: 0;
     left: 0;
     right: 0;
     width: 100%;
     background: #8f3500;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
-    z-index: 9999; /* इतर सर्व कंटेंटच्या वर राहील */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 99999; /* हेडरच्या वर राहण्यासाठी */
 }
 
 .nav-inner {
     width: min(1200px, 95%);
-    min-height: 62px;
+    min-height: 58px;
     margin: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
     position: relative;
-    gap: 12px;
 }
 
-/* मोबाईल मेनू बटण (☰) */
+.nav-brand {
+    color: #fff4dc;
+    font-size: 16px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* मोबाईल बटण (☰ / X) */
 .menu-toggle {
     display: none;
     border: 1px solid rgba(255, 255, 255, 0.4);
@@ -1239,15 +1245,13 @@ body {
     height: 42px;
     border-radius: 9px;
     cursor: pointer;
-    flex-shrink: 0;
+    z-index: 100001;
 }
 
-/* नेव्हिगेशन लिंक्स */
+/* डेस्कटॉप मेनू */
 .main-navigation {
     display: flex;
     align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
     gap: 8px;
 }
 
@@ -1257,32 +1261,16 @@ body {
     font-weight: 700;
     padding: 9px 14px;
     border-radius: 9px;
-    white-space: nowrap;
     text-decoration: none;
-    transition: background 0.25s ease, color 0.25s ease;
 }
 
-.main-navigation a:hover,
-.main-navigation a:focus-visible,
-.main-navigation a.active {
+.main-navigation a:hover {
     background: #ffc266;
     color: #542000;
-    outline: none;
 }
 
-/* =========================================
-   मोबाईल स्क्रीनसाठी (768px आणि त्यापेक्षा लहान)
-   ========================================= */
-
+/* मोबाईल स्क्रीनवर (768px आणि त्यापेक्षा लहान) */
 @media (max-width: 768px) {
-    body {
-        padding-top: 58px;
-    }
-
-    .nav-inner {
-        min-height: 58px;
-    }
-
     .menu-toggle {
         display: flex;
         align-items: center;
@@ -1291,21 +1279,25 @@ body {
 
     .main-navigation {
         display: none;
-        position: fixed; /* मोबाईलवर उघडलेला मेनूसुद्धा स्क्रोल करताना हलणार नाही */
-        top: 58px;
+        position: fixed;
+        top: 58px; /* नेव्हिगेशन बारच्या बरोबर खाली */
         left: 0;
+        right: 0;
         width: 100%;
-        padding: 14px 16px 18px;
-        background: #8f3500;
+        background: #702900; /* गडद तपकिरी बॅकग्राउंड */
+        padding: 15px;
         flex-direction: column;
         align-items: stretch;
-        gap: 8px;
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
-        border-top: 1px solid rgba(255, 255, 255, 0.15);
-        z-index: 9998;
+        gap: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        border-top: 2px solid #ffc266;
+        z-index: 100000 ; /* सर्व गोष्टींच्या वर दिसेल */
     }
 
-    .main-navigation.open {
+    /* X चिन्ह आल्यावर (मेनू उघडल्यावर) लिंक्स नक्की दिसतील */
+    .main-navigation.open,
+    .main-navigation.active,
+    .main-navigation.show {
         display: flex;
     }
 
@@ -1313,14 +1305,16 @@ body {
         display: block;
         width: 100%;
         padding: 12px 15px;
-        font-size: 15px;
+        font-size: 16px;
         text-align: center;
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff8e8;
         border-radius: 8px;
-        background: rgba(255, 255, 255, 0.08);
     }
 
     .main-navigation a:hover {
         background: #ffc266;
-        color: #542000;
+        color: #4a2000;
     }
 }
+ 
