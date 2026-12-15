@@ -20,6 +20,15 @@
     --shadow: 0 8px 25px rgba(91,38,0,0.12);
     --radius: 18px;
 }
+:root {
+    --cream: #FFF8E8;
+    --cream-dark: #FFF1D6;
+}
+
+body {
+    background: #FFF8E8 !important;
+    color: #4A2000;
+}
 
 /* RESET */
 
@@ -41,7 +50,11 @@ body {
     line-height: 1.8;
     overflow-x: hidden;
 }
-
+main,
+section,
+.page-content {
+    background: #FFF8E8;
+}
 img {
     max-width: 100%;
     display: block;
@@ -1553,4 +1566,5 @@ body > .main-navigation a {
     padding: 9px 12px;
     border-radius: 8px;
     font-weight: 700;
-}
+} 
+
