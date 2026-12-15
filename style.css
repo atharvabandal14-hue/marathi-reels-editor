@@ -449,24 +449,16 @@ button {
     font-size: 14px;
     font-weight: 600;
     margin-bottom: 10px;
-}
-
-.reel-card > img {
-    width: 100%;
-    max-width: 195px;
-    height: 210px;
-    object-fit: cover;
-    border-radius: 12px;
-    border: 2px solid #f0d3a5;
-    margin: 0 auto;
-    display: block;
-    transition: transform 0.25s ease;
-}
+}    
 .reel-card img {
   width: 220px;
   height: 220px;
   object-fit: cover;
   border-radius: 14px;
+  border: 2px solid #f0d3a5;
+  margin: 0 auto;
+  display: block;
+  transition: transform 0.25s ease;
 }
 .reel-card img:hover {
     transform: scale(1.02);
