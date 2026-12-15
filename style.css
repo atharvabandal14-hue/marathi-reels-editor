@@ -1463,4 +1463,18 @@ nav a:hover {
 .contact-form button:hover {
     background: #702900;
     color: #FFFFFF;
+} 
+.send-btn {
+    background: linear-gradient(135deg, #A84300, #FF8C00);
+    color: #FFFFFF;
+    border: 2px solid #E9A52B;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background: #702900;
 }
