@@ -294,4 +294,20 @@ body {
     border-radius: 10px;
     text-decoration: none;
     font-weight: 700;
+} 
+
+/* REMOVE ORANGE HEADING BACKGROUND */
+
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-title,
+.info-heading {
+    background: none;
+    color: #4A2000;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    text-align: left;
 }
