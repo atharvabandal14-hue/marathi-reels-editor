@@ -1113,3 +1113,10 @@ button:focus-visible {
     margin-bottom: 18px;
     font-weight: bold;
 }
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+}
