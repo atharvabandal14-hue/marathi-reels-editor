@@ -1,4 +1,3 @@
-
 /* =========================================
    MARATHI REELS EDITOR
    Premium Devotional Website Design
@@ -38,7 +37,7 @@ body {
     background: var(--cream);
     color: var(--text);
     line-height: 1.8;
-    overflow-x: hidden;
+    overflow-x: clip; /* Keeps sticky navigation working properly */
 }
 
 img {
@@ -96,9 +95,10 @@ button {
     letter-spacing: 1px;
 }
 
-/* NAVIGATION */
+/* STICKY NAVIGATION */
 
 .navigation-wrapper {
+    position: -webkit-sticky;
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -161,88 +161,6 @@ button {
     width: 43px;
     height: 42px;
     border-radius: 9px;
-}
-
-
-/* TABLET */
-
-@media (max-width: 900px) {
-
-    .nav-inner {
-        width: 96%;
-        gap: 8px;
-    }
-
-    .nav-brand {
-        font-size: 13px;
-    }
-
-    .main-navigation {
-        gap: 2px;
-    }
-
-    .main-navigation a {
-        font-size: 11px;
-        padding: 8px 5px;
-    }
-
-    .category-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .reels-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .popular-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-/* MOBILE NAVIGATION */  
-.nav-inner {
-    min-height: 58px;
-    position: relative;
-    justify-content: space-between;
-}
-
-.nav-brand {
-    font-size: 15px;
-}
-
-.menu-toggle {
-    display: block;
-    flex-shrink: 0;
-}
-
-.main-navigation {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 12px 15px 17px;
-    background: #8f3500;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 6px;
-    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.18);
-    max-height: calc(100vh - 100px);
-    overflow-y: auto;
-}
-
-.main-navigation.open {
-    display: flex;
-}
-
-.main-navigation a {
-    display: block;
-    width: 100%;
-    padding: 11px 14px;
-    font-size: 14px;
-    text-align: center;
-    border-radius: 8px;
-    background: rgba(255, 255, 255, 0.07);
 }
 
 /* HERO SECTION */
@@ -418,7 +336,7 @@ button {
     font-weight: 600;
 }
 
-/* REELS GRID */
+/* REELS GRID & CENTERED IMAGES */
 
 .reels-grid {
     display: grid;
@@ -435,6 +353,9 @@ button {
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -463,11 +384,24 @@ button {
     font-weight: 600;
     margin-bottom: 10px;
 }
-.reel-card > img {
-  max-width: 260px;
-  height: auto;
-  margin: 0 auto;
-  display: block;
+
+.reel-card figure,
+.reel-card a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.reel-card img {
+    max-width: 260px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
 }
 
 .reel-card img:hover {
@@ -481,26 +415,29 @@ button {
     font-weight: 500;
     margin-top: 14px;
 }
+
 .dual-img-row {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
 }
 
 .dual-img-row img {
-  width: 48%;
-  max-width: 200px;
-  height: 170px;
-  object-fit: cover;
-  display: block;
-  margin: 0 auto;
+    width: 48%;
+    max-width: 200px;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    margin: 0;
 }
 
 /* WATCH BUTTON */
 
 .watch-btn {
     display: inline-block;
+    width: auto !important;
     margin: 10px 4px;
     padding: 10px 19px;
     background: linear-gradient(135deg, #a84300, #d96500);
@@ -532,6 +469,13 @@ button {
     color: #923900;
     font-size: 27px;
     margin-bottom: 7px;
+}
+
+.topic-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
 }
 
 .topic-list a {
@@ -806,14 +750,6 @@ footer p:last-child {
     border: 3px solid #f0bd64;
     border-radius: 12px;
 }
-    max-width: min(90%, 750px);
-    max-height: 85vh;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-    border: 3px solid #f0bd64;
-    border-radius: 12px;
-}
 
 .close-modal {
     position: absolute;
@@ -831,6 +767,7 @@ footer p:last-child {
 }
 
 /* BACK TO TOP */
+
 #backToTop {
     display: none;
     position: fixed;
@@ -848,9 +785,22 @@ footer p:last-child {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
     transition: transform 0.2s ease, background 0.2s ease;
 }
+
 #backToTop:hover {
     background: #702900;
     transform: translateY(-4px);
+}
+
+/* PAGE CONTENT */
+
+.page-content h2 {
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+    color: #4A2000;
+    padding: 12px 18px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 18px;
+    font-weight: bold;
 }
 
 /* ACCESSIBILITY */
@@ -861,6 +811,40 @@ button:focus-visible {
     outline-offset: 3px;
 }
 
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .nav-inner {
+        width: 96%;
+        gap: 8px;
+    }
+
+    .nav-brand {
+        font-size: 13px;
+    }
+
+    .main-navigation {
+        gap: 2px;
+    }
+
+    .main-navigation a {
+        font-size: 11px;
+        padding: 8px 5px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .reels-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .popular-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
 
 /* MOBILE */
 
@@ -886,8 +870,52 @@ button:focus-visible {
         font-size: 13px;
     }
 
-    
+    /* Mobile Sticky Dropdown Menu */
 
+    .nav-inner {
+        min-height: 58px;
+        position: relative;
+        justify-content: space-between;
+    }
+
+    .nav-brand {
+        font-size: 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+    }
+
+    .main-navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 12px 15px 17px;
+        background: #8f3500;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+        box-shadow: 0 8px 12px rgba(0, 0, 0, 0.18);
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+    }
+
+    .main-navigation.open {
+        display: flex;
+    }
+
+    .main-navigation a {
+        display: block;
+        width: 100%;
+        padding: 11px 14px;
+        font-size: 14px;
+        text-align: center;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.07);
+    }
 
     .main-navigation a:hover {
         background: #ffc266;
@@ -985,6 +1013,8 @@ button:focus-visible {
 
     .reel-card img {
         height: 260px;
+        width: auto;
+        margin: 0 auto;
     }
 
     .dual-img-row img {
@@ -1022,10 +1052,11 @@ button:focus-visible {
         gap: 9px;
     }
 
-.topic-list a {
-    padding: 8px 12px;
-    font-size: 12px;
-}
+    .topic-list a {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
     .about-box {
         padding: 23px 18px;
     }
@@ -1063,7 +1094,7 @@ button:focus-visible {
         font-size: 12px;
     }
 
-    .back-to-top {
+    #backToTop {
         right: 14px;
         bottom: 15px;
         width: 44px;
@@ -1105,29 +1136,4 @@ button:focus-visible {
         animation-duration: 0.01ms;
         animation-iteration-count: 1;
     }
-} 
-.page-content h2 {
-    background: linear-gradient(135deg, #FF8C00, #FFC266);
-    color: #4A2000;
-    padding: 12px 18px;
-    border-radius: 10px;
-    text-align: center;
-    margin-bottom: 18px;
-    font-weight: bold;
-}
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 9999;
-    width: 100%;
-    background: linear-gradient(135deg, #FF8C00, #FFC266);
-}
-/* Find your nav or header rule near the top of style.css */
-nav {
-  position: static;
-}
-
-.watch-btn:hover {
-  transform: translateY(-3px);
-  background: #702900;
-}
+       }
