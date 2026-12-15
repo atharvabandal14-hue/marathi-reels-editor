@@ -1477,4 +1477,33 @@ nav a:hover {
 
 .send-btn:hover {
     background: #702900;
+} 
+/* Contact Form Border Only */
+
+.contact-form {
+    border: 2px solid #E9A52B;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Heading Border */
+
+.contact-form h2 {
+    border-bottom: 2px solid #E9A52B;
+    padding-bottom: 10px;
+}
+
+/* Name, Email and Message Borders */
+
+.contact-form input,
+.contact-form textarea {
+    border: 1.5px solid #A84300;
+    border-radius: 7px;
+}
+
+/* Send Message Button Border */
+
+.contact-form button {
+    border: 2px solid #E9A52B;
+    border-radius: 7px;
 }
