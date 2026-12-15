@@ -1203,4 +1203,15 @@ button:focus-visible {
         animation-iteration-count: 1;
     }
 }
+header {
+    position: relative;
+    z-index: 1;
+}
 
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    background: #a84300;
+}
