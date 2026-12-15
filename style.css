@@ -1257,4 +1257,15 @@ nav {
 
 #feedbackSubmit:active {
     transform: scale(0.97);
+} 
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    background: #a84300;
 }
