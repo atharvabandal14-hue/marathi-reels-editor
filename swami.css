@@ -310,4 +310,23 @@ body {
     border-radius: 0;
     box-shadow: none;
     text-align: left;
+} 
+/* INFORMATION PAGES CREAM BACKGROUND */
+
+html,
+body {
+    background-color: #FFF8E8;
+}
+
+.page-content,
+main,
+section {
+    background-color: #FFF8E8;
+}
+
+/* DARK BROWN TEXT */
+
+.page-content p,
+.page-content li {
+    color: #4A2000;
 }
