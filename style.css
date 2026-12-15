@@ -348,4 +348,71 @@ footer p {
     font-size: 0.8rem;
     padding: 5px 10px;
   }
+} 
+/* मुख्य पेजची स्टाईल */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8e8; /* हलका क्रीम बॅकग्राउंड */
+  color: #3b1c00;
+  margin: 0;
+  padding: 0;
+}
+
+/* वरचा Navigation Bar */
+.navbar {
+  background-color: #5b2600; /* गडद तपकिरी बॅकग्राउंड */
+  padding: 15px 10px;
+  text-align: center;
+}
+
+.navbar a {
+  color: #fff8e8;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #ffd700; /* माऊस नेल्यावर सोनेरी रंग */
+}
+
+/* मुख्य मजकुराचा भाग */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* साधे हेडिंग्स (कोणत्याही केशरी बॉक्सशिवाय) */
+h1 {
+  color: #5b2600;
+  font-size: 28px;
+}
+
+h2 {
+  color: #8b4513;
+  font-size: 22px;
+  border-bottom: 2px solid #d49a2a; /* खाली फक्त एक बारीक सोनेरी रेघ */
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* खालचा Footer बॅकग्राउंडसह */
+footer {
+  background-color: #5b2600; /* गडद तपकिरी बॅकग्राउंड */
+  color: #fff8e8;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #ffd700;
+  text-decoration: none;
 }
