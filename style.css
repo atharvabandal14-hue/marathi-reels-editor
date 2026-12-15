@@ -649,7 +649,15 @@ button {
     min-height: 135px;
     resize: vertical;
 }
-
+.feedback-box {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 32px;
+    background: linear-gradient(135deg, #fce8c3 0%, #f7d59c 100%) !important;
+    border: 2px solid #d49a2a !important;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
 .feedback-box input::placeholder,
 .feedback-box textarea::placeholder {
     color: #8a6a4c;
