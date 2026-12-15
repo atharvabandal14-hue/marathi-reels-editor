@@ -1197,23 +1197,25 @@ button:focus-visible {
     }
 }
 
-  /* =========================================
-   FIXED NAVIGATION & MOBILE DROPDOWN FIX
+/* =========================================
+   NAVIGATION: स्क्रोल करताना अजिबात दिसणार नाही
    ========================================= */
 
-body {
-    padding-top: 58px;
-}
-
 .navigation-wrapper {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
+    position: relative; /* fixed किंवा sticky नसल्यामुळे पेजसोबतच वर निघून जाईल */
+    top: auto;
     width: 100%;
     background: #8f3500;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-    z-index: 99999; /* हेडरच्या वर राहण्यासाठी */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+    z-index: 999;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+/* थोडे जरी खाली स्क्रोल केले तरी नेव्हिगेशन बार पूर्णपणे लपेल */
+.navigation-wrapper.hide-on-scroll {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
 }
 
 .nav-inner {
@@ -1233,7 +1235,6 @@ body {
     white-space: nowrap;
 }
 
-/* मोबाईल बटण (☰ / X) */
 .menu-toggle {
     display: none;
     border: 1px solid rgba(255, 255, 255, 0.4);
@@ -1245,10 +1246,8 @@ body {
     height: 42px;
     border-radius: 9px;
     cursor: pointer;
-    z-index: 100001;
 }
 
-/* डेस्कटॉप मेनू */
 .main-navigation {
     display: flex;
     align-items: center;
@@ -1269,7 +1268,6 @@ body {
     color: #542000;
 }
 
-/* मोबाईल स्क्रीनवर (768px आणि त्यापेक्षा लहान) */
 @media (max-width: 768px) {
     .menu-toggle {
         display: flex;
@@ -1279,25 +1277,22 @@ body {
 
     .main-navigation {
         display: none;
-        position: fixed;
-        top: 58px; /* नेव्हिगेशन बारच्या बरोबर खाली */
+        position: absolute;
+        top: 100%;
         left: 0;
         right: 0;
         width: 100%;
-        background: #702900; /* गडद तपकिरी बॅकग्राउंड */
-        padding: 15px;
+        background: #702900;
+        padding: 14px;
         flex-direction: column;
         align-items: stretch;
-        gap: 10px;
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        gap: 8px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
         border-top: 2px solid #ffc266;
-        z-index: 100000 ; /* सर्व गोष्टींच्या वर दिसेल */
+        z-index: 9999;
     }
 
-    /* X चिन्ह आल्यावर (मेनू उघडल्यावर) लिंक्स नक्की दिसतील */
-    .main-navigation.open,
-    .main-navigation.active,
-    .main-navigation.show {
+    .main-navigation.open {
         display: flex;
     }
 
@@ -1305,16 +1300,10 @@ body {
         display: block;
         width: 100%;
         padding: 12px 15px;
-        font-size: 16px;
+        font-size: 15px;
         text-align: center;
         background: rgba(255, 255, 255, 0.12);
         color: #fff8e8;
         border-radius: 8px;
     }
-
-    .main-navigation a:hover {
-        background: #ffc266;
-        color: #4a2000;
-    }
 }
- 
