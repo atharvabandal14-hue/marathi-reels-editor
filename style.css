@@ -388,7 +388,6 @@ body > .main-navigation a:hover {
 .page-title,
 .info-heading {
     display: table;
-    background: linear-gradient(135deg, #a84300, #ff8c00);
     color: #ffffff;
     text-align: left;
     padding: 8px 18px;
@@ -869,53 +868,7 @@ body > .main-navigation a:hover {
     text-align: center;
 }
 
-/* =========================================
-   21. CONTACT FORM
-========================================= */
 
-.contact-form {
-    background: linear-gradient(135deg, #fff0d5, #ffe0b2);
-    padding: 25px;
-    border-radius: 15px;
-    border: 2px solid #e9a52b;
-}
-
-.contact-form h2 {
-    color: #923900;
-    border-bottom: 2px solid #e9a52b;
-    padding-bottom: 10px;
-    margin-bottom: 18px;
-}
-
-.contact-form label {
-    display: block;
-    color: #702900;
-    font-weight: 700;
-    margin-bottom: 8px;
-}
-
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    padding: 13px;
-    margin-bottom: 18px;
-    background: #fff8e8;
-    color: #4a2000;
-    border: 1.5px solid #a84300;
-    border-radius: 8px;
-    font-size: 15px;
-}
-
-.contact-form input::placeholder,
-.contact-form textarea::placeholder {
-    color: #9a6a43;
-}
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-    outline: none;
-    border-color: #a84300;
-    background: #ffffff;
 }
 
 .contact-form button,
@@ -1129,23 +1082,6 @@ button:focus-visible {
     .menu-toggle {
         display: block;
         flex-shrink: 0;
-    }
-
-    .navigation-wrapper .main-navigation {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        padding: 12px 15px 17px;
-        background: #8f3500;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 6px;
-        box-shadow: 0 8px 12px rgba(0,0,0,.18);
-        max-height: calc(100vh - 70px);
-        overflow-y: auto;
-        z-index: 10000;
     }
 
     .navigation-wrapper .main-navigation.open {
