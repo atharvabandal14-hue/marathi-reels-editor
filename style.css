@@ -1326,3 +1326,17 @@ button:focus-visible {
     text-align: left;
     color: #4A2000;
 }
+/* FIXED NAVIGATION MENU */
+.navigation-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background: #A84300;
+}
+
+/* SPACE BELOW FIXED MENU */
+body {
+    padding-top: 70px;
+}
