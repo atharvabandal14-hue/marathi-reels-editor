@@ -1490,3 +1490,24 @@ body > .main-navigation {
     white-space: nowrap;
     background: #8f3500;
 }
+/* STICKY NAVIGATION BAR */
+
+.navigation-wrapper {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+    background: #8f3500;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.20);
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 650px) {
+    .navigation-wrapper {
+        position: sticky;
+        top: 0;
+        z-index: 9999;
+    }
+}
