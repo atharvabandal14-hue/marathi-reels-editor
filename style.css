@@ -1307,4 +1307,22 @@ button:focus-visible {
 .main-navigation a:hover {
     background: #A84300;
     color: #FFFFFF;
+} 
+/* INFORMATION PAGE HEADINGS */
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-title,
+.info-heading {
+    text-align: left;
+    background: transparent;
+    color: #4A2000;
+    padding: 0;
+    box-shadow: none;
+}
+
+/* INFORMATION PAGE TEXT */
+.page-content {
+    text-align: left;
+    color: #4A2000;
 }
