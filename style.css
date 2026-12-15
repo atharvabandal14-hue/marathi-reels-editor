@@ -463,12 +463,11 @@ button {
     font-weight: 600;
     margin-bottom: 10px;
 }
-reel-card img {
-  width: 100%;
-  height: auto;       /* Lets the full photo show without cutting the bottom */
-  max-height: 450px;  /* Keeps it from getting too tall on desktop */
-  object-fit: contain; /* Shows the entire image and bottom text cleanly */
-  border-radius: 12px;
+.reel-card > img {
+  max-width: 260px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
 }
 
 .reel-card img:hover {
@@ -482,17 +481,15 @@ reel-card img {
     font-weight: 500;
     margin-top: 14px;
 }
-
-.dual-img-row {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 9px;
-}
-
 .dual-img-row img {
-    height: 220px;
-    width: 100%;
-    object-fit: cover;
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+}
+.dual-img-row img {
+  height: 170px;
+  width: 100%;
+  object-fit: cover;
 }
 
 /* WATCH BUTTON */
