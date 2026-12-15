@@ -671,20 +671,20 @@ button {
     background: #702900;
     transform: translateY(-3px);
 }
-
-/* =========================================
+   /* =========================================
    FEEDBACK BOX
-   ========================================= */
+========================================= */
 
 .feedback-box {
     width: 100%;
     max-width: 650px;
     margin: 25px auto;
     padding: 32px 22px;
-    background: linear-gradient(135deg,#fce8c3,#f7d59c);
-    border: 2px solid #d49a2a;
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
+    background: linear-gradient(135deg, #FF8C00, #FFC266);
+    border: 2px solid #D49A2A;
+    border-radius: 22px;
+    box-shadow: 0 6px 18px rgba(91, 38, 0, 0.18);
+    box-sizing: border-box;
 }
 
 .feedback-box form {
@@ -698,32 +698,32 @@ button {
 .feedback-box textarea {
     width: 100%;
     padding: 14px 15px;
-    border: 1.5px solid #d9b47d;
-    border-radius: 10px;
-    background: #fffdf7;
-    color: #4a2000;
+    border: 1.5px solid #D9B47D;
+    border-radius: 14px;
+    background: #FFF8E8;
+    color: #4A2000;
     font-size: 15px;
     outline: none;
-    transition: .2s ease;
+    box-sizing: border-box;
+    transition: 0.2s ease;
 }
 
-.feedback-box input[type="text"]:focus,
+.feedback-box input:focus,
 .feedback-box textarea:focus {
-    border-color: #a84300;
-    background: #fff;
-    box-shadow: 0 0 0 3px rgba(168,67,0,.15);
+    border-color: #A84300;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(168, 67, 0, 0.15);
 }
 
 .feedback-box input::placeholder,
 .feedback-box textarea::placeholder {
-    color: #8a6a4c;
+    color: #8A6A4C;
 }
 
 .feedback-box textarea {
     min-height: 135px;
     resize: vertical;
 }
-
 /* =========================================
    RATING STARS
    ========================================= */
