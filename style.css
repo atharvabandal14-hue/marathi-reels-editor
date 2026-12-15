@@ -463,16 +463,12 @@ button {
     font-weight: 600;
     margin-bottom: 10px;
 }
-
-.reel-card img {
-    width: 100%;
-    height: 245px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 13px;
-    border: 2px solid #efc47e;
-    cursor: zoom-in;
-    transition: transform 0.3s ease;
+reel-card img {
+  width: 100%;
+  height: auto;       /* Lets the full photo show without cutting the bottom */
+  max-height: 450px;  /* Keeps it from getting too tall on desktop */
+  object-fit: contain; /* Shows the entire image and bottom text cleanly */
+  border-radius: 12px;
 }
 
 .reel-card img:hover {
