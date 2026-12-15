@@ -1056,3 +1056,142 @@ img {
     }
 
 }
+/* HEADER */
+
+.site-header {
+    background: #fff1d8;
+    color: #4a2000;
+    text-align: center;
+    padding: 28px 12px;
+    border-bottom: 1px solid #e8ca83;
+}
+
+.site-header h1 {
+    font-size: 30px;
+    color: #4a2000;
+}
+
+.site-header h2 {
+    font-size: 23px;
+    color: #4a2000;
+}
+
+.site-header p {
+    color: #70421f;
+}
+
+/* STICKY NAVIGATION */
+
+.navigation-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff8e8;
+    border-bottom: 1px solid #e8ca83;
+    box-shadow: 0 3px 10px rgba(74,32,0,0.08);
+}
+
+.nav-inner {
+    max-width: 1200px;
+    width: 94%;
+    min-height: 65px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-brand {
+    color: #4a2000;
+    font-weight: bold;
+}
+
+.main-navigation {
+    display: flex;
+    gap: 8px;
+}
+
+.main-navigation a {
+    background: #f5ead5;
+    color: #4a2000;
+    padding: 9px 11px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.main-navigation a:hover {
+    background: #e8ca83;
+    color: #321500;
+}
+
+/* MOBILE MENU */
+
+.menu-toggle {
+    display: none;
+    background: #f5ead5;
+    color: #4a2000;
+    border: none;
+    border-radius: 7px;
+    padding: 7px 13px;
+    font-size: 24px;
+}
+
+@media(max-width: 650px) {
+
+    .nav-inner {
+        min-height: 58px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff8e8;
+        padding: 12px;
+        flex-direction: column;
+        box-shadow: 0 5px 12px rgba(74,32,0,0.10);
+    }
+
+    .main-navigation.open {
+        display: flex;
+    }
+
+    .main-navigation a {
+        text-align: center;
+        padding: 11px;
+    }
+}
+
+/* FOOTER BACKGROUND */
+
+.site-footer {
+    background: #fff1d8;
+    color: #4a2000;
+    text-align: center;
+    padding: 30px 12px;
+    margin-top: 40px;
+    border-top: 1px solid #e8ca83;
+}
+
+.site-footer p {
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.site-footer a {
+    color: #4a2000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-footer a:hover {
+    color: #a07830;
+}
