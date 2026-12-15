@@ -1507,3 +1507,21 @@ nav a:hover {
     border: 2px solid #E9A52B;
     border-radius: 7px;
 }
+/* LOCK NAVIGATION MENU */
+
+#mainMenu {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background: #A84300;
+}
+
+/* MOBILE MENU LOCK */
+
+@media (max-width: 768px) {
+    #mainMenu {
+        position: sticky;
+        top: 0;
+        z-index: 9999;
+    }
+}
