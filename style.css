@@ -450,16 +450,7 @@ button {
     font-weight: 600;
     margin-bottom: 10px;
 }    
-.reel-card img {
-  width: 220px;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 14px;
-  border: 2px solid #f0d3a5;
-  margin: 0 auto;
-  display: block;
-  transition: transform 0.25s ease;
-}
+
 .reel-card img:hover {
     transform: scale(1.02);
 }
@@ -470,23 +461,36 @@ button {
     line-height: 1.8;
     font-weight: 500;
     margin-top: 14px;
+} 
+/* OPTIMIZED REEL IMAGES */
+
+.reel-card img {
+    display: block;
+    width: 220px;
+    height: 220px;
+    aspect-ratio: 1 / 1;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 2px solid #f0d3a5;
+    margin: 0 auto;
 }
+
 .dual-img-row {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 10px;
 }
+
 .dual-img-row img {
     width: 46%;
     max-width: 155px;
     height: 155px;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
-    border-radius: 10px;
-    border: 2px solid #f0d3a5;
-    display: block;
-    margin: 0 auto;
-} 
+}
+
 /* WATCH BUTTON */
 
 .watch-btn {
