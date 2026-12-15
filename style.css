@@ -462,7 +462,12 @@ button {
     display: block;
     transition: transform 0.25s ease;
 }
-
+.reel-card img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+}
 .reel-card img:hover {
     transform: scale(1.02);
 }
@@ -474,14 +479,12 @@ button {
     font-weight: 500;
     margin-top: 14px;
 }
-
 .dual-img-row {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 10px;
 }
-
 .dual-img-row img {
     width: 46%;
     max-width: 155px;
@@ -491,8 +494,7 @@ button {
     border: 2px solid #f0d3a5;
     display: block;
     margin: 0 auto;
-}
-
+} 
 /* WATCH BUTTON */
 
 .watch-btn {
@@ -507,14 +509,11 @@ button {
     box-shadow: 0 4px 12px rgba(168, 67, 0, 0.2);
     transition: transform 0.25s ease, background 0.25s ease;
 }
-
 .watch-btn:hover {
     transform: translateY(-3px);
     background: #702900;
 }
-
 /* MORE TOPICS */
-
 .more-topics {
     padding: 30px 22px;
     background: linear-gradient(135deg, #fff0d5, #ffdfad);
@@ -523,13 +522,11 @@ button {
     box-shadow: var(--shadow);
     text-align: center;
 }
-
 .more-topics h2 {
     color: #923900;
     font-size: 27px;
     margin-bottom: 7px;
 }
-
 .topic-list {
     display: flex;
     flex-wrap: wrap;
@@ -537,7 +534,6 @@ button {
     gap: 10px;
     margin-top: 15px;
 }
-
 .topic-list a {
     display: inline-block;
     padding: 10px 17px;
@@ -549,12 +545,10 @@ button {
     font-weight: 800;
     transition: 0.25s ease;
 }
-
 .topic-list a:hover {
     background: #a84300;
     color: #fff8e8;
 }
-
 /* POPULAR CONTENT */
 
 .popular-grid {
@@ -562,7 +556,6 @@ button {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
 }
-
 .popular-item {
     background: #fff4df;
     border: 1px solid #edc17e;
@@ -576,19 +569,16 @@ button {
     transform: translateY(-5px);
     box-shadow: var(--shadow);
 }
-
 .popular-item h3 {
     color: #963c00;
     font-size: 19px;
     margin-bottom: 5px;
 }
-
 .popular-item p {
     color: #70401d;
     font-size: 14px;
     font-weight: 600;
 }
-
 /* ABOUT CREATOR */
 
 .about-box {
@@ -599,19 +589,16 @@ button {
     padding: 32px;
     box-shadow: var(--shadow);
 }
-
 .about-box h2 {
     color: #923900;
     font-size: 26px;
     margin-bottom: 15px;
 }
-
 .about-box p {
     color: #542c0e;
     font-size: 16px;
     margin-bottom: 12px;
 }
-
 .about-box strong {
     color: #a84300;
 }
