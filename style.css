@@ -335,7 +335,6 @@ button {
     font-size: 14px;
     font-weight: 600;
 }
-
 /* REELS GRID & CENTERED IMAGES */
 
 .reels-grid {
@@ -356,6 +355,8 @@ button {
     display: flex;
     flex-direction: column;
     align-items: center;
+    overflow: hidden; /* Keeps everything strictly inside the card box */
+    box-sizing: border-box;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -391,16 +392,20 @@ button {
     justify-content: center;
     align-items: center;
     width: 100%;
+    max-width: 100%;
     margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
 }
 
 .reel-card img {
-    max-width: 260px;
     width: 100%;
+    max-width: 100%; /* Prevents overflowing outside the card */
     height: auto;
     margin: 0 auto;
     display: block;
     border-radius: 12px;
+    object-fit: cover;
     transition: transform 0.3s ease;
 }
 
@@ -420,17 +425,24 @@ button {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
     width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
 }
 
 .dual-img-row img {
-    width: 48%;
-    max-width: 200px;
+    flex: 1; /* Shares space equally inside the box */
+    min-width: 0; /* Allows images to shrink cleanly inside flex row */
+    width: calc(50% - 5px);
+    max-width: 100%;
     height: 170px;
     object-fit: cover;
     display: block;
     margin: 0;
+    border-radius: 12px;
+}
+
 }
 
 /* WATCH BUTTON */
