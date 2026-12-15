@@ -1507,13 +1507,14 @@ nav a:hover {
     border: 2px solid #E9A52B;
     border-radius: 7px;
 }
-/* LOCK NAVIGATION MENU */
-
-#mainMenu {
+.navigation-wrapper {
     position: sticky;
+    position: -webkit-sticky;
     top: 0;
+    width: 100%;
     z-index: 9999;
-    background: #A84300;
+    background: #8f3500;
+    box-shadow: 0 4px 15px rgba(0,0,0,.20);
 }
 
 /* MOBILE MENU LOCK */
@@ -1524,4 +1525,32 @@ nav a:hover {
         top: 0;
         z-index: 9999;
     }
+}
+/* LOCK INFORMATION PAGE NAVIGATION */
+
+body > .main-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    z-index: 99999;
+
+    width: 100%;
+    padding: 15px 10px;
+
+    background: #8f3500;
+    box-shadow: 0 4px 15px rgba(0,0,0,.20);
+}
+
+body > .main-navigation a {
+    color: #5b2600;
+    background: #ffe0b2;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-weight: 700;
 }
