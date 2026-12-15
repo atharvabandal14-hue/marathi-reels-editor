@@ -416,3 +416,25 @@ footer a {
   color: #ffd700;
   text-decoration: none;
 }
+/* वरची Navigation पट्टी तशीच केशरी ग्रेडियंटमध्ये राहील */
+.navbar {
+  background: linear-gradient(to right, #ff8c00, #ffb347);
+  padding: 12px 15px;
+}
+
+.navbar a {
+  color: #3b1c00;
+  text-decoration: none;
+  margin-right: 12px;
+  font-weight: bold;
+}
+
+/* हेडिंग्ज (h2) मधून केशरी पट्टा काढून साधे व आकर्षक केले आहेत */
+h2 {
+  background: none;           /* केशरी पट्टा पूर्णपणे काढला */
+  color: #5b2600;             /* गडद तपकिरी अक्षरे */
+  text-align: left;           /* डाव्या बाजूला अलाइनमेंट */
+  padding: 5px 0;             /* आतील जादा जागा काढली */
+  border-radius: 0;
+  margin-top: 25px;
+}
