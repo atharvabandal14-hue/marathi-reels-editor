@@ -438,3 +438,136 @@ footer a:hover {
         font-size: 20px;
     }
    }
+/* =================================
+   NAVIGATION MENU - CREAM BACKGROUND
+================================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #fff8e8;
+    padding: 12px 8px;
+    border-bottom: 1px solid #e8d5b5;
+    box-shadow: 0 3px 8px rgba(74, 32, 0, 0.08);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+nav ul li a {
+    display: block;
+    background: #ffedcf;
+    color: #4a2000;
+    text-decoration: none;
+    padding: 10px 17px;
+    border: 1px solid #e8d5b5;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: #f5dfbd;
+    color: #4a2000;
+}
+
+/* =================================
+   REMOVE ORANGE FROM HEADINGS
+================================= */
+
+.page-content h1,
+.page-content h2,
+.page-content h3,
+section h2,
+.info-heading {
+    background: #ffedcf;
+    color: #4a2000;
+    padding: 12px 16px;
+    border-left: 5px solid #d9b878;
+    border-radius: 8px;
+    box-shadow: none;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+/* =================================
+   PAGE BACKGROUND
+================================= */
+
+body {
+    background: #fff8e8;
+    color: #4a2000;
+}
+
+.page-content {
+    background: #fff8e8;
+    color: #4a2000;
+}
+
+/* =================================
+   FOOTER - CREAM BACKGROUND
+================================= */
+
+footer {
+    background: #fff8e8;
+    color: #4a2000;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 30px;
+    border-top: 1px solid #e8d5b5;
+    box-shadow: none;
+}
+
+footer p {
+    color: #4a2000;
+}
+
+footer a {
+    color: #702900;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #4a2000;
+    text-decoration: underline;
+}
+
+/* =================================
+   MOBILE MENU
+================================= */
+
+@media (max-width: 768px) {
+    nav {
+        padding: 10px 5px;
+    }
+
+    nav ul {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 8px;
+        scrollbar-width: none;
+    }
+
+    nav ul::-webkit-scrollbar {
+        display: none;
+    }
+
+    nav ul li {
+        flex-shrink: 0;
+    }
+
+    nav ul li a {
+        padding: 9px 15px;
+        font-size: 14px;
+    }
+}
