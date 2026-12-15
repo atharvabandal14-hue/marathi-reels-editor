@@ -5,32 +5,32 @@
    COMPLETE RESPONSIVE CSS
 ========================================= */
 
+/* =========================================
+   1. ROOT COLORS
+========================================= */
+
 :root {
     --primary: #a84300;
     --primary-dark: #702900;
     --orange: #ff8c00;
     --gold: #e9a52b;
     --gold-light: #ffc266;
+
     --cream: #fff8e8;
     --cream-dark: #ffedcf;
     --panel: #ffe0b2;
+
     --text: #4a2000;
     --text-light: #75411d;
     --white: #ffffff;
+
     --shadow: 0 8px 25px rgba(91,38,0,0.12);
     --radius: 18px;
 }
-:root {
-    --cream: #FFF8E8;
-    --cream-dark: #FFF1D6;
-}
 
-body {
-    background: #FFF8E8 !important;
-    color: #4A2000;
-}
-
-/* RESET */
+/* =========================================
+   2. RESET & BODY
+========================================= */
 
 * {
     margin: 0;
@@ -50,11 +50,13 @@ body {
     line-height: 1.8;
     overflow-x: hidden;
 }
+
 main,
 section,
 .page-content {
-    background: #FFF8E8;
+    background-color: var(--cream);
 }
+
 img {
     max-width: 100%;
     display: block;
@@ -81,11 +83,11 @@ button {
 }
 
 /* =========================================
-   HEADER
+   3. HEADER
 ========================================= */
 
 .site-header {
-    background: linear-gradient(135deg,#ff8c00,#ffc266);
+    background: linear-gradient(135deg, #ff8c00, #ffc266);
     color: #542000;
     text-align: center;
     padding: 28px 15px 25px;
@@ -95,14 +97,14 @@ button {
 }
 
 .site-header h1 {
-    font-size: clamp(25px,5vw,39px);
+    font-size: clamp(25px, 5vw, 39px);
     font-weight: 800;
     margin-bottom: 3px;
     line-height: 1.5;
 }
 
 .site-header h2 {
-    font-size: clamp(21px,4vw,30px);
+    font-size: clamp(21px, 4vw, 30px);
     font-weight: 800;
 }
 
@@ -113,7 +115,7 @@ button {
 }
 
 /* =========================================
-   HOMEPAGE NAVIGATION
+   4. HOMEPAGE NAVIGATION
 ========================================= */
 
 .navigation-wrapper {
@@ -127,7 +129,7 @@ button {
 }
 
 .nav-inner {
-    width: min(1200px,96%);
+    width: min(1200px, 96%);
     min-height: 65px;
     margin: auto;
     display: flex;
@@ -145,8 +147,6 @@ button {
     padding: 8px 5px;
 }
 
-/* Homepage menu only */
-
 .navigation-wrapper .main-navigation {
     display: flex;
     align-items: center;
@@ -161,6 +161,7 @@ button {
     font-size: 13px;
     font-weight: 700;
     padding: 9px 11px;
+    border: 1px solid #ffc266;
     border-radius: 9px;
     white-space: nowrap;
     transition: .25s ease;
@@ -184,40 +185,57 @@ button {
 }
 
 /* =========================================
-   INFORMATION PAGE NAVIGATION
+   5. INFORMATION PAGE NAVIGATION
 ========================================= */
 
 body > .main-navigation {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
     align-items: center;
-    gap: 18px;
+    gap: 10px;
+
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    z-index: 9999;
+
     width: 100%;
-    padding: 15px 10px;
-    position: relative;
-    background: transparent;
-    box-shadow: none;
+    padding: 12px 15px;
+
+    background: #8f3500;
+    box-shadow: 0 4px 15px rgba(0,0,0,.20);
+
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+}
+
+body > .main-navigation::-webkit-scrollbar {
+    display: none;
 }
 
 body > .main-navigation a {
-    color: #a84300;
-    background: transparent;
-    text-decoration: none;
+    display: inline-block;
+    flex-shrink: 0;
+    color: #5b2600;
+    background: #ffe0b2;
     font-size: 14px;
-    font-weight: 700;
-    padding: 4px 3px;
-    border: none;
-    border-radius: 0;
+    font-weight: 800;
+    padding: 10px 14px;
+    border: 1px solid #ffc266;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: .25s ease;
 }
 
 body > .main-navigation a:hover {
-    color: #ff8c00;
-    text-decoration: underline;
+    background: #ffc266;
+    color: #542000;
 }
 
 /* =========================================
-   HERO
+   6. HERO SECTION
 ========================================= */
 
 .hero {
@@ -226,8 +244,8 @@ body > .main-navigation a:hover {
     text-align: center;
     padding: 85px 18px;
     background:
-        radial-gradient(circle at 15% 20%,rgba(255,255,255,.3),transparent 30%),
-        linear-gradient(135deg,#ff8c00,#ffc266 55%,#ffe0a3);
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,.3), transparent 30%),
+        linear-gradient(135deg, #ff8c00, #ffc266 55%, #ffe0a3);
 }
 
 .hero .container {
@@ -236,7 +254,7 @@ body > .main-navigation a:hover {
 
 .hero h2 {
     color: #572300;
-    font-size: clamp(27px,5vw,43px);
+    font-size: clamp(27px, 5vw, 43px);
     font-weight: 900;
     line-height: 1.5;
     margin-bottom: 8px;
@@ -278,13 +296,13 @@ body > .main-navigation a:hover {
 
 .primary-btn {
     background: #7b2b00;
-    color: #fff8e8;
+    color: var(--cream);
 }
 
 .secondary-btn {
-    background: #fff8e8;
+    background: var(--cream);
     color: #793000;
-    border: 2px solid #a84300;
+    border: 2px solid var(--primary);
 }
 
 .primary-btn:hover,
@@ -294,7 +312,7 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   DAILY MESSAGE
+   7. DAILY MESSAGE
 ========================================= */
 
 .daily-message {
@@ -302,7 +320,7 @@ body > .main-navigation a:hover {
     margin: 38px auto 10px;
     padding: 27px 20px;
     text-align: center;
-    background: linear-gradient(135deg,#fff0d5,#ffdfad);
+    background: linear-gradient(135deg, #fff0d5, #ffdfad);
     border: 2px solid #e9ae48;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
@@ -327,17 +345,18 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   COMMON SECTIONS
+   8. COMMON SECTIONS
 ========================================= */
 
 .section {
     padding: 65px 0 25px;
+    background: var(--cream);
 }
 
 .section-title {
     color: var(--primary);
     text-align: center;
-    font-size: clamp(24px,4vw,33px);
+    font-size: clamp(24px, 4vw, 33px);
     font-weight: 900;
     margin-bottom: 8px;
 }
@@ -351,67 +370,67 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   INFORMATION PAGES
+   9. INFORMATION PAGES
 ========================================= */
 
 .page-content {
     padding: 25px 4%;
     text-align: left;
-    color: #4a2000;
+    color: var(--text);
+    background: var(--cream);
 }
 
-/* No heading background on information pages */
+/* INFORMATION HEADINGS */
 
 .page-content h1,
 .page-content h2,
 .page-content h3,
 .page-title,
 .info-heading {
-    background: transparent;
-    box-shadow: none;
-    border: none;
-    color: #4a2000;
+    display: table;
+    background: linear-gradient(135deg, #a84300, #ff8c00);
+    color: #ffffff;
     text-align: left;
-    padding: 0;
-    border-radius: 0;
-    margin-bottom: 18px;
+    padding: 8px 18px;
+    border-radius: 10px;
+    margin: 20px 0;
     font-weight: 900;
+    box-shadow: 0 4px 10px rgba(91,38,0,.15);
 }
 
-.page-content h1 {
+.page-content h1,
+.page-title {
     font-size: 30px;
 }
 
 .page-content h2 {
     font-size: 23px;
-    margin-top: 24px;
 }
 
 .page-content h3 {
-    color: #923900;
-    margin: 18px 0 8px;
+    font-size: 19px;
 }
 
 .page-content p,
 .page-content li {
-    color: #4a2000;
+    color: var(--text);
     font-size: 15px;
     line-height: 1.9;
 }
 
 .page-content a {
-    color: #a84300;
+    color: var(--primary);
     font-weight: 700;
     text-decoration: underline;
 }
 
 /* =========================================
-   CATEGORY CARDS
+   10. CATEGORY CARDS
 ========================================= */
 
 .category-grid {
     display: grid;
-    grid-template-columns: repeat(4,minmax(0,1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -419,7 +438,7 @@ body > .main-navigation a:hover {
     display: block;
     text-align: center;
     padding: 28px 14px;
-    background: linear-gradient(145deg,#fff4df,#ffdfb1);
+    background: linear-gradient(145deg, #fff4df, #ffdfb1);
     border: 1px solid #efbd72;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
@@ -451,12 +470,12 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   REELS GRID
+   11. REELS GRID
 ========================================= */
 
 .reels-grid {
     display: grid;
-    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
     align-items: stretch;
 }
@@ -465,7 +484,7 @@ body > .main-navigation a:hover {
     min-width: 0;
     width: 100%;
     padding: 20px;
-    background: linear-gradient(145deg,#fff8e8,#ffe0b2);
+    background: linear-gradient(145deg, #fff8e8, #ffe0b2);
     border: 2px solid #e9ae48;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
@@ -529,7 +548,7 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   TWO IMAGES
+   12. TWO IMAGES
 ========================================= */
 
 .dual-img-row {
@@ -550,7 +569,7 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   WATCH REEL BUTTON
+   13. WATCH REEL BUTTON
 ========================================= */
 
 .watch-btn {
@@ -560,8 +579,8 @@ body > .main-navigation a:hover {
     min-width: 145px;
     margin: 15px auto 5px;
     padding: 12px 24px;
-    background: linear-gradient(135deg,#a84300,#d96500);
-    color: #fff8e8;
+    background: linear-gradient(135deg, #a84300, #d96500);
+    color: var(--cream);
     border: 2px solid #ffc266;
     border-radius: 12px;
     font-size: 14px;
@@ -577,12 +596,12 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   MORE TOPICS
+   14. MORE TOPICS
 ========================================= */
 
 .more-topics {
     padding: 30px 22px;
-    background: linear-gradient(135deg,#fff0d5,#ffdfad);
+    background: linear-gradient(135deg, #fff0d5, #ffdfad);
     border: 1px solid #e9bd78;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
@@ -615,16 +634,16 @@ body > .main-navigation a:hover {
 
 .topic-list a:hover {
     background: #a84300;
-    color: #fff8e8;
+    color: var(--cream);
 }
 
 /* =========================================
-   POPULAR CONTENT
+   15. POPULAR CONTENT
 ========================================= */
 
 .popular-grid {
     display: grid;
-    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
 }
 
@@ -655,11 +674,11 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   ABOUT CREATOR
+   16. ABOUT CREATOR
 ========================================= */
 
 .about-box {
-    background: linear-gradient(145deg,#fff1d8,#ffdfb2);
+    background: linear-gradient(145deg, #fff1d8, #ffdfb2);
     border: 1px solid #e9bd78;
     border-left: 5px solid #b94d00;
     border-radius: var(--radius);
@@ -684,11 +703,11 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   SHARE BOX
+   17. SHARE BOX
 ========================================= */
 
 .share-box {
-    background: linear-gradient(135deg,#ffdfad,#fff0d5);
+    background: linear-gradient(135deg, #ffdfad, #fff0d5);
     border: 1px solid #e9bd78;
     border-radius: var(--radius);
     padding: 32px 20px;
@@ -711,7 +730,7 @@ body > .main-navigation a:hover {
     border: none;
     padding: 13px 26px;
     background: #a84300;
-    color: #fff8e8;
+    color: var(--cream);
     border-radius: 30px;
     font-size: 15px;
     font-weight: 800;
@@ -722,7 +741,7 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   FEEDBACK BOX
+   18. FEEDBACK BOX
 ========================================= */
 
 .feedback-box {
@@ -730,11 +749,10 @@ body > .main-navigation a:hover {
     max-width: 650px;
     margin: 30px auto;
     padding: 30px 22px;
-    background: linear-gradient(135deg,#ff8c00,#ffc266);
-    border: 2px solid #a84300;
+    background: linear-gradient(135deg, #fff0d5, #ffe0b2);
+    border: 2px solid #e9a52b;
     border-radius: 25px;
     box-shadow: 0 8px 22px rgba(91,38,0,.20);
-    box-sizing: border-box;
 }
 
 .feedback-box form {
@@ -754,7 +772,6 @@ body > .main-navigation a:hover {
     color: #4a2000;
     font-size: 15px;
     outline: none;
-    box-sizing: border-box;
     transition: .2s ease;
 }
 
@@ -776,7 +793,7 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   RATING STARS
+   19. RATING STARS
 ========================================= */
 
 .rating-stars {
@@ -814,7 +831,7 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   FEEDBACK SUBMIT BUTTON
+   20. FEEDBACK SUBMIT BUTTON
 ========================================= */
 
 #feedbackSubmit,
@@ -823,21 +840,12 @@ body > .main-navigation a:hover {
     width: 100%;
     padding: 15px 25px;
     margin-top: 10px;
-
-    background: linear-gradient(
-        135deg,
-        #a84300,
-        #ff8c00,
-        #ffc266
-    );
-
+    background: linear-gradient(135deg, #a84300, #ff8c00, #ffc266);
     color: #ffffff;
     font-size: 17px;
     font-weight: 800;
-
     border: 2px solid #ffc266;
     border-radius: 30px;
-
     cursor: pointer;
     box-shadow: 0 5px 15px rgba(168,67,0,.25);
     transition: all .3s ease;
@@ -845,7 +853,7 @@ body > .main-navigation a:hover {
 
 #feedbackSubmit:hover,
 .submit-btn:hover {
-    background: linear-gradient(135deg,#702900,#a84300);
+    background: linear-gradient(135deg, #702900, #a84300);
     transform: translateY(-2px);
     box-shadow: 0 7px 18px rgba(168,67,0,.35);
 }
@@ -855,8 +863,6 @@ body > .main-navigation a:hover {
     transform: scale(.97);
 }
 
-/* FEEDBACK STATUS */
-
 #feedbackStatus {
     color: #4a2000;
     font-weight: 700;
@@ -864,13 +870,79 @@ body > .main-navigation a:hover {
 }
 
 /* =========================================
-   FOOTER
+   21. CONTACT FORM
+========================================= */
+
+.contact-form {
+    background: linear-gradient(135deg, #fff0d5, #ffe0b2);
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #e9a52b;
+}
+
+.contact-form h2 {
+    color: #923900;
+    border-bottom: 2px solid #e9a52b;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+.contact-form label {
+    display: block;
+    color: #702900;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    background: #fff8e8;
+    color: #4a2000;
+    border: 1.5px solid #a84300;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #9a6a43;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #a84300;
+    background: #ffffff;
+}
+
+.contact-form button,
+.send-btn {
+    background: linear-gradient(135deg, #a84300, #ff8c00);
+    color: #ffffff;
+    border: 2px solid #e9a52b;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover,
+.send-btn:hover {
+    background: #702900;
+}
+
+/* =========================================
+   22. FOOTER
 ========================================= */
 
 footer {
     margin-top: 65px;
     padding: 35px 15px;
-    background: linear-gradient(135deg,#8c3500,#572000);
+    background: linear-gradient(135deg, #8c3500, #572000);
     color: #fff2d9;
     text-align: center;
 }
@@ -886,7 +958,7 @@ footer a {
 }
 
 footer a:hover {
-    color: #fff;
+    color: #ffffff;
     text-decoration: underline;
 }
 
@@ -897,7 +969,7 @@ footer p:last-child {
 }
 
 /* =========================================
-   IMAGE PREVIEW MODAL
+   23. IMAGE PREVIEW MODAL
 ========================================= */
 
 #imageModal {
@@ -914,7 +986,7 @@ footer p:last-child {
 }
 
 #imageModal img {
-    max-width: min(90%,750px);
+    max-width: min(90%, 750px);
     max-height: 85vh;
     width: auto;
     height: auto;
@@ -939,7 +1011,7 @@ footer p:last-child {
 }
 
 /* =========================================
-   BACK TO TOP
+   24. BACK TO TOP
 ========================================= */
 
 #backToTop {
@@ -964,7 +1036,7 @@ footer p:last-child {
 }
 
 /* =========================================
-   ACCESSIBILITY
+   25. ACCESSIBILITY
 ========================================= */
 
 a:focus-visible,
@@ -974,7 +1046,7 @@ button:focus-visible {
 }
 
 /* =========================================
-   TABLET
+   26. TABLET RESPONSIVE
 ========================================= */
 
 @media (max-width: 900px) {
@@ -998,20 +1070,20 @@ button:focus-visible {
     }
 
     .category-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .reels-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .popular-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
 /* =========================================
-   MOBILE
+   27. MOBILE RESPONSIVE
 ========================================= */
 
 @media (max-width: 650px) {
@@ -1036,11 +1108,10 @@ button:focus-visible {
         font-size: 13px;
     }
 
-    /* HOMEPAGE MOBILE NAVIGATION */
+    /* HOMEPAGE MOBILE MENU */
 
     .navigation-wrapper {
         position: sticky;
-        position: -webkit-sticky;
         top: 0;
         z-index: 9999;
     }
@@ -1097,24 +1168,22 @@ button:focus-visible {
         color: #542000;
     }
 
-    /* INFORMATION PAGE NAVIGATION */
+    /* INFORMATION PAGE MENU */
 
     body > .main-navigation {
         display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-        padding: 12px 8px;
-        background: transparent;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 8px;
+        padding: 10px;
+        overflow-x: auto;
+        background: #8f3500;
     }
 
     body > .main-navigation a {
-        display: inline-block;
-        width: auto;
-        padding: 4px 2px;
+        flex-shrink: 0;
+        padding: 9px 11px;
         font-size: 12px;
-        background: transparent;
-        color: #a84300;
     }
 
     /* HERO */
@@ -1142,7 +1211,7 @@ button:focus-visible {
 
     .primary-btn,
     .secondary-btn {
-        width: min(100%,280px);
+        width: min(100%, 280px);
         text-align: center;
     }
 
@@ -1174,10 +1243,10 @@ button:focus-visible {
         font-size: 18px;
     }
 
-    /* GRIDS */
+    /* CATEGORY GRID */
 
     .category-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
 
@@ -1196,6 +1265,8 @@ button:focus-visible {
     .category-card p {
         font-size: 12px;
     }
+
+    /* REELS GRID */
 
     .reels-grid {
         grid-template-columns: 1fr;
@@ -1224,8 +1295,10 @@ button:focus-visible {
         padding: 12px 20px;
     }
 
+    /* POPULAR GRID */
+
     .popular-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
 
@@ -1301,6 +1374,12 @@ button:focus-visible {
         width: 100%;
     }
 
+    /* CONTACT */
+
+    .contact-form {
+        padding: 18px 14px;
+    }
+
     /* INFORMATION PAGE */
 
     .page-content {
@@ -1308,11 +1387,11 @@ button:focus-visible {
     }
 
     .page-content h1 {
-        font-size: 25px;
+        font-size: 23px;
     }
 
     .page-content h2 {
-        font-size: 20px;
+        font-size: 19px;
     }
 
     .page-content p,
@@ -1340,7 +1419,7 @@ button:focus-visible {
 }
 
 /* =========================================
-   SMALL MOBILE
+   28. SMALL MOBILE
 ========================================= */
 
 @media (max-width: 360px) {
@@ -1367,16 +1446,17 @@ button:focus-visible {
     }
 
     body > .main-navigation {
-        gap: 9px;
+        gap: 7px;
     }
 
     body > .main-navigation a {
         font-size: 11px;
+        padding: 8px 9px;
     }
 }
 
 /* =========================================
-   REDUCED MOTION
+   29. REDUCED MOTION
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1390,181 +1470,3 @@ button:focus-visible {
         animation-iteration-count: 1;
     }
 }
-/* Navigation Menu Links */
-
-nav a {
-    display: inline-block;
-    background: linear-gradient(135deg, #A84300, #FF8C00);
-    color: #FFF8E8;
-    padding: 10px 16px;
-    margin: 5px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: 600;
-    border: 1px solid #FFC266;
-    transition: 0.3s ease;
-}
-
-/* Hover Effect */
-
-nav a:hover {
-    background: linear-gradient(135deg, #702900, #E9A52B);
-    color: #FFFFFF;
-    transform: translateY(-2px);
-}
-/* CONTACT FORM DESIGN */
-
-.contact-form {
-    background: linear-gradient(135deg, #FFF0D5, #FFE0B2);
-    padding: 25px;
-    border-radius: 15px;
-    border: 2px solid #E9A52B;
-}
-
-/* Form Labels */
-
-.contact-form label {
-    display: block;
-    color: #702900;
-    font-weight: 700;
-    margin-bottom: 8px;
-}
-
-/* Input and Textarea */
-
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    padding: 13px;
-    margin-bottom: 18px;
-    background: #FFF8E8;
-    color: #4A2000;
-    border: 2px solid #E9A52B;
-    border-radius: 8px;
-    font-size: 15px;
-    box-sizing: border-box;
-}
-
-/* Placeholder Colour */
-
-.contact-form input::placeholder,
-.contact-form textarea::placeholder {
-    color: #9A6A43;
-}
-
-/* Focus Effect */
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-    outline: none;
-    border-color: #A84300;
-    background: #FFFFFF;
-}
-
-/* Send Message Button */
-
-.contact-form button {
-    background: linear-gradient(135deg, #A84300, #FF8C00);
-    color: #FFFFFF;
-    border: 1px solid #E9A52B;
-    padding: 13px 25px;
-    border-radius: 8px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.contact-form button:hover {
-    background: #702900;
-    color: #FFFFFF;
-} 
-.send-btn {
-    background: linear-gradient(135deg, #A84300, #FF8C00);
-    color: #FFFFFF;
-    border: 2px solid #E9A52B;
-    padding: 13px 28px;
-    border-radius: 8px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.send-btn:hover {
-    background: #702900;
-} 
-/* Contact Form Border Only */
-
-.contact-form {
-    border: 2px solid #E9A52B;
-    border-radius: 12px;
-    padding: 20px;
-}
-
-/* Heading Border */
-
-.contact-form h2 {
-    border-bottom: 2px solid #E9A52B;
-    padding-bottom: 10px;
-}
-
-/* Name, Email and Message Borders */
-
-.contact-form input,
-.contact-form textarea {
-    border: 1.5px solid #A84300;
-    border-radius: 7px;
-}
-
-/* Send Message Button Border */
-
-.contact-form button {
-    border: 2px solid #E9A52B;
-    border-radius: 7px;
-}
-.navigation-wrapper {
-    position: sticky;
-    position: -webkit-sticky;
-    top: 0;
-    width: 100%;
-    z-index: 9999;
-    background: #8f3500;
-    box-shadow: 0 4px 15px rgba(0,0,0,.20);
-}
-
-/* MOBILE MENU LOCK */
-
-@media (max-width: 768px) {
-    #mainMenu {
-        position: sticky;
-        top: 0;
-        z-index: 9999;
-    }
-}
-/* LOCK INFORMATION PAGE NAVIGATION */
-
-body > .main-navigation {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-
-    position: sticky;
-    position: -webkit-sticky;
-    top: 0;
-    z-index: 99999;
-
-    width: 100%;
-    padding: 15px 10px;
-
-    background: #8f3500;
-    box-shadow: 0 4px 15px rgba(0,0,0,.20);
-}
-
-body > .main-navigation a {
-    color: #5b2600;
-    background: #ffe0b2;
-    padding: 9px 12px;
-    border-radius: 8px;
-    font-weight: 700;
-} 
-
