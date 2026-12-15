@@ -1377,3 +1377,25 @@ button:focus-visible {
         animation-iteration-count: 1;
     }
 }
+/* Navigation Menu Links */
+
+nav a {
+    display: inline-block;
+    background: linear-gradient(135deg, #A84300, #FF8C00);
+    color: #FFF8E8;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid #FFC266;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+nav a:hover {
+    background: linear-gradient(135deg, #702900, #E9A52B);
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
