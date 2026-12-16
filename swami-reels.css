@@ -102,20 +102,39 @@ a {
 }
 
 
-/* =========================================
-   4. STICKY NAVIGATION LOCK
-========================================= */
-
-.navbar {
-    position: sticky;
-    position: -webkit-sticky;
-
-    top: 0;
-    left: 0;
-
+/* NAVIGATION */
+.navigation-wrapper {
+    position: relative;
+    top: auto;
     width: 100%;
-    z-index: 9999;
+    background: #8f3500;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+    z-index: 999;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
 
+.navigation-wrapper.hide-on-scroll {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.nav-inner {
+    width: min(1200px, 95%);
+    min-height: 58px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.nav-brand {
+    color: #fff4dc;
+    font-size: 16px;
+    font-weight: 800;
+    white-space: nowrap;
+}
     display: flex;
     justify-content: center;
     align-items: center;
