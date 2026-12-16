@@ -469,7 +469,13 @@
                 स्वामींचे नामस्मरण करा आणि भक्तीचा आनंद अनुभवा.
             </p>
 
-        </section>
+        </section> 
+       
+<!-- SHARE BUTTON -->
+<button id="shareButton" class="share-button">
+    ↗ Share Website
+</button>
+
 <div class="other-bhakti-section">
 
     <h2>स्वामी समर्थांचे इतर भक्तीमय विभाग</h2>
@@ -507,6 +513,62 @@
         <p>© 2026 All Rights Reserved.</p>
 
     </footer>
+<!-- GO TO TOP BUTTON -->
+<button id="backToTop" class="back-to-top"
+        aria-label="Go to Top">
+    ↑
+</button> 
+    
+/* SHARE WEBSITE */
 
+const shareButton = document.getElementById("shareButton");
+
+if (shareButton) {
+    shareButton.addEventListener("click", async () => {
+
+        const shareData = {
+            title: document.title,
+            text: "श्री स्वामी समर्थ भक्तिमय रील्स, मंत्र आणि सुविचार पाहण्यासाठी वेबसाइट भेट द्या.",
+            url: window.location.href
+        };
+
+        if (navigator.share) {
+            try {
+                await navigator.share(shareData);
+            } catch (error) {
+                if (error.name !== "AbortError") {
+                    console.error(error);
+                }
+            }
+        } else {
+            try {
+                await navigator.clipboard.writeText(shareData.url);
+                alert("Website link copied!");
+            } catch (error) {
+                alert("Please copy this link: " + shareData.url);
+            }
+        }
+    });
+}
+
+/* GO TO TOP */
+const backToTop = document.getElementById("backToTop");
+
+if (backToTop) {
+
+    window.addEventListener("scroll", () => {
+        backToTop.classList.toggle(
+            "show",
+            window.scrollY > 300
+        );
+    }, { passive: true });
+
+    backToTop.addEventListener("click", () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+}
 </body>
 </html>
