@@ -518,13 +518,13 @@
         aria-label="Go to Top">
     ↑
 </button> 
-  /* SHARE WEBSITE */
+    <script>
+/* SHARE WEBSITE */
 
 const shareButton = document.getElementById("shareButton");
 
 if (shareButton) {
     shareButton.addEventListener("click", async () => {
-
         const shareData = {
             title: document.title,
             text: "श्री स्वामी समर्थ भक्तिमय रील्स, मंत्र आणि सुविचार पाहण्यासाठी वेबसाइट भेट द्या.",
@@ -550,13 +550,11 @@ if (shareButton) {
     });
 }
 
-
 /* GO TO TOP */
 
 const backToTop = document.getElementById("backToTop");
 
 if (backToTop) {
-
     window.addEventListener("scroll", () => {
         backToTop.classList.toggle("show", window.scrollY > 300);
     }, { passive: true });
@@ -567,6 +565,9 @@ if (backToTop) {
             behavior: "smooth"
         });
     });
-}  
+}
+    </script>
+    
 </body>
 </html>
+  
