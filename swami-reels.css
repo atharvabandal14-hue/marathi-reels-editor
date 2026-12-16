@@ -168,7 +168,47 @@ a {
     background: #FFC266;
     color: #572000;
 }
+/* MOBILE NAVIGATION */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 
+    .main-navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-height: calc(100vh - 100px);
+        overflow-y: auto;
+        padding: 14px;
+        background: #702900;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        box-shadow: 0 10px 25px rgba(0,0,0,.25);
+        z-index: 9999;
+    }
+
+    .main-navigation.open {
+        display: flex;
+    }
+
+    .main-navigation a {
+        display: block;
+        width: 100%;
+        padding: 12px 15px;
+        text-align: center;
+        font-size: 15px;
+        color: #fff8e8;
+        background: rgba(255,255,255,.12);
+        border-radius: 8px;
+    }
+}
 
 /* =========================================
    5. HERO SECTION
