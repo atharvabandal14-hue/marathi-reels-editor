@@ -524,17 +524,33 @@ body {
         transition-duration: 0.01ms;
     }
 }
+/* FINAL LINK COLORS */
+
 .pages-section nav a {
-    color: #FFD700;
+    color: #702900;
 }
 
 .pages-section nav a:hover {
-    color: #FFC107;
-} 
+    background: #a84300;
+    color: #ffffff;
+}
+
 .footer nav a {
-    color: #FFD700;
+    color: #fff5dc;
 }
 
 .footer nav a:hover {
-    color: #FFC107;
+    color: #ffdc80;
+    text-decoration: underline;
+}
+
+/* IMAGE PERFORMANCE */
+
+.hero img {
+    display: block;
+    width: 90%;
+    max-width: 380px;
+    height: auto;
+    margin: 18px auto;
+    object-fit: contain;
 }
