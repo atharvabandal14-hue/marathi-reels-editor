@@ -2,7 +2,7 @@
 /* =========================================
    MARATHI REELS EDITOR
    HANUMAN PREMIUM DEVOTIONAL DESIGN
-   Optimized Responsive CSS
+   ACCESSIBILITY + PERFORMANCE OPTIMIZED
 ========================================= */
 
 /* 1. ROOT VARIABLES */
@@ -12,7 +12,6 @@
     --primary-dark: #702900;
     --orange: #e87516;
     --gold: #d4af37;
-    --gold-light: #f3d98b;
 
     --cream: #fff8e8;
     --cream-light: #fffaf0;
@@ -20,12 +19,11 @@
 
     --text: #4a2000;
     --text-light: #713300;
-
     --white: #ffffff;
     --border: #e5bd63;
 
-    --shadow: 0 4px 14px rgba(91, 38, 0, 0.09);
-    --radius: 18px;
+    --shadow: 0 3px 10px rgba(91, 38, 0, 0.08);
+    --radius: 16px;
 }
 
 /* 2. GLOBAL */
@@ -44,7 +42,7 @@ html {
 body {
     font-family: 'Noto Sans Devanagari', Arial, sans-serif;
     background: var(--cream);
-    color:#4a2000  var(--text);
+    color: var(--text);
     text-align: center;
     line-height: 1.8;
     font-size: 16px;
@@ -53,6 +51,7 @@ body {
 
 img {
     max-width: 100%;
+    height: auto;
 }
 
 a {
@@ -68,8 +67,7 @@ a {
         #c45b00,
         #a84300
     );
-
-    color: #ffffff;
+    color: var(--white);
     padding: 25px 15px;
     border-bottom: 4px solid var(--gold);
 }
@@ -95,7 +93,7 @@ a {
     margin: 25px auto;
 }
 
-/* 5. COMMON SECTION DESIGN */
+/* 5. COMMON SECTIONS */
 
 .hero,
 .info-box,
@@ -156,7 +154,7 @@ a {
 }
 
 .info-box h3 {
-    color: var(--primary);
+    color: var(--primary-dark);
     font-size: 19px;
     margin: 18px 0 10px;
 }
@@ -175,7 +173,6 @@ a {
         #fffaf0,
         #ffedcf
     );
-
     padding: 25px 20px;
     border: 1px solid var(--gold);
 }
@@ -192,7 +189,7 @@ a {
     border-radius: 12px;
     padding: 16px;
     margin: 14px 0;
-    box-shadow: 0 2px 8px rgba(91, 38, 0, 0.07);
+    box-shadow: 0 2px 7px rgba(91, 38, 0, 0.07);
 }
 
 .quote span {
@@ -215,7 +212,6 @@ a {
         #fff1d5,
         #ffdfad
     );
-
     padding: 25px 18px;
     border: 1px solid var(--gold);
 }
@@ -228,7 +224,7 @@ a {
 
 .naam-list p {
     background: var(--cream-light);
-    color: var(--primary);
+    color: var(--primary-dark);
     font-size: 18px;
     font-weight: 700;
     padding: 11px;
@@ -238,7 +234,7 @@ a {
     border-radius: 12px;
 }
 
-/* 10. PAGES AND INTERNAL LINKS */
+/* 10. PAGES SECTION */
 
 .pages-section {
     background: var(--cream);
@@ -254,18 +250,22 @@ a {
 
 .pages-section a,
 .internal-links a {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+
     text-decoration: none;
     background: #fff1d5;
     color: var(--primary-dark);
+
     border: 1px solid var(--gold);
     padding: 10px 17px;
     margin: 5px;
     border-radius: 12px;
+
     font-weight: 700;
     font-size: 15px;
-    transition: background-color 0.2s ease,
-                color 0.2s ease;
 }
 
 .pages-section a:hover,
@@ -283,7 +283,6 @@ a {
         #fff1d5,
         #ffe0b2
     );
-
     padding: 25px 18px;
     border: 1px solid var(--gold);
 }
@@ -302,17 +301,23 @@ a {
     margin: 12px 0 18px;
 }
 
-/* WHATSAPP BUTTON */
+/* 12. WHATSAPP BUTTON */
 
 .whatsapp-button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+
     background: #168b49;
     color: var(--white);
+
     padding: 12px 22px;
     border-radius: 12px;
     text-decoration: none;
     font-size: 16px;
     font-weight: 700;
+
     box-shadow: 0 3px 8px rgba(0,0,0,0.12);
 }
 
@@ -320,7 +325,7 @@ a {
     background: #106b39;
 }
 
-/* 12. FOOTER */
+/* 13. FOOTER */
 
 .footer {
     background: linear-gradient(
@@ -328,8 +333,7 @@ a {
         #702900,
         #a84300
     );
-
-    color: #fff1c9;
+    color: #fff8e8;
     padding: 25px 15px;
     border-top: 4px solid var(--gold);
     margin-top: 28px;
@@ -349,22 +353,33 @@ a {
 }
 
 .footer nav a {
-    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+
+    color: var(--white);
     text-decoration: none;
     font-size: 14px;
     font-weight: 600;
-    padding: 7px 10px;
-    border: 1px solid rgba(255,255,255,0.35);
+    padding: 7px 12px;
+
+    border: 1px solid rgba(255,255,255,0.5);
     border-radius: 8px;
 }
 
-/* 13. BACK TO TOP */
+/* 14. BACK TO TOP */
 
 .back-to-top {
     position: fixed;
     bottom: 18px;
     right: 14px;
     z-index: 99;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
 
     background: var(--primary);
     color: var(--white);
@@ -377,10 +392,44 @@ a {
     font-size: 14px;
     font-weight: 700;
 
-    box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
 }
 
-/* 14. ACCESSIBILITY */
+/* 15. BACK TO HOME */
+
+.back-home,
+.container > div > a[href="index.html"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+
+    background: linear-gradient(
+        135deg,
+        #a84300,
+        #e87516
+    );
+
+    color: var(--white);
+    padding: 11px 22px;
+
+    border: 2px solid var(--gold);
+    border-radius: 12px;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+
+    box-shadow: 0 3px 8px rgba(91,38,0,0.15);
+}
+
+.back-home:hover,
+.container > div > a[href="index.html"]:hover {
+    background: var(--primary-dark);
+    color: var(--white);
+}
+
+/* 16. KEYBOARD ACCESSIBILITY */
 
 a:focus-visible,
 button:focus-visible {
@@ -388,18 +437,10 @@ button:focus-visible {
     outline-offset: 4px;
 }
 
-/* 15. MOBILE RESPONSIVE */
+/* 17. MOBILE RESPONSIVE */
 
-@media (max-width: 600px)
-    .pages-section a,
-    .footer nav a,
-    .whatsapp-button {
-        min-height: 44px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-    }
-}
+@media (max-width: 600px) {
+
     body {
         font-size: 15px;
         line-height: 1.75;
@@ -504,6 +545,7 @@ button:focus-visible {
 
     .footer nav a {
         font-size: 12px;
+        padding: 8px;
     }
 
     .back-to-top {
@@ -514,9 +556,10 @@ button:focus-visible {
     }
 }
 
-/* 16. REDUCED MOTION */
+/* 18. REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
@@ -524,36 +567,8 @@ button:focus-visible {
     *,
     *::before,
     *::after {
-        transition-duration: 0.01ms;
-        animation-duration: 0.01ms;
+        scroll-behavior: auto;
+        animation: none;
+        transition: none;
     }
 }
-/* BACK TO HOME BUTTON */
-
-.back-home,
-.container > div > a[href="index.html"] {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    background: linear-gradient(135deg, #a84300, #e87516);
-    color: #ffffff;
-
-    padding: 11px 22px;
-    min-height: 44px;
-
-    border: 2px solid #d4af37;
-    border-radius: 12px;
-
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: 700;
-
-    box-shadow: 0 3px 8px rgba(91, 38, 0, 0.15);
-}
-
-.back-home:hover,
-.container > div > a[href="index.html"]:hover {
-    background: #702900;
-    color: #ffffff;
-} 
