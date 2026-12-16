@@ -524,3 +524,10 @@ body {
         transition-duration: 0.01ms;
     }
 }
+.pages-section nav a {
+    color: #FFD700;
+}
+
+.pages-section nav a:hover {
+    color: #FFC107;
+}
