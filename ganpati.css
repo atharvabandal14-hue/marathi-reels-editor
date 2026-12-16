@@ -554,3 +554,70 @@ body {
     margin: 18px auto;
     object-fit: contain;
 }
+/* GANPATI BHAKTI COLLECTION */
+
+.bhakti-collection {
+    background: linear-gradient(
+        135deg,
+        #fff8e8,
+        #ffedcf
+    );
+    border: 1px solid #e5c16a;
+    border-radius: 20px;
+    padding: 28px 20px;
+}
+
+.bhakti-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 550px;
+    margin: 22px auto 5px;
+}
+
+.bhakti-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    min-height: 65px;
+    padding: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #fffdf7,
+        #ffe8bd
+    );
+
+    color: #702900;
+    border: 1px solid #d4af37;
+    border-radius: 18px;
+
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+
+    box-shadow: 0 4px 10px rgba(91, 38, 0, 0.09);
+
+    transition: transform 0.2s ease,
+                background-color 0.2s ease;
+}
+
+.bhakti-card:hover {
+    background: #a84300;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .bhakti-collection {
+        padding: 22px 13px;
+    }
+
+    .bhakti-card {
+        min-height: 58px;
+        font-size: 15px;
+        border-radius: 15px;
+    }
+}
