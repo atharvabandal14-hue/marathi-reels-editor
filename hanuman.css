@@ -2,16 +2,21 @@
 /* =========================================
    MARATHI REELS EDITOR
    HANUMAN PREMIUM DEVOTIONAL DESIGN
-   ACCESSIBILITY + PERFORMANCE OPTIMIZED
+   RESPONSIVE + ACCESSIBILITY OPTIMIZED
 ========================================= */
 
-/* 1. ROOT VARIABLES */
+
+/* =========================================
+   1. ROOT VARIABLES
+========================================= */
 
 :root {
     --primary: #a84300;
     --primary-dark: #702900;
     --orange: #e87516;
+
     --gold: #d4af37;
+    --gold-light: #f3d98b;
 
     --cream: #fff8e8;
     --cream-light: #fffaf0;
@@ -19,6 +24,7 @@
 
     --text: #4a2000;
     --text-light: #713300;
+
     --white: #ffffff;
     --border: #e5bd63;
 
@@ -26,7 +32,10 @@
     --radius: 16px;
 }
 
-/* 2. GLOBAL */
+
+/* =========================================
+   2. RESET
+========================================= */
 
 * {
     margin: 0;
@@ -37,10 +46,11 @@
 html {
     scroll-behavior: auto;
     scroll-padding-top: 20px;
+    -webkit-text-size-adjust: 100%;
 }
 
 body {
-    font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+    font-family: "Noto Sans Devanagari", Arial, sans-serif;
     background: var(--cream);
     color: var(--text);
     text-align: center;
@@ -50,15 +60,45 @@ body {
 }
 
 img {
+    display: block;
     max-width: 100%;
     height: auto;
 }
 
 a {
+    color: var(--primary-dark);
     -webkit-tap-highlight-color: transparent;
 }
 
-/* 3. HEADER */
+
+/* =========================================
+   3. SKIP LINK
+========================================= */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    z-index: 9999;
+
+    background: var(--primary-dark);
+    color: var(--white);
+
+    padding: 12px 18px;
+    border-radius: 8px;
+
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+
+/* =========================================
+   4. HEADER
+========================================= */
 
 .main-header {
     background: linear-gradient(
@@ -67,7 +107,9 @@ a {
         #c45b00,
         #a84300
     );
+
     color: var(--white);
+
     padding: 25px 15px;
     border-bottom: 4px solid var(--gold);
 }
@@ -76,6 +118,7 @@ a {
     color: #ffe09a;
     font-size: 30px;
     font-weight: 700;
+    line-height: 1.5;
     margin-bottom: 6px;
 }
 
@@ -85,7 +128,10 @@ a {
     font-weight: 600;
 }
 
-/* 4. MAIN CONTAINER */
+
+/* =========================================
+   5. MAIN CONTAINER
+========================================= */
 
 .container {
     width: 92%;
@@ -93,7 +139,10 @@ a {
     margin: 25px auto;
 }
 
-/* 5. COMMON SECTIONS */
+
+/* =========================================
+   6. COMMON SECTIONS
+========================================= */
 
 .hero,
 .info-box,
@@ -107,7 +156,10 @@ a {
     box-shadow: var(--shadow);
 }
 
-/* 6. HERO SECTION */
+
+/* =========================================
+   7. HERO SECTION
+========================================= */
 
 .hero {
     background: var(--cream-light);
@@ -119,15 +171,19 @@ a {
     color: var(--primary);
     font-size: 26px;
     font-weight: 700;
+    line-height: 1.5;
     margin-bottom: 12px;
 }
 
 .hero img {
     display: block;
-    width: 90%;
-    max-width: 450px;
+    width: min(90%, 450px);
+    aspect-ratio: 1 / 1;
     height: auto;
+    object-fit: contain;
+
     margin: 18px auto;
+
     border: 3px solid var(--gold);
     border-radius: 16px;
 }
@@ -139,7 +195,10 @@ a {
     margin-top: 12px;
 }
 
-/* 7. INFORMATION BOX */
+
+/* =========================================
+   8. INFORMATION BOX
+========================================= */
 
 .info-box {
     background: var(--cream);
@@ -150,12 +209,14 @@ a {
 .info-box h2 {
     color: var(--primary);
     font-size: 24px;
+    line-height: 1.5;
     margin-bottom: 16px;
 }
 
 .info-box h3 {
     color: var(--primary-dark);
     font-size: 19px;
+    line-height: 1.5;
     margin: 18px 0 10px;
 }
 
@@ -165,7 +226,10 @@ a {
     margin: 12px 0;
 }
 
-/* 8. QUOTES SECTION */
+
+/* =========================================
+   9. QUOTES SECTION
+========================================= */
 
 .quotes-section {
     background: linear-gradient(
@@ -173,6 +237,7 @@ a {
         #fffaf0,
         #ffedcf
     );
+
     padding: 25px 20px;
     border: 1px solid var(--gold);
 }
@@ -180,6 +245,7 @@ a {
 .quotes-section h2 {
     color: var(--primary);
     font-size: 24px;
+    line-height: 1.5;
     margin-bottom: 20px;
 }
 
@@ -187,8 +253,10 @@ a {
     background: var(--white);
     border-left: 5px solid var(--orange);
     border-radius: 12px;
+
     padding: 16px;
     margin: 14px 0;
+
     box-shadow: 0 2px 7px rgba(91, 38, 0, 0.07);
 }
 
@@ -204,7 +272,10 @@ a {
     font-weight: 600;
 }
 
-/* 9. NAAM SMARAN */
+
+/* =========================================
+   10. NAAM SMARAN
+========================================= */
 
 .naam-box {
     background: linear-gradient(
@@ -212,6 +283,7 @@ a {
         #fff1d5,
         #ffdfad
     );
+
     padding: 25px 18px;
     border: 1px solid var(--gold);
 }
@@ -219,22 +291,30 @@ a {
 .naam-box h2 {
     color: var(--primary);
     font-size: 23px;
+    line-height: 1.5;
     margin-bottom: 18px;
 }
 
 .naam-list p {
     background: var(--cream-light);
     color: var(--primary-dark);
+
     font-size: 18px;
     font-weight: 700;
+
     padding: 11px;
     margin: 10px auto;
+
     max-width: 500px;
+
     border: 1px solid #efd18b;
     border-radius: 12px;
 }
 
-/* 10. PAGES SECTION */
+
+/* =========================================
+   11. NAVIGATION SECTION
+========================================= */
 
 .pages-section {
     background: var(--cream);
@@ -245,6 +325,7 @@ a {
 .pages-section h2 {
     color: var(--primary);
     font-size: 23px;
+    line-height: 1.5;
     margin-bottom: 18px;
 }
 
@@ -253,15 +334,19 @@ a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     min-height: 44px;
 
     text-decoration: none;
+
     background: #fff1d5;
     color: var(--primary-dark);
 
     border: 1px solid var(--gold);
+
     padding: 10px 17px;
     margin: 5px;
+
     border-radius: 12px;
 
     font-weight: 700;
@@ -274,7 +359,10 @@ a {
     color: var(--white);
 }
 
-/* 11. SHARE SECTION */
+
+/* =========================================
+   12. SHARE SECTION
+========================================= */
 
 .share-section,
 .share-box {
@@ -283,6 +371,7 @@ a {
         #fff1d5,
         #ffe0b2
     );
+
     padding: 25px 18px;
     border: 1px solid var(--gold);
 }
@@ -291,6 +380,7 @@ a {
 .share-box h2 {
     color: var(--primary);
     font-size: 22px;
+    line-height: 1.5;
     margin-bottom: 12px;
 }
 
@@ -301,12 +391,16 @@ a {
     margin: 12px 0 18px;
 }
 
-/* 12. WHATSAPP BUTTON */
+
+/* =========================================
+   13. WHATSAPP BUTTON
+========================================= */
 
 .whatsapp-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     min-height: 44px;
 
     background: #168b49;
@@ -314,18 +408,23 @@ a {
 
     padding: 12px 22px;
     border-radius: 12px;
+
     text-decoration: none;
     font-size: 16px;
     font-weight: 700;
 
-    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
 }
 
 .whatsapp-button:hover {
     background: #106b39;
+    color: var(--white);
 }
 
-/* 13. FOOTER */
+
+/* =========================================
+   14. FOOTER
+========================================= */
 
 .footer {
     background: linear-gradient(
@@ -333,8 +432,11 @@ a {
         #702900,
         #a84300
     );
+
     color: #fff8e8;
+
     padding: 25px 15px;
+
     border-top: 4px solid var(--gold);
     margin-top: 28px;
 }
@@ -356,19 +458,30 @@ a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     min-height: 44px;
 
     color: var(--white);
     text-decoration: none;
+
     font-size: 14px;
     font-weight: 600;
+
     padding: 7px 12px;
 
-    border: 1px solid rgba(255,255,255,0.5);
+    border: 1px solid rgba(255, 255, 255, 0.65);
     border-radius: 8px;
 }
 
-/* 14. BACK TO TOP */
+.footer nav a:hover {
+    background: var(--white);
+    color: var(--primary-dark);
+}
+
+
+/* =========================================
+   15. BACK TO TOP
+========================================= */
 
 .back-to-top {
     position: fixed;
@@ -379,12 +492,14 @@ a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     min-height: 44px;
 
     background: var(--primary);
     color: var(--white);
 
     padding: 9px 14px;
+
     border: 1px solid var(--gold);
     border-radius: 12px;
 
@@ -392,16 +507,25 @@ a {
     font-size: 14px;
     font-weight: 700;
 
-    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
 
-/* 15. BACK TO HOME */
 
-.back-home,
+/* =========================================
+   16. BACK TO HOME
+========================================= */
+
+.back-home {
+    text-align: center;
+    margin: 18px auto;
+}
+
+.back-home a,
 .container > div > a[href="index.html"] {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     min-height: 44px;
 
     background: linear-gradient(
@@ -411,6 +535,7 @@ a {
     );
 
     color: var(--white);
+
     padding: 11px 22px;
 
     border: 2px solid var(--gold);
@@ -420,16 +545,19 @@ a {
     font-size: 15px;
     font-weight: 700;
 
-    box-shadow: 0 3px 8px rgba(91,38,0,0.15);
+    box-shadow: 0 3px 8px rgba(91, 38, 0, 0.15);
 }
 
-.back-home:hover,
+.back-home a:hover,
 .container > div > a[href="index.html"]:hover {
     background: var(--primary-dark);
     color: var(--white);
 }
 
-/* 16. KEYBOARD ACCESSIBILITY */
+
+/* =========================================
+   17. KEYBOARD ACCESSIBILITY
+========================================= */
 
 a:focus-visible,
 button:focus-visible {
@@ -437,12 +565,19 @@ button:focus-visible {
     outline-offset: 4px;
 }
 
-/* 17. MOBILE RESPONSIVE */
+a:focus:not(:focus-visible) {
+    outline: none;
+}
+
+
+/* =========================================
+   18. MOBILE RESPONSIVE
+========================================= */
 
 @media (max-width: 600px) {
 
     body {
-        font-size: 15px;
+        font-size: 16px;
         line-height: 1.75;
     }
 
@@ -455,7 +590,7 @@ button:focus-visible {
     }
 
     .main-header p {
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .container {
@@ -477,7 +612,7 @@ button:focus-visible {
     }
 
     .hero-caption {
-        font-size: 18px;
+        font-size: 19px;
     }
 
     .info-box,
@@ -494,15 +629,15 @@ button:focus-visible {
     .quotes-section h2,
     .naam-box h2,
     .pages-section h2 {
-        font-size: 20px;
+        font-size: 21px;
     }
 
     .info-box h3 {
-        font-size: 17px;
+        font-size: 18px;
     }
 
     .info-box p {
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .quote {
@@ -511,27 +646,32 @@ button:focus-visible {
     }
 
     .quote p {
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .naam-list p {
-        font-size: 16px;
+        font-size: 17px;
     }
 
     .pages-section a,
     .internal-links a {
-        padding: 9px 12px;
-        font-size: 13px;
+        padding: 10px 12px;
+        font-size: 14px;
         margin: 4px 2px;
     }
 
     .share-section h2,
     .share-box h2 {
-        font-size: 19px;
+        font-size: 20px;
+    }
+
+    .share-section p,
+    .share-box p {
+        font-size: 16px;
     }
 
     .whatsapp-button {
-        font-size: 14px;
+        font-size: 15px;
         padding: 11px 17px;
     }
 
@@ -544,19 +684,49 @@ button:focus-visible {
     }
 
     .footer nav a {
-        font-size: 12px;
+        font-size: 13px;
         padding: 8px;
     }
 
     .back-to-top {
         bottom: 14px;
         right: 10px;
-        font-size: 12px;
+        font-size: 13px;
         padding: 8px 11px;
     }
 }
 
-/* 18. REDUCED MOTION */
+
+/* =========================================
+   19. SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .main-header h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .pages-section a,
+    .internal-links a {
+        font-size: 13px;
+        padding: 9px;
+    }
+
+}
+
+
+/* =========================================
+   20. REDUCED MOTION
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -567,8 +737,8 @@ button:focus-visible {
     *,
     *::before,
     *::after {
-        scroll-behavior: auto;
         animation: none;
         transition: none;
     }
+
 }
