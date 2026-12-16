@@ -1,20 +1,121 @@
 /* =========================================
-   4. PREMIUM NAVIGATION BAR
+   MARATHI REELS EDITOR
+   SWAMI SAMARTH WEBSITE
+   PREMIUM DEVOTIONAL DESIGN
+   COMPLETE RESPONSIVE CSS
 ========================================= */
 
-.navigation-wrapper {
-    position: sticky;
-    top: 0;
-    width: 100%;
+/* =========================================
+   1. ROOT COLORS
+========================================= */
+
+:root {
+    --primary: #A84300;
+    --primary-dark: #762D00;
+    --dark: #572000;
+
+    --orange: #F07816;
+    --gold: #E9A52B;
+    --gold-light: #FFC266;
+
+    --cream: #FFF8E8;
+    --cream-light: #FFF1D6;
+    --cream-dark: #FFE0B2;
+
+    --white: #FFFFFF;
+
+    --text: #44210C;
+    --muted: #704B32;
+
+    --border: #F3C99F;
+
+    --shadow: 0 5px 18px rgba(100,45,0,0.09);
+}
+
+/* =========================================
+   2. GLOBAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+body {
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.75;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+.header {
     background: linear-gradient(
         135deg,
         #A84300,
         #E87516,
         #FFB347
     );
-    box-shadow: 0 4px 14px rgba(80, 30, 0, 0.22);
+
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 15px;
+    box-shadow: 0 4px 15px rgba(100,40,0,0.16);
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    letter-spacing: 0.4px;
+}
+
+/* =========================================
+   4. NAVIGATION BAR
+========================================= */
+
+.navigation-wrapper {
+    position: sticky;
+    top: 0;
+    width: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #A84300,
+        #E87516,
+        #FFB347
+    ) !important;
+
     border-bottom: 3px solid #E9A52B;
-    z-index: 9999;
+
+    box-shadow: 0 4px 14px rgba(80,30,0,0.22);
+
+    z-index: 99999;
 }
 
 /* Navigation Inner */
@@ -23,13 +124,16 @@
     width: min(1200px, 95%);
     min-height: 62px;
     margin: auto;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     position: relative;
+    background: transparent;
 }
 
-/* Brand Text */
+/* Brand */
 
 .nav-brand {
     color: #FFF8E8;
@@ -38,20 +142,25 @@
     white-space: nowrap;
 }
 
-/* Navigation Links Container */
+/* Navigation Menu */
 
-.main-navigation {
+.main-navigation,
+.navbar {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 8px;
+
+    background: transparent;
 }
 
-/* Navigation Link Background and Text */
+/* Navigation Links */
 
-.main-navigation a {
+.main-navigation a,
+.navbar a {
     display: inline-block;
+
     color: #572000;
     background: #FFF8E8;
 
@@ -60,35 +169,47 @@
     font-weight: 700;
 
     padding: 9px 15px;
+
     border: 1px solid #E9A52B;
     border-radius: 25px;
 
     transition: all 0.25s ease;
 }
 
-/* Hover and Active */
+/* Hover */
 
 .main-navigation a:hover,
-.main-navigation a.active {
-    color: #FFFFFF;
-    background: #762D00;
+.main-navigation a.active,
+.navbar a:hover,
+.navbar a.active {
+    color: #572000;
+    background: #FFC266;
     border-color: #FFFFFF;
+
     transform: translateY(-2px);
 }
 
-/* Menu Toggle */
+/* Hamburger Button */
 
 .menu-toggle {
     display: none;
+
+    align-items: center;
+    justify-content: center;
+
     color: #572000;
     background: #FFF8E8;
+
     border: 1px solid #E9A52B;
     border-radius: 10px;
+
     padding: 9px 14px;
     cursor: pointer;
 }
 
-/* MOBILE NAVIGATION */
+/* =========================================
+   5. MOBILE NAVIGATION
+========================================= */
 
 @media (max-width: 768px) {
 
@@ -103,27 +224,24 @@
 
     .menu-toggle {
         display: flex;
-        align-items: center;
-        justify-content: center;
     }
 
     .main-navigation {
         display: none;
+
         position: absolute;
         top: 100%;
         left: 0;
         right: 0;
-        width: 100%;
 
+        width: 100%;
         max-height: calc(100vh - 70px);
+
         overflow-y: auto;
 
         padding: 14px;
-        background: linear-gradient(
-            135deg,
-            #762D00,
-            #A84300
-        );
+
+        background: #762D00;
 
         flex-direction: column;
         align-items: stretch;
@@ -137,8 +255,9 @@
     }
 
     .main-navigation a {
-        width: 100%;
         display: block;
+        width: 100%;
+
         text-align: center;
 
         color: #572000;
@@ -146,28 +265,799 @@
 
         font-size: 15px;
         padding: 12px;
+
         border-radius: 10px;
     }
 
     .main-navigation a:hover,
     .main-navigation a.active {
-        color: #FFFFFF;
-        background: #E87516;
-        border-color: #FFC266;
+        color: #572000;
+        background: #FFC266;
     }
 }
 
-/* SMALL MOBILE */
+/* =========================================
+   6. HERO SECTION
+========================================= */
+
+.hero {
+    text-align: center;
+    padding: 45px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #FFF1D6,
+        #FFE0B2
+    );
+
+    border-bottom: 1px solid var(--border);
+}
+
+.hero h2 {
+    color: var(--primary);
+    font-size: 28px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 780px;
+    margin: auto;
+    color: var(--text);
+    font-size: 16px;
+}
+
+/* =========================================
+   7. MAIN CONTAINER
+========================================= */
+
+.container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 32px auto;
+}
+
+/* =========================================
+   8. CONTENT CARDS
+========================================= */
+
+.content-card {
+    background: #FFFFFF;
+    padding: 26px;
+    margin-bottom: 26px;
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    box-shadow: var(--shadow);
+    overflow-wrap: break-word;
+}
+
+.content-card h2 {
+    color: var(--primary);
+    font-size: 24px;
+    line-height: 1.5;
+
+    margin-bottom: 16px;
+    padding-bottom: 11px;
+
+    border-bottom: 2px solid var(--gold-light);
+}
+
+.content-card h3 {
+    color: var(--primary);
+    font-size: 19px;
+    margin: 18px 0 9px;
+}
+
+.content-card p {
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 13px;
+}
+
+.content-card ul {
+    padding-left: 25px;
+}
+
+.content-card li {
+    margin-bottom: 10px;
+    padding-left: 4px;
+}
+
+/* =========================================
+   9. MANTRA BOX
+========================================= */
+
+.mantra-box {
+    background: #FFFFFF;
+    padding: 26px;
+    margin: 25px 0;
+
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    box-shadow: var(--shadow);
+    overflow-wrap: break-word;
+}
+
+.mantra-box h2 {
+    color: var(--primary);
+    font-size: 26px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--gold-light);
+}
+
+.mantra-box p {
+    color: var(--text);
+    font-size: 19px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+/* =========================================
+   10. SWAMI STATUS AND QUOTES
+========================================= */
+
+.more-quotes {
+    background: linear-gradient(
+        135deg,
+        #FFF8E8,
+        #FFE6C2
+    );
+
+    padding: 26px;
+    margin: 25px 0;
+
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+
+    box-shadow: var(--shadow);
+}
+
+.more-quotes h2 {
+    color: var(--primary);
+    font-size: 26px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--gold-light);
+}
+
+.more-quotes p {
+    background: #FFFFFF;
+    color: var(--text);
+
+    font-size: 19px;
+    line-height: 1.9;
+
+    padding: 16px;
+    margin-bottom: 15px;
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+/* =========================================
+   11. REELS GRID
+========================================= */
+
+.reels-container {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%,260px),1fr)
+    );
+
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 22px;
+
+    width: 100%;
+    padding: 20px 10px;
+}
+
+/* =========================================
+   12. REEL CARDS
+========================================= */
+
+.reel-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 100%;
+    background: #FFFFFF;
+
+    padding: 18px;
+
+    border: 1px solid var(--border);
+    border-radius: 17px;
+
+    text-align: center;
+    box-shadow: var(--shadow);
+
+    transition: 0.25s ease;
+}
+
+.reel-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(120,55,0,0.14);
+}
+
+.reel-card h3 {
+    color: var(--primary);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.reel-card p {
+    color: var(--text);
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+/* =========================================
+   13. REEL IMAGES
+========================================= */
+
+.reel-thumb,
+.reel-card img,
+.reels-section img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+
+    aspect-ratio: 4 / 5;
+    height: auto;
+
+    object-fit: cover;
+
+    margin: 12px auto;
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.reel-banner {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 14px;
+}
+
+/* =========================================
+   14. INSTAGRAM EMBEDS
+========================================= */
+
+.instagram-media {
+    width: 100%;
+    max-width: 400px;
+    min-width: 0;
+    margin: 12px auto;
+}
+
+/* =========================================
+   15. WATCH BUTTON
+========================================= */
+
+.watch-btn {
+    display: inline-block;
+    width: fit-content;
+    max-width: 100%;
+
+    margin: 0 auto;
+    padding: 12px 23px;
+
+    background: var(--primary);
+    color: #FFFFFF;
+
+    text-decoration: none;
+    text-align: center;
+
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: 0.25s ease;
+}
+
+.watch-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   16. MORE REELS
+========================================= */
+
+.more-reels {
+    text-align: center;
+    margin: 22px 10px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   17. CONTENT LINKS
+========================================= */
+
+.content-link {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+
+    margin: 15px auto;
+    padding: 12px 24px;
+
+    background: var(--primary);
+    color: #FFFFFF;
+
+    text-decoration: none;
+    text-align: center;
+
+    border-radius: 30px;
+    font-weight: 700;
+
+    transition: 0.25s ease;
+}
+
+.content-link:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   18. DEVOTIONAL MESSAGE
+========================================= */
+
+.devotional-message {
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #A84300,
+        #ED801E
+    );
+
+    color: #FFFFFF;
+    padding: 30px 20px;
+    margin: 25px 0;
+
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.devotional-message h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.devotional-message p {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   19. SHARE BUTTON
+========================================= */
+
+button {
+    display: block;
+    max-width: 100%;
+
+    margin: 18px auto 5px;
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: var(--primary);
+    color: #FFFFFF;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+/* =========================================
+   20. BACK TO HOME
+========================================= */
+
+.back-home {
+    text-align: center;
+    margin: 28px auto;
+}
+
+.back-home a {
+    display: inline-block;
+    background: var(--primary);
+    color: #FFFFFF;
+
+    padding: 12px 26px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.back-home a:hover {
+    background: var(--dark);
+}
+
+/* =========================================
+   21. OTHER BHAKTI SECTION
+========================================= */
+
+.other-bhakti-section {
+    background: linear-gradient(
+        135deg,
+        #FFF8E8,
+        #FFE0B2
+    );
+
+    border: 1px solid var(--gold);
+    border-radius: 22px;
+
+    padding: 28px;
+    margin: 32px 0;
+
+    box-shadow: var(--shadow);
+}
+
+.other-bhakti-section h2 {
+    color: var(--primary);
+    font-size: 23px;
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+
+    border-bottom: 2px solid var(--gold-light);
+}
+
+.other-bhakti-section a {
+    display: block;
+    width: 100%;
+
+    background: #FFFFFF;
+    color: var(--primary);
+
+    border: 1px solid var(--border);
+    border-radius: 13px;
+
+    padding: 15px 18px;
+    margin: 13px 0;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.other-bhakti-section a:hover {
+    background: var(--primary);
+    color: #FFFFFF;
+    border-color: var(--primary);
+}
+
+/* =========================================
+   22. FAQ SECTION
+========================================= */
+
+.faq-section {
+    background: linear-gradient(
+        135deg,
+        #FFF8E8,
+        #FFE6C2
+    );
+
+    padding: 25px;
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+
+    margin: 25px 0;
+    box-shadow: var(--shadow);
+}
+
+.faq-section h2 {
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+.faq-section details {
+    background: #FFFFFF;
+    padding: 15px;
+    margin-bottom: 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.faq-section summary {
+    color: var(--primary);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.faq-section details p {
+    color: var(--text);
+    margin-top: 12px;
+}
+
+/* =========================================
+   23. FOOTER
+========================================= */
+
+footer {
+    background: #652500;
+    color: #FFFFFF;
+
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 15px;
+    margin: 6px 0;
+}
+
+footer a {
+    color: #FFC266;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   24. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 28px 14px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .hero {
+        padding: 34px 16px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 23px auto;
+    }
+
+    .content-card {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .content-card h2 {
+        font-size: 21px;
+    }
+
+    .reels-container {
+        gap: 16px;
+    }
+}
+
+/* =========================================
+   25. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    html {
+        scroll-padding-top: 110px;
+    }
+
+    .header {
+        padding: 24px 12px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 28px 14px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .content-card {
+        padding: 17px;
+        border-radius: 15px;
+        margin-bottom: 18px;
+    }
+
+    .content-card h2 {
+        font-size: 20px;
+    }
+
+    .content-card h3 {
+        font-size: 17px;
+    }
+
+    .content-card p,
+    .content-card li {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .mantra-box,
+    .more-quotes {
+        padding: 18px;
+        margin: 20px 0;
+    }
+
+    .mantra-box h2,
+    .more-quotes h2 {
+        font-size: 21px;
+    }
+
+    .mantra-box p,
+    .more-quotes p {
+        font-size: 17px;
+    }
+
+    .reels-container {
+        grid-template-columns: minmax(0,1fr);
+        gap: 17px;
+        padding: 10px 4px;
+    }
+
+    .reel-card {
+        width: 100%;
+        max-width: 400px;
+        margin: auto;
+        padding: 15px;
+    }
+
+    .instagram-media {
+        max-width: 100%;
+    }
+
+    .devotional-message {
+        padding: 23px 14px;
+    }
+
+    .devotional-message h2 {
+        font-size: 21px;
+    }
+
+    .devotional-message p {
+        font-size: 15px;
+    }
+
+    .other-bhakti-section {
+        padding: 19px 14px;
+        border-radius: 18px;
+        margin: 23px 0;
+    }
+
+    .other-bhakti-section h2 {
+        font-size: 20px;
+    }
+
+    .other-bhakti-section a {
+        font-size: 15px;
+        padding: 13px;
+    }
+
+    .faq-section {
+        padding: 18px;
+    }
+
+    footer {
+        padding: 25px 12px;
+    }
+}
+
+/* =========================================
+   26. SMALL MOBILE
+========================================= */
 
 @media (max-width: 400px) {
 
-    .nav-brand {
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .header p {
         font-size: 13px;
     }
 
-    .main-navigation a {
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero p {
         font-size: 14px;
-        padding: 11px;
+    }
+
+    .content-card {
+        padding: 14px;
+    }
+
+    .content-card h2 {
+        font-size: 19px;
+    }
+
+    .reel-card {
+        padding: 13px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 11px 19px;
+    }
+
+    .other-bhakti-section a {
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   27. ACCESSIBILITY
+========================================= */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none;
+        animation: none;
     }
 }
 
