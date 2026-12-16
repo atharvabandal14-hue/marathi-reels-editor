@@ -518,8 +518,7 @@
         aria-label="Go to Top">
     ↑
 </button> 
-    
-/* SHARE WEBSITE */
+  /* SHARE WEBSITE */
 
 const shareButton = document.getElementById("shareButton");
 
@@ -551,16 +550,15 @@ if (shareButton) {
     });
 }
 
+
 /* GO TO TOP */
+
 const backToTop = document.getElementById("backToTop");
 
 if (backToTop) {
 
     window.addEventListener("scroll", () => {
-        backToTop.classList.toggle(
-            "show",
-            window.scrollY > 300
-        );
+        backToTop.classList.toggle("show", window.scrollY > 300);
     }, { passive: true });
 
     backToTop.addEventListener("click", () => {
@@ -569,6 +567,6 @@ if (backToTop) {
             behavior: "smooth"
         });
     });
-}
+}  
 </body>
 </html>
