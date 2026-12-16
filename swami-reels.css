@@ -1061,3 +1061,69 @@ button:focus-visible {
     }
 }
 
+/* =================================
+   SHARE BUTTON
+================================= */
+
+.share-button {
+    display: block;
+    margin: 25px auto;
+    padding: 13px 28px;
+
+    background: linear-gradient(
+        135deg,
+        #A84300,
+        #F07816
+    );
+
+    color: #FFFFFF;
+    border: 2px solid #E9A52B;
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px rgba(100,45,0,0.15);
+}
+
+/* =================================
+   GO TO TOP BUTTON
+================================= */
+
+.back-to-top {
+    position: fixed;
+    right: 18px;
+    bottom: 20px;
+
+    width: 48px;
+    height: 48px;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    background: #A84300;
+    color: #FFFFFF;
+
+    border: 2px solid #FFC266;
+    border-radius: 50%;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    cursor: pointer;
+    z-index: 9999;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.back-to-top.show {
+    display: flex;
+}
+
+.back-to-top:hover {
+    background: #762D00;
+}
+
+
