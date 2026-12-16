@@ -32,6 +32,7 @@ body {
 img {
     max-width: 100%;
     height: auto;
+    display: block;
 }
 
 
@@ -75,9 +76,13 @@ img {
     flex-wrap: wrap;
     gap: 8px;
     padding: 12px 8px;
+
+    /* STICKY NAVIGATION */
     position: sticky;
     top: 0;
     z-index: 1000;
+    width: 100%;
+
     box-shadow: 0 3px 8px rgba(0,0,0,0.15);
 }
 
@@ -302,11 +307,26 @@ img {
     display: block;
     width: 100%;
     max-width: 280px;
+
+    /* RESPONSIVE IMAGE */
+    aspect-ratio: 4 / 5;
     height: auto;
-    object-fit: contain;
+
+    object-fit: cover;
     border-radius: 10px;
     margin: 12px auto;
     border: 1px solid #ffcf91;
+}
+
+/* Banner image */
+
+.reel-banner {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 12px;
 }
 
 
@@ -498,6 +518,9 @@ footer p {
     .navbar {
         gap: 6px;
         padding: 10px 5px;
+
+        position: sticky;
+        top: 0;
     }
 
     .navbar a {
@@ -573,6 +596,23 @@ footer p {
     .mantra-box p,
     .more-quotes p {
         font-size: 17px;
+    }
+
+    /* MOBILE TEXT READABILITY */
+
+    .content-card p,
+    .content-card li {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .content-card h3 {
+        line-height: 1.5;
+    }
+
+    .navbar {
+        position: sticky;
+        top: 0;
     }
 }
 
