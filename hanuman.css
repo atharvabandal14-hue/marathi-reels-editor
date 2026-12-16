@@ -1,4 +1,35 @@
 
+/* =========================================
+   MARATHI REELS EDITOR
+   HANUMAN PREMIUM DEVOTIONAL DESIGN
+   Optimized Responsive CSS
+========================================= */
+
+/* 1. ROOT VARIABLES */
+
+:root {
+    --primary: #a84300;
+    --primary-dark: #702900;
+    --orange: #e87516;
+    --gold: #d4af37;
+    --gold-light: #f3d98b;
+
+    --cream: #fff8e8;
+    --cream-light: #fffaf0;
+    --cream-dark: #ffedcf;
+
+    --text: #4a2000;
+    --text-light: #713300;
+
+    --white: #ffffff;
+    --border: #e5bd63;
+
+    --shadow: 0 4px 14px rgba(91, 38, 0, 0.09);
+    --radius: 18px;
+}
+
+/* 2. GLOBAL */
+
 * {
     margin: 0;
     padding: 0;
@@ -7,36 +38,56 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 20px;
 }
 
 body {
     font-family: 'Noto Sans Devanagari', Arial, sans-serif;
-    background: linear-gradient(135deg, #fff8e8, #ffe2b5);
-    color: #5b2600;
+    background: var(--cream);
+    color: var(--text);
     text-align: center;
     line-height: 1.8;
+    font-size: 16px;
+    overflow-wrap: break-word;
 }
 
-/* Header */
+img {
+    max-width: 100%;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* 3. HEADER */
 
 .main-header {
-    background: linear-gradient(135deg, #8b2500, #c45b00, #a84300);
-    color: gold;
-    padding: 30px 15px;
-    border-bottom: 5px solid #d4af37;
+    background: linear-gradient(
+        135deg,
+        #8b2500,
+        #c45b00,
+        #a84300
+    );
+
+    color: #ffffff;
+    padding: 25px 15px;
+    border-bottom: 4px solid var(--gold);
 }
 
 .main-header h1 {
+    color: #ffe09a;
     font-size: 30px;
-    margin-bottom: 8px;
+    font-weight: 700;
+    margin-bottom: 6px;
 }
 
 .main-header p {
     color: #fff3d0;
     font-size: 16px;
+    font-weight: 600;
 }
 
-/* Main Container */
+/* 4. MAIN CONTAINER */
 
 .container {
     width: 92%;
@@ -44,216 +95,349 @@ body {
     margin: 25px auto;
 }
 
-/* Hero Section */
+/* 5. COMMON SECTION DESIGN */
+
+.hero,
+.info-box,
+.quotes-section,
+.naam-box,
+.pages-section,
+.share-section,
+.share-box {
+    margin-bottom: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* 6. HERO SECTION */
 
 .hero {
-    background: #fffaf0;
-    padding: 25px 15px;
-    border: 2px solid #d4af37;
-    border-radius: 18px;
-    margin-bottom: 25px;
-    box-shadow: 0 4px 12px rgba(91, 38, 0, 0.12);
+    background: var(--cream-light);
+    padding: 28px 18px;
+    border: 1px solid var(--border);
 }
 
 .hero h2 {
-    color: #a84300;
-    font-size: 25px;
+    color: var(--primary);
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 12px;
 }
 
 .hero img {
-    max-width: 450px;
+    display: block;
     width: 90%;
+    max-width: 450px;
     height: auto;
-    border: 4px solid #d4a017;
-    border-radius: 15px;
-    margin: 15px auto;
+    margin: 18px auto;
+    border: 3px solid var(--gold);
+    border-radius: 16px;
 }
 
 .hero-caption {
-    font-size: 20px;
-    font-weight: bold;
-    color: #a84300;
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 700;
+    margin-top: 12px;
 }
 
-/* Information Box */
+/* 7. INFORMATION BOX */
 
 .info-box {
-    background: #fff8e8;
-    padding: 25px 20px;
-    border: 2px solid #e0b84f;
-    border-radius: 15px;
-    margin-bottom: 25px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    background: var(--cream);
+    padding: 25px 22px;
+    border: 1px solid var(--border);
 }
 
-.info-box h2,
-.quotes-section h2,
-.naam-box h2,
-.pages-section h2 {
-    color: #a84300;
-    margin-bottom: 18px;
-    font-size: 23px;
+.info-box h2 {
+    color: var(--primary);
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.info-box h3 {
+    color: var(--primary);
+    font-size: 19px;
+    margin: 18px 0 10px;
 }
 
 .info-box p {
-    margin: 12px 0;
+    color: var(--text);
     font-size: 16px;
+    margin: 12px 0;
 }
 
-/* Quotes Section */
+/* 8. QUOTES SECTION */
 
 .quotes-section {
-    background: linear-gradient(135deg, #fffaf0, #ffe9c7);
-    padding: 25px 18px;
-    border: 2px solid #d4af37;
-    border-radius: 15px;
-    margin-bottom: 25px;
+    background: linear-gradient(
+        135deg,
+        #fffaf0,
+        #ffedcf
+    );
+
+    padding: 25px 20px;
+    border: 1px solid var(--gold);
+}
+
+.quotes-section h2 {
+    color: var(--primary);
+    font-size: 24px;
+    margin-bottom: 20px;
 }
 
 .quote {
-    background: #fff;
-    border-left: 5px solid #e87516;
-    border-radius: 10px;
-    padding: 15px;
-    margin: 15px 0;
-    box-shadow: 0 2px 7px rgba(0,0,0,0.08);
+    background: var(--white);
+    border-left: 5px solid var(--orange);
+    border-radius: 12px;
+    padding: 16px;
+    margin: 14px 0;
+    box-shadow: 0 2px 8px rgba(91, 38, 0, 0.07);
 }
 
 .quote span {
-    font-size: 24px;
+    display: block;
+    font-size: 23px;
+    margin-bottom: 5px;
 }
 
 .quote p {
+    color: var(--text-light);
     font-size: 17px;
     font-weight: 600;
-    color: #713300;
 }
 
-/* Naam Smaran */
+/* 9. NAAM SMARAN */
 
 .naam-box {
-    background: linear-gradient(135deg, #fff1d5, #ffdfad);
-    padding: 25px 15px;
-    border: 2px solid #d4af37;
-    border-radius: 15px;
-    margin-bottom: 25px;
+    background: linear-gradient(
+        135deg,
+        #fff1d5,
+        #ffdfad
+    );
+
+    padding: 25px 18px;
+    border: 1px solid var(--gold);
+}
+
+.naam-box h2 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 18px;
 }
 
 .naam-list p {
-    background: #fffaf0;
-    color: #a84300;
+    background: var(--cream-light);
+    color: var(--primary);
     font-size: 18px;
-    font-weight: bold;
-    padding: 10px;
+    font-weight: 700;
+    padding: 11px;
     margin: 10px auto;
-    border-radius: 10px;
     max-width: 500px;
+    border: 1px solid #efd18b;
+    border-radius: 12px;
 }
 
-/* Pages Section */
+/* 10. PAGES AND INTERNAL LINKS */
 
 .pages-section {
-    background: #fff8e8;
-    padding: 25px 15px;
-    border: 2px solid #d4af37;
-    border-radius: 15px;
-    margin-bottom: 25px;
+    background: var(--cream);
+    padding: 25px 18px;
+    border: 1px solid var(--border);
 }
 
-.pages-section a {
+.pages-section h2 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.pages-section a,
+.internal-links a {
     display: inline-block;
     text-decoration: none;
-    background: #fff8e8;
-    color: #5b2600;
-    border: 2px solid #d4af37;
-    padding: 10px 18px;
-    border-radius: 10px;
-    font-weight: bold;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    transition: 0.3s;
+    background: #fff1d5;
+    color: var(--primary-dark);
+    border: 1px solid var(--gold);
+    padding: 10px 17px;
+    margin: 5px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 15px;
+    transition: background-color 0.2s ease,
+                color 0.2s ease;
 }
 
-.pages-section a:hover {
-    background: #a84300;
-    color: white;
-    transform: translateY(-2px);
+.pages-section a:hover,
+.internal-links a:hover {
+    background: var(--primary);
+    color: var(--white);
 }
 
-/* Share Box */
+/* 11. SHARE SECTION */
 
+.share-section,
 .share-box {
-    background: linear-gradient(135deg, #fff1d5, #ffe0b2);
-    padding: 25px 15px;
-    border: 2px solid #d4af37;
-    border-radius: 15px;
-    margin: 25px auto;
+    background: linear-gradient(
+        135deg,
+        #fff1d5,
+        #ffe0b2
+    );
+
+    padding: 25px 18px;
+    border: 1px solid var(--gold);
 }
 
+.share-section h2,
 .share-box h2 {
-    color: #a84300;
-    font-size: 21px;
+    color: var(--primary);
+    font-size: 22px;
+    margin-bottom: 12px;
 }
 
+.share-section p,
 .share-box p {
-    margin: 12px 0;
+    color: var(--text);
+    font-size: 16px;
+    margin: 12px 0 18px;
 }
+
+/* WHATSAPP BUTTON */
 
 .whatsapp-button {
     display: inline-block;
-    background: #25D366;
-    color: white;
-    border: none;
+    background: #168b49;
+    color: var(--white);
     padding: 12px 22px;
-    border-radius: 10px;
+    border-radius: 12px;
     text-decoration: none;
-    font-weight: bold;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
 }
 
 .whatsapp-button:hover {
-    background: #128C7E;
+    background: #106b39;
 }
 
-/* Footer */
+/* 12. FOOTER */
 
 .footer {
-    background: linear-gradient(135deg, #8b2500, #a84300);
-    color: gold;
-    padding: 25px 10px;
-    border-top: 4px solid #d4af37;
-    margin-top: 25px;
+    background: linear-gradient(
+        135deg,
+        #702900,
+        #a84300
+    );
+
+    color: #fff1c9;
+    padding: 25px 15px;
+    border-top: 4px solid var(--gold);
+    margin-top: 28px;
 }
 
 .footer p {
-    margin: 5px 0;
+    margin: 6px 0;
+    font-size: 14px;
 }
 
-/* Back To Top */
+.footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.footer nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 7px 10px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 8px;
+}
+
+/* 13. BACK TO TOP */
 
 .back-to-top {
     position: fixed;
-    bottom: 20px;
-    right: 15px;
-    background: #a84300;
-    color: white;
-    padding: 10px 15px;
-    border: 2px solid #d4af37;
-    border-radius: 10px;
+    bottom: 18px;
+    right: 14px;
+    z-index: 99;
+
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 9px 14px;
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+
     text-decoration: none;
-    font-weight: bold;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    font-size: 14px;
+    font-weight: 700;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.18);
 }
 
-/* Mobile Responsive */
+/* 14. ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 3px solid #d18a00;
+    outline-offset: 3px;
+}
+
+/* 15. MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
 
+    body {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .main-header {
+        padding: 21px 12px;
+    }
+
     .main-header h1 {
-        font-size: 24px;
+        font-size: 25px;
+    }
+
+    .main-header p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 17px auto;
+    }
+
+    .hero {
+        padding: 21px 12px;
     }
 
     .hero h2 {
-        font-size: 21px;
+        font-size: 22px;
+    }
+
+    .hero img {
+        width: 94%;
+        max-width: 380px;
+    }
+
+    .hero-caption {
+        font-size: 18px;
+    }
+
+    .info-box,
+    .quotes-section,
+    .naam-box,
+    .pages-section,
+    .share-section,
+    .share-box {
+        padding: 20px 14px;
+        margin-bottom: 18px;
     }
 
     .info-box h2,
@@ -263,16 +447,75 @@ body {
         font-size: 20px;
     }
 
-    .container {
-        width: 94%;
+    .info-box h3 {
+        font-size: 17px;
+    }
+
+    .info-box p {
+        font-size: 15px;
+    }
+
+    .quote {
+        padding: 13px 10px;
+        margin: 12px 0;
     }
 
     .quote p {
         font-size: 15px;
     }
 
-    .pages-section a {
-        padding: 9px 13px;
+    .naam-list p {
+        font-size: 16px;
+    }
+
+    .pages-section a,
+    .internal-links a {
+        padding: 9px 12px;
+        font-size: 13px;
+        margin: 4px 2px;
+    }
+
+    .share-section h2,
+    .share-box h2 {
+        font-size: 19px;
+    }
+
+    .whatsapp-button {
         font-size: 14px;
+        padding: 11px 17px;
+    }
+
+    .footer {
+        padding: 22px 10px;
+    }
+
+    .footer nav {
+        gap: 7px;
+    }
+
+    .footer nav a {
+        font-size: 12px;
+    }
+
+    .back-to-top {
+        bottom: 14px;
+        right: 10px;
+        font-size: 12px;
+        padding: 8px 11px;
+    }
+}
+
+/* 16. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
     }
 }
