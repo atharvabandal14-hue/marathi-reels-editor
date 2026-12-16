@@ -1,0 +1,439 @@
+
+/* =========================================
+   MARATHI REELS EDITOR
+   GANPATI REELS PREMIUM DESIGN
+   RESPONSIVE + PERFORMANCE OPTIMIZED
+========================================= */
+
+/* 1. ROOT VARIABLES */
+
+:root {
+    --cream: #fff8e8;
+    --cream-dark: #fff1d6;
+    --primary: #a84300;
+    --primary-dark: #702900;
+    --orange: #ff8c00;
+    --gold: #e9a52b;
+    --gold-light: #ffc266;
+    --text: #4a2000;
+    --white: #ffffff;
+    --border: #f0d6aa;
+}
+
+/* 2. RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* 3. HEADER */
+
+header {
+    background: linear-gradient(
+        120deg,
+        #ff8c00,
+        #ffc266
+    );
+
+    color: var(--primary-dark);
+    text-align: center;
+    padding: 26px 14px;
+}
+
+header h1 {
+    font-size: clamp(23px, 5vw, 35px);
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+header p {
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+/* 4. NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+
+    padding: 10px;
+    background: #fff1d6;
+    border-bottom: 1px solid var(--border);
+}
+
+nav a {
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 25px;
+    transition: background-color .2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background: #ffcf91;
+}
+
+/* 5. CONTAINER */
+
+.container {
+    width: min(1050px, 92%);
+    margin-inline: auto;
+}
+
+/* 6. HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 45px 15px;
+    background: linear-gradient(
+        180deg,
+        #fff0d3,
+        #fff8e8
+    );
+}
+
+.hero h2 {
+    color: var(--primary);
+    font-size: clamp(23px, 5vw, 32px);
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: 0 auto 18px;
+    font-size: 15px;
+}
+
+/* 7. BUTTONS */
+
+.btn {
+    display: inline-block;
+    border: 0;
+    cursor: pointer;
+
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 11px 21px;
+    margin: 5px;
+
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: background-color .2s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background: var(--primary-dark);
+}
+
+/* 8. SECTION */
+
+.section {
+    padding: 35px 0;
+}
+
+.section-title {
+    color: var(--primary);
+    text-align: center;
+    font-size: clamp(21px, 4vw, 27px);
+    margin-bottom: 8px;
+}
+
+.section-desc {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+/* 9. REEL GRID */
+
+.reel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* 10. REEL CARD */
+
+.reel-card {
+    min-width: 0;
+    overflow: hidden;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    box-shadow: 0 3px 10px rgba(112, 41, 0, .06);
+}
+
+.reel-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background: var(--cream-dark);
+}
+
+.reel-content {
+    padding: 13px;
+}
+
+.reel-content h3 {
+    color: var(--primary);
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+.reel-content p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* 11. WATCH BUTTON */
+
+.watch-btn {
+    display: block;
+    text-align: center;
+
+    background: linear-gradient(
+        100deg,
+        #e87516,
+        #ff9d25
+    );
+
+    color: var(--white);
+    font-weight: 700;
+    font-size: 14px;
+
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.watch-btn:hover,
+.watch-btn:focus-visible {
+    background: var(--primary-dark);
+}
+
+/* 12. INFORMATION BOX */
+
+.info-box {
+    background: var(--cream-dark);
+    border: 1px solid #f0d6aa;
+    border-radius: 18px;
+
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.info-box h2 {
+    color: var(--primary);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.info-box p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+/* 13. QUICK LINKS */
+
+.quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.quick-links a {
+    display: inline-block;
+
+    background: var(--white);
+    color: var(--primary);
+
+    border: 1px solid var(--border);
+    border-radius: 25px;
+
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.quick-links a:hover,
+.quick-links a:focus-visible {
+    background: #ffdfad;
+}
+
+/* 14. FAQ */
+
+.faq {
+    padding: 16px 4px;
+    border-bottom: 1px solid var(--border);
+}
+
+.faq h3 {
+    color: var(--primary);
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.faq p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* 15. FOOTER */
+
+footer {
+    background: var(--primary-dark);
+    color: var(--cream);
+    text-align: center;
+
+    padding: 28px 14px;
+    margin-top: 25px;
+}
+
+footer p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+footer a {
+    display: inline-block;
+    color: #ffd28a;
+    font-size: 13px;
+    margin: 5px 7px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* 16. TABLET */
+
+@media (min-width: 600px) {
+    .reel-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .section {
+        padding: 42px 0;
+    }
+}
+
+/* 17. DESKTOP */
+
+@media (min-width: 900px) {
+    .reel-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .reel-card {
+        border-radius: 18px;
+    }
+
+    .reel-content {
+        padding: 16px;
+    }
+}
+
+/* 18. SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .container {
+        width: 94%;
+    }
+
+    nav {
+        gap: 3px;
+        padding: 8px 3px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 6px 8px;
+    }
+
+    .reel-grid {
+        gap: 9px;
+    }
+
+    .reel-content {
+        padding: 9px;
+    }
+
+    .reel-content h3 {
+        font-size: 14px;
+    }
+
+    .reel-content p {
+        font-size: 12px;
+    }
+}
+
+/* 19. ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #702900;
+    outline-offset: 3px;
+}
+
+/* 20. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none;
+        transition: none;
+    }
+}
