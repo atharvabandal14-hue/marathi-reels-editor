@@ -37,14 +37,14 @@
 }
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
     scroll-padding-top: 20px;
 }
 
 body {
     font-family: 'Noto Sans Devanagari', Arial, sans-serif;
     background: var(--cream);
-    color: var(--text);
+    color:#4a2000  var(--text);
     text-align: center;
     line-height: 1.8;
     font-size: 16px;
@@ -382,15 +382,24 @@ a {
 
 /* 14. ACCESSIBILITY */
 
-a:focus-visible {
-    outline: 3px solid #d18a00;
-    outline-offset: 3px;
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #702900;
+    outline-offset: 4px;
 }
 
 /* 15. MOBILE RESPONSIVE */
 
-@media (max-width: 600px) {
-
+@media (max-width: 600px)
+    .pages-section a,
+    .footer nav a,
+    .whatsapp-button {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
     body {
         font-size: 15px;
         line-height: 1.75;
@@ -519,3 +528,32 @@ a:focus-visible {
         animation-duration: 0.01ms;
     }
 }
+/* BACK TO HOME BUTTON */
+
+.back-home,
+.container > div > a[href="index.html"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #a84300, #e87516);
+    color: #ffffff;
+
+    padding: 11px 22px;
+    min-height: 44px;
+
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+
+    box-shadow: 0 3px 8px rgba(91, 38, 0, 0.15);
+}
+
+.back-home:hover,
+.container > div > a[href="index.html"]:hover {
+    background: #702900;
+    color: #ffffff;
+} 
