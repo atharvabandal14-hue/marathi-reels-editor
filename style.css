@@ -1,8 +1,9 @@
 
 /* =========================================
    MARATHI REELS EDITOR
-   Premium Devotional Website Design
-   ========================================= */
+   PREMIUM DEVOTIONAL WEBSITE DESIGN
+   COMPLETE RESPONSIVE CSS
+========================================= */
 
 :root {
     --primary: #a84300;
@@ -20,7 +21,10 @@
     --radius: 18px;
 }
 
-/* RESET */
+/* =========================================
+   RESET
+========================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -42,6 +46,7 @@ body {
 
 img {
     max-width: 100%;
+    height: auto;
     display: block;
 }
 
@@ -58,6 +63,7 @@ textarea {
 
 button {
     cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .container {
@@ -65,7 +71,10 @@ button {
     margin: auto;
 }
 
-/* HEADER */
+/* =========================================
+   HEADER
+========================================= */
+
 .site-header {
     background: linear-gradient(135deg, #ff8c00, #ffc266);
     color: #542000;
@@ -94,7 +103,10 @@ button {
     letter-spacing: 1px;
 }
 
-/* NAVIGATION */
+/* =========================================
+   MAIN NAVIGATION
+========================================= */
+
 .navigation-wrapper {
     position: relative;
     top: auto;
@@ -138,7 +150,6 @@ button {
     width: 44px;
     height: 42px;
     border-radius: 9px;
-    cursor: pointer;
 }
 
 .main-navigation {
@@ -153,7 +164,6 @@ button {
     font-weight: 700;
     padding: 9px 14px;
     border-radius: 9px;
-    text-decoration: none;
 }
 
 .main-navigation a:hover {
@@ -161,8 +171,10 @@ button {
     color: #542000;
 }
 
-/* MOBILE NAVIGATION */
+/* MOBILE MAIN NAVIGATION */
+
 @media (max-width: 768px) {
+
     .menu-toggle {
         display: flex;
         align-items: center;
@@ -203,14 +215,17 @@ button {
     }
 }
 
-/* HERO SECTION */
+/* =========================================
+   HERO SECTION
+========================================= */
+
 .hero {
     position: relative;
     overflow: hidden;
     text-align: center;
     padding: 75px 18px;
     background:
-        radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.3), transparent 30%),
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,.3), transparent 30%),
         linear-gradient(135deg, #ff8c00, #ffc266 55%, #ffe0a3);
 }
 
@@ -263,7 +278,7 @@ button {
 .primary-btn {
     background: #7b2b00;
     color: #fff8e8;
-    box-shadow: 0 5px 15px rgba(80, 30, 0, 0.2);
+    box-shadow: 0 5px 15px rgba(80,30,0,.2);
 }
 
 .secondary-btn {
@@ -278,7 +293,10 @@ button {
     box-shadow: var(--shadow);
 }
 
-/* DAILY MESSAGE */
+/* =========================================
+   DAILY MESSAGE
+========================================= */
+
 .daily-message {
     max-width: 850px;
     margin: 38px auto 10px;
@@ -308,7 +326,10 @@ button {
     margin-top: 5px;
 }
 
-/* COMMON SECTIONS */
+/* =========================================
+   COMMON SECTIONS
+========================================= */
+
 .section {
     padding-top: 60px;
     padding-bottom: 25px;
@@ -330,7 +351,10 @@ button {
     max-width: 750px;
 }
 
-/* INFO PAGES */
+/* =========================================
+   INFO PAGES
+========================================= */
+
 .page-content {
     max-width: 900px;
     margin: 35px auto;
@@ -341,20 +365,35 @@ button {
     box-shadow: var(--shadow);
 }
 
-.page-content h2 {
-    background: linear-gradient(135deg, #ff8c00, #ffc266);
-    color: #4a2000;
-    padding: 12px 18px;
-    border-radius: 10px;
-    text-align: center;
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+    background: transparent !important;
+    background-image: none !important;
+    color: #4a2000 !important;
+    text-align: left !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.page-content h1 {
+    font-size: 28px;
+    font-weight: 900;
     margin-bottom: 18px;
-    font-weight: bold;
+}
+
+.page-content h2 {
+    font-size: 23px;
+    font-weight: 800;
+    margin: 22px 0 12px;
 }
 
 .page-content h3 {
-    color: #8f3500;
-    margin: 18px 0 8px;
     font-size: 19px;
+    font-weight: 800;
+    margin: 18px 0 8px;
 }
 
 .page-content p,
@@ -364,40 +403,47 @@ button {
     margin-bottom: 10px;
 }
 
-/* INFO NAVIGATION LINKS */
+/* =========================================
+   ABOUT / INFO PAGE NAVIGATION
+   FIVE LINKS
+========================================= */
+
 .info-nav-links {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 10px;
-    margin: 22px auto 10px;
-    padding: 15px 12px;
-    background: linear-gradient(135deg, #fff0d5, #ffdfad);
-    border: 1px solid #e9bd78;
+    margin: 0 auto 25px;
+    padding: 15px 10px;
+    background: #ffedcf;
+    border: 1px solid #e9a52b;
     border-radius: 14px;
 }
 
 .info-nav-links a {
     display: inline-block;
-    padding: 9px 16px;
+    padding: 10px 15px;
     background: #8f3500;
     color: #fff8e8;
-    border-radius: 25px;
-    font-size: 13.5px;
+    border: 1px solid #8f3500;
+    border-radius: 9px;
+    font-size: 14px;
     font-weight: 700;
-    box-shadow: 0 3px 10px rgba(143, 53, 0, 0.18);
-    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    box-shadow: 0 3px 10px rgba(143,53,0,.18);
+    transition: background .25s ease, color .25s ease;
 }
 
 .info-nav-links a:hover,
 .info-nav-links a.active {
     background: #ffc266;
     color: #4a2000;
-    transform: translateY(-2px);
 }
 
-/* CATEGORY CARDS */
+/* =========================================
+   CATEGORY CARDS
+========================================= */
+
 .category-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -412,12 +458,12 @@ button {
     border: 1px solid #efbd72;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform .3s ease, box-shadow .3s ease;
 }
 
 .category-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 13px 28px rgba(91, 38, 0, 0.18);
+    box-shadow: 0 13px 28px rgba(91,38,0,.18);
 }
 
 .category-card span {
@@ -439,7 +485,10 @@ button {
     font-weight: 600;
 }
 
-/* REELS GRID */
+/* =========================================
+   REELS GRID
+========================================= */
+
 .reels-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -455,12 +504,12 @@ button {
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform .3s ease, box-shadow .3s ease;
 }
 
 .reel-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 13px 30px rgba(91, 38, 0, 0.17);
+    box-shadow: 0 13px 30px rgba(91,38,0,.17);
 }
 
 .reel-card h2 {
@@ -496,7 +545,10 @@ button {
     margin-top: 14px;
 }
 
-/* REEL IMAGES */
+/* =========================================
+   REEL IMAGES
+========================================= */
+
 .reel-card img {
     display: block;
     width: 220px;
@@ -524,7 +576,10 @@ button {
     object-fit: cover;
 }
 
-/* WATCH BUTTON */
+/* =========================================
+   WATCH BUTTON
+========================================= */
+
 .watch-btn {
     display: inline-block;
     margin: 10px 4px;
@@ -534,8 +589,8 @@ button {
     border-radius: 25px;
     font-size: 14px;
     font-weight: 800;
-    box-shadow: 0 4px 12px rgba(168, 67, 0, 0.2);
-    transition: transform 0.25s ease, background 0.25s ease;
+    box-shadow: 0 4px 12px rgba(168,67,0,.2);
+    transition: transform .25s ease, background .25s ease;
 }
 
 .watch-btn:hover {
@@ -543,7 +598,10 @@ button {
     background: #702900;
 }
 
-/* MORE TOPICS */
+/* =========================================
+   MORE TOPICS
+========================================= */
+
 .more-topics {
     padding: 30px 22px;
     background: linear-gradient(135deg, #fff0d5, #ffdfad);
@@ -576,7 +634,7 @@ button {
     border-radius: 25px;
     font-size: 14px;
     font-weight: 800;
-    transition: 0.25s ease;
+    transition: .25s ease;
 }
 
 .topic-list a:hover {
@@ -584,7 +642,10 @@ button {
     color: #fff8e8;
 }
 
-/* POPULAR CONTENT */
+/* =========================================
+   POPULAR CONTENT
+========================================= */
+
 .popular-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -597,7 +658,7 @@ button {
     border-radius: 14px;
     padding: 23px 16px;
     text-align: center;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transition: transform .25s ease, box-shadow .25s ease;
 }
 
 .popular-item:hover {
@@ -617,7 +678,10 @@ button {
     font-weight: 600;
 }
 
-/* ABOUT CREATOR */
+/* =========================================
+   ABOUT CREATOR
+========================================= */
+
 .about-box {
     background: linear-gradient(145deg, #fff1d8, #ffdfb2);
     border: 1px solid #e9bd78;
@@ -643,7 +707,10 @@ button {
     color: #a84300;
 }
 
-/* SHARE BOX */
+/* =========================================
+   SHARE BOX
+========================================= */
+
 .share-box {
     background: linear-gradient(135deg, #ffdfad, #fff0d5);
     border: 1px solid #e9bd78;
@@ -672,8 +739,8 @@ button {
     border-radius: 30px;
     font-size: 15px;
     font-weight: 800;
-    box-shadow: 0 4px 12px rgba(91, 38, 0, 0.2);
-    transition: transform 0.25s ease, background 0.25s ease;
+    box-shadow: 0 4px 12px rgba(91,38,0,.2);
+    transition: transform .25s ease, background .25s ease;
 }
 
 .share-box button:hover {
@@ -681,7 +748,10 @@ button {
     transform: translateY(-3px);
 }
 
-/* FEEDBACK */
+/* =========================================
+   FEEDBACK
+========================================= */
+
 .feedback-box {
     max-width: 650px;
     margin: 0 auto;
@@ -709,14 +779,14 @@ button {
     color: #4a2000;
     font-size: 15px;
     outline: none;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    transition: border-color .2s ease, box-shadow .2s ease;
 }
 
 .feedback-box input[type="text"]:focus,
 .feedback-box input[type="email"]:focus,
 .feedback-box textarea:focus {
     border-color: #a84300;
-    box-shadow: 0 0 0 3px rgba(168, 67, 0, 0.12);
+    box-shadow: 0 0 0 3px rgba(168,67,0,.12);
 }
 
 .feedback-box textarea {
@@ -728,6 +798,8 @@ button {
 .feedback-box textarea::placeholder {
     color: #8a6a4c;
 }
+
+/* RATING STARS */
 
 .rating-stars {
     display: flex;
@@ -745,7 +817,7 @@ button {
     font-size: 38px;
     color: #c9c1b5;
     cursor: pointer;
-    transition: color 0.2s ease, transform 0.2s ease;
+    transition: color .2s ease, transform .2s ease;
 }
 
 .rating-stars label:hover,
@@ -764,7 +836,10 @@ button {
     border-radius: 4px;
 }
 
-/* SUBMIT BUTTON */
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
 .submit-btn,
 .feedback-box button[type="submit"],
 button[type="submit"],
@@ -772,14 +847,14 @@ input[type="submit"] {
     width: 100%;
     border: none;
     padding: 14px 22px;
-    background: linear-gradient(135deg, #a84300, #e66800) !important;
+    background: linear-gradient(135deg, #a84300, #e66800);
     color: #ffffff;
     border-radius: 12px;
     font-size: 17px;
     font-weight: 800;
-    letter-spacing: 0.5px;
-    box-shadow: 0 6px 16px rgba(168, 67, 0, 0.28);
-    transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+    letter-spacing: .5px;
+    box-shadow: 0 6px 16px rgba(168,67,0,.28);
+    transition: transform .25s ease, box-shadow .25s ease;
 }
 
 .submit-btn:hover,
@@ -788,10 +863,13 @@ button[type="submit"]:hover,
 input[type="submit"]:hover {
     background: linear-gradient(135deg, #702900, #b84a00);
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(112, 41, 0, 0.35);
+    box-shadow: 0 8px 20px rgba(112,41,0,.35);
 }
 
-/* FOOTER */
+/* =========================================
+   FOOTER
+========================================= */
+
 footer {
     margin-top: 65px;
     padding: 35px 15px;
@@ -808,7 +886,7 @@ footer p {
 footer a {
     color: #ffe0a3;
     font-weight: 700;
-    transition: color 0.2s ease;
+    transition: color .2s ease;
 }
 
 footer a:hover {
@@ -822,7 +900,10 @@ footer p:last-child {
     margin-top: 17px;
 }
 
-/* IMAGE PREVIEW MODAL */
+/* =========================================
+   IMAGE PREVIEW MODAL
+========================================= */
+
 #imageModal {
     display: none;
     position: fixed;
@@ -831,7 +912,7 @@ footer p:last-child {
     width: 100%;
     height: 100%;
     padding: 55px 15px 20px;
-    background: rgba(20, 10, 3, 0.94);
+    background: rgba(20,10,3,.94);
     align-items: center;
     justify-content: center;
 }
@@ -861,7 +942,10 @@ footer p:last-child {
     font-weight: 800;
 }
 
-/* BACK TO TOP */
+/* =========================================
+   BACK TO TOP
+========================================= */
+
 #backToTop {
     display: none;
     position: fixed;
@@ -876,8 +960,8 @@ footer p:last-child {
     color: #fff8e8;
     font-size: 25px;
     font-weight: 900;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
-    transition: transform 0.2s ease, background 0.2s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,.25);
+    transition: transform .2s ease, background .2s ease;
 }
 
 #backToTop:hover {
@@ -885,15 +969,22 @@ footer p:last-child {
     transform: translateY(-4px);
 }
 
-/* ACCESSIBILITY */
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
 a:focus-visible,
 button:focus-visible {
     outline: 3px solid #e9a52b;
     outline-offset: 3px;
 }
 
-/* TABLET */
+/* =========================================
+   TABLET
+========================================= */
+
 @media (max-width: 900px) {
+
     .nav-inner {
         width: 96%;
         gap: 8px;
@@ -919,8 +1010,12 @@ button:focus-visible {
     }
 }
 
-/* MOBILE */
+/* =========================================
+   MOBILE
+========================================= */
+
 @media (max-width: 650px) {
+
     .site-header {
         padding: 21px 12px;
     }
@@ -1080,14 +1175,36 @@ button:focus-visible {
         font-size: 14px;
     }
 
+    /* INFO PAGE NAVIGATION */
+
     .info-nav-links {
-        gap: 8px;
-        padding: 12px 10px;
+        gap: 7px;
+        padding: 12px 7px;
+        margin-bottom: 20px;
     }
 
     .info-nav-links a {
-        padding: 7px 12px;
+        padding: 9px 11px;
         font-size: 12px;
+    }
+
+    /* INFO PAGE HEADINGS */
+
+    .page-content {
+        margin: 22px auto;
+        padding: 22px 16px;
+    }
+
+    .page-content h1 {
+        font-size: 24px;
+    }
+
+    .page-content h2 {
+        font-size: 21px;
+    }
+
+    .page-content h3 {
+        font-size: 18px;
     }
 
     .share-box {
@@ -1123,8 +1240,12 @@ button:focus-visible {
     }
 }
 
-/* SMALL MOBILE */
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
 @media (max-width: 360px) {
+
     .category-grid,
     .popular-grid {
         grid-template-columns: 1fr;
@@ -1143,10 +1264,19 @@ button:focus-visible {
         max-width: 130px;
         height: 135px;
     }
+
+    .info-nav-links a {
+        padding: 8px 9px;
+        font-size: 11px;
+    }
 }
 
-/* REDUCED MOTION */
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
@@ -1154,31 +1284,5 @@ button:focus-visible {
         transition-duration: 0.01ms;
         animation-duration: 0.01ms;
         animation-iteration-count: 1;
-    }
-}
-
-/* PERFORMANCE OPTIMIZATION */
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-button,
-a {
-    -webkit-tap-highlight-color: transparent;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-/* PREVENT UNNECESSARY ANIMATION */
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto;
-        animation-duration: 0.01ms;
-        transition-duration: 0.01ms;
     }
 }
