@@ -575,4 +575,20 @@ button:focus-visible {
         animation-iteration-count: 1;
         transition-duration: 0.01ms;
     }
+} 
+
+.reels-link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 22px;
+    background: #a84300;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
 }
+
+.reels-link:hover {
+    background: #702900;
+}
+
