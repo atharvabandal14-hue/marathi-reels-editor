@@ -681,3 +681,109 @@ footer p {
         animation-duration: 0.01ms;
     }
 }
+/* Swami Samarth Other Bhakti Sections */
+
+.other-bhakti-section {
+    background: linear-gradient(
+        135deg,
+        #fff1d6,
+        #ffe0b2
+    );
+
+    border: 1px solid #e9a52b;
+    border-radius: 22px;
+    padding: 28px;
+    margin: 35px 0;
+    box-shadow: 0 8px 22px rgba(120, 45, 0, 0.08);
+}
+
+.other-bhakti-section h2 {
+    color: #a84300;
+    border-bottom: 2px solid #ffc266;
+    padding-bottom: 15px;
+    margin-bottom: 22px;
+}
+
+.other-bhakti-section a {
+    display: block;
+    background: #ffffff;
+    color: #762d00;
+    text-decoration: none;
+    border: 1px solid #f3c99f;
+    border-radius: 12px;
+    padding: 15px 18px;
+    margin: 14px 0;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.other-bhakti-section a:hover {
+    background: #a84300;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .other-bhakti-section {
+        padding: 20px 16px;
+        border-radius: 20px;
+    }
+
+    .other-bhakti-section a {
+        font-size: 16px;
+        padding: 14px;
+    }
+}
+/* FIXED STICKY NAVIGATION */
+
+.main-navigation {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+
+    background: #762D00;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+/* Navigation Links */
+
+.main-navigation a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Active Link */
+
+.main-navigation a.active {
+    color: #FFC266;
+}
+
+/* Mobile Navigation */
+
+@media (max-width: 768px) {
+    .main-navigation {
+        position: sticky;
+        top: 0;
+        z-index: 9999;
+        width: 100%;
+    }
+} 
+.other-bhakti-section a {
+    color: #A84300;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.other-bhakti-section a:hover {
+    color: #762D00;
+    text-decoration: underline;
+}
