@@ -362,3 +362,80 @@ body {
         animation-iteration-count: 1;
     }
 }
+/* =================================
+   SWAMI SEO CONTENT SECTION
+================================= */
+
+.seo-content {
+    background: #fff8e8;
+    color: #4a2000;
+    padding: 22px;
+    margin: 25px 0;
+    border: 1px solid #f0d3a6;
+    border-radius: 18px;
+    line-height: 1.8;
+}
+
+.seo-content h2 {
+    color: #a84300;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.seo-content h3 {
+    color: #702900;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.seo-content p {
+    color: #4a2000;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.seo-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.seo-links a {
+    display: block;
+    padding: 12px;
+    background: #ffedcf;
+    color: #702900;
+    text-decoration: none;
+    border: 1px solid #e9c58d;
+    border-radius: 10px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.seo-links a:hover {
+    background: #ffc266;
+    color: #4a2000;
+}
+
+.seo-links a:focus-visible {
+    outline: 3px solid #702900;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+
+    .seo-content {
+        padding: 16px;
+    }
+
+    .seo-content h2 {
+        font-size: 19px;
+    }
+
+    .seo-links {
+        grid-template-columns: 1fr;
+    }
+
+}
