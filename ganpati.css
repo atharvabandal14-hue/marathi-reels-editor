@@ -365,4 +365,60 @@ a:focus-visible {
         transition-duration: 0.01ms;
         animation-duration: 0.01ms;
     }
+} 
+
+/* PERFORMANCE OPTIMIZATION */
+
+img {
+    max-width: 100%;
+    height: auto;
 }
+
+.hero img {
+    display: block;
+    width: min(100%, 450px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* Reduce expensive hover effects */
+.bhakti-card,
+.whatsapp-button,
+.back-home {
+    transition: background-color 0.2s ease;
+}
+
+/* Back to Home Button */
+.back-home {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 22px;
+    color: #4a2000;
+    background: linear-gradient(135deg, #ff8c00, #ffc266);
+    border: 1px solid #e9a52b;
+    border-radius: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    background: #ffc266;
+}
+
+.back-home:focus-visible {
+    outline: 3px solid #702900;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto;
+        animation-duration: 0.01ms;
+        transition-duration: 0.01ms;
+    }
+}
+
