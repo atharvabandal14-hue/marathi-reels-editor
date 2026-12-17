@@ -1286,11 +1286,43 @@ button:focus-visible {
         animation-iteration-count: 1;
     }
 }
+/* Main Page Background */
 body {
   background-color: #FFF8E8;
   color: #5B2600;
 }
 
+/* Top Header & Hero Section (replaces the orange gradient) */
+header,
 .hero {
-  background: linear-gradient(180deg, #FFFDF7 0%, #F5EFE6 100%);
+  background: #FFF8E8; /* Or use subtle fade: linear-gradient(180deg, #FFFDF7 0%, #F5EFE6 100%); */
+  color: #5B2600;
+}
+
+/* Deep Brown Navigation Bar */
+nav {
+  background-color: #5B2600;
+  color: #FFF8E8;
+}
+
+/* Deity & Topic Cards */
+.card,
+.reel-card,
+.deity-card {
+  background-color: #FAF9F6; /* Soft Ivory so cards stand out on cream */
+  border: 1px solid #D4AF37; /* Subtle gold border */
+  color: #5B2600;
+}
+
+/* Primary Button ("भक्ती संग्रह पाहा") */
+.btn-primary {
+  background-color: #5B2600;
+  color: #FFF8E8;
+}
+
+/* Secondary Button ("Follow on Instagram") */
+.btn-secondary {
+  background-color: #FAF9F6;
+  color: #5B2600;
+  border: 2px solid #5B2600;
 }
