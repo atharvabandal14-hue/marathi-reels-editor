@@ -1,0 +1,412 @@
+
+/* =========================================
+   GANPATI STATUS PAGE
+   PREMIUM DEVOTIONAL DESIGN
+   MOBILE + ACCESSIBILITY OPTIMIZED
+========================================= */
+
+:root {
+    --primary: #a84300;
+    --primary-dark: #702900;
+    --orange: #e87516;
+    --gold: #d4af37;
+
+    --cream: #fff8e8;
+    --cream-light: #fffdf7;
+    --cream-dark: #fff0d5;
+
+    --text: #4a2000;
+    --border: #edc68e;
+
+    --radius: 18px;
+}
+
+/* RESET */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 15px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--cream);
+    color: var(--text);
+    font-family: "Noto Sans Devanagari", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* HEADER */
+
+.main-header {
+    text-align: center;
+    padding: 28px 15px;
+    background: linear-gradient(
+        135deg,
+        #ff8c00,
+        #ffc266
+    );
+    color: var(--text);
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: clamp(25px, 5vw, 36px);
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.main-header p {
+    margin: 8px 0 0;
+    font-size: 16px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: min(100% - 28px, 950px);
+    margin: 0 auto;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 25px 12px;
+}
+
+.hero h2 {
+    color: var(--primary);
+    font-size: clamp(23px, 5vw, 30px);
+    line-height: 1.5;
+}
+
+.hero img {
+    display: block;
+    width: 90%;
+    max-width: 450px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: var(--radius);
+    box-shadow: 0 5px 18px rgba(74, 32, 0, 0.15);
+}
+
+.hero-caption {
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* COMMON SECTIONS */
+
+.info-box,
+.naam-box,
+.quotes-section,
+.pages-section,
+.share-section {
+    padding: 22px;
+    margin: 22px 0;
+    background: var(--cream-dark);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.info-box h2,
+.naam-box h2,
+.quotes-section h2,
+.pages-section h2,
+.share-section h2 {
+    color: var(--primary);
+    text-align: center;
+    font-size: 23px;
+    line-height: 1.5;
+}
+
+/* STATUS QUOTES */
+
+.quote {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 15px;
+    margin: 12px 0;
+
+    background: var(--cream-light);
+    border: 1px solid #f0d5a9;
+    border-radius: 13px;
+}
+
+.quote span {
+    flex-shrink: 0;
+    font-size: 23px;
+}
+
+.quote p {
+    margin: 0;
+    font-weight: 600;
+}
+
+/* COLLECTION CARDS */
+
+.bhakti-pages,
+.bhakti-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.bhakti-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    min-height: 100px;
+    padding: 15px;
+
+    color: var(--primary);
+    background: var(--cream-light);
+
+    border: 1px solid #e9b66c;
+    border-radius: 15px;
+
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.bhakti-card span:first-child {
+    font-size: 27px;
+}
+
+.bhakti-card:hover {
+    background: #ffe0b2;
+    transform: translateY(-3px);
+}
+
+/* MANTRA */
+
+.naam-list {
+    text-align: center;
+    color: var(--primary);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+/* LINKS */
+
+a {
+    color: var(--primary);
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--primary-dark);
+    outline-offset: 4px;
+    border-radius: 5px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-button {
+    display: inline-block;
+    margin: 10px auto;
+    padding: 12px 22px;
+
+    color: #fff;
+    background: var(--primary);
+
+    border-radius: 30px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+
+.whatsapp-button:hover {
+    background: var(--primary-dark);
+    color: #fff;
+}
+
+/* FOOTER */
+
+.footer {
+    margin-top: 30px;
+    padding: 22px 12px;
+    text-align: center;
+    background: #ffe0b2;
+}
+
+.footer p {
+    margin: 8px 0;
+}
+
+.footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.footer nav a {
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+
+/* BREADCRUMB */
+
+nav[aria-label="Breadcrumb"] {
+    padding: 12px;
+    font-size: 14px;
+}
+
+nav[aria-label="Breadcrumb"] p {
+    margin: 0;
+}
+
+/* BACK TO TOP */
+
+.back-to-top {
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    z-index: 10;
+
+    padding: 9px 14px;
+
+    color: #fff;
+    background: var(--primary);
+
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: calc(100% - 24px);
+    }
+
+    .info-box,
+    .naam-box,
+    .quotes-section,
+    .pages-section,
+    .share-section {
+        padding: 18px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .main-header {
+        padding: 22px 12px;
+    }
+
+    .main-header h1 {
+        font-size: 25px;
+    }
+
+    .hero {
+        padding: 18px 8px;
+    }
+
+    .hero img {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .info-box h2,
+    .naam-box h2,
+    .quotes-section h2,
+    .pages-section h2,
+    .share-section h2 {
+        font-size: 20px;
+    }
+
+    .info-box,
+    .naam-box,
+    .quotes-section,
+    .pages-section,
+    .share-section {
+        padding: 15px;
+        margin: 16px 0;
+    }
+
+    .bhakti-pages,
+    .bhakti-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .bhakti-card {
+        min-height: 90px;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .quote {
+        padding: 11px;
+        gap: 9px;
+    }
+
+    .quote p {
+        font-size: 14px;
+    }
+
+    .footer nav {
+        gap: 12px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 350px) {
+
+    .bhakti-pages,
+    .bhakti-links {
+        grid-template-columns: 1fr;
+    }
+
+    .main-header h1 {
+        font-size: 22px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
+    }
+}
