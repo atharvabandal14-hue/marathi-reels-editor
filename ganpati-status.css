@@ -410,3 +410,25 @@ nav[aria-label="Breadcrumb"] p {
         animation-duration: 0.01ms;
     }
 }
+.back-home {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff8c00, #ffc266);
+    color: #4a2000;
+    padding: 12px 22px;
+    border: 1px solid #e9a52b;
+    border-radius: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(168, 67, 0, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.back-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(168, 67, 0, 0.22);
+}
+
+.back-home:focus-visible {
+    outline: 3px solid #702900;
+    outline-offset: 3px;
+}
