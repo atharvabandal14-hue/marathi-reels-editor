@@ -1286,3 +1286,11 @@ button:focus-visible {
         animation-iteration-count: 1;
     }
 }
+body {
+  background-color: #FFF8E8;
+  color: #5B2600;
+}
+
+.hero {
+  background: linear-gradient(180deg, #FFFDF7 0%, #F5EFE6 100%);
+}
