@@ -1274,3 +1274,23 @@ button:focus-visible {
     }
 }
 
+.devotion-card {
+  background: #fff8e8;
+  border: 1px solid #d4af37;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.swami-img {
+  width: 240px;          /* Medium width (adjust between 200px–280px if needed) */
+  max-width: 100%;       /* Keeps it responsive on small mobile screens */
+  height: auto;          /* Preserves image proportions */
+  display: block;
+  margin: 15px auto;     /* Centers the image horizontally */
+  border-radius: 12px;   /* Rounded corners */
+  border: 2px solid #d49a2a;
+  object-fit: cover;
+}
