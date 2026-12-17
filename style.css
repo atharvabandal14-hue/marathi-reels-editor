@@ -869,30 +869,63 @@ button {
 /* 22. INFO PAGE NAVIGATION */
 
 .info-nav-links {
+    width: min(1100px, 94%);
+    margin: 20px auto 28px;
+    padding: 14px;
+
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 9px;
-    margin-bottom: 24px;
-    padding: 14px;
-    background: #ffedcf;
+    align-items: center;
+    gap: 12px;
+
+    background: #fff1d6;
     border: 1px solid #e9a52b;
-    border-radius: 14px;
+    border-radius: 16px;
+
+    box-shadow: 0 4px 14px rgba(91, 38, 0, 0.08);
 }
 
 .info-nav-links a {
-    padding: 9px 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 17px;
+
     background: #8f3500;
     color: #fff8e8;
-    border-radius: 8px;
-    font-size: 13px;
+
+    border: 1px solid #8f3500;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    text-decoration: none;
+    transition: background 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.info-nav-links a:hover {
+    background: #ffc266;
+    color: #4a2000;
+    transform: translateY(-2px);
+}
+
+.info-nav-links a.active,
+.info-nav-links a[aria-current="page"] {
+    background: #ffc266;
+    color: #4a2000;
+    border-color: #a84300;
     font-weight: 800;
 }
 
-.info-nav-links a:hover,
-.info-nav-links a.active {
-    background: #ffc266;
-    color: #4a2000;
+.info-nav-links a:focus-visible {
+    outline: 3px solid #e9a52b;
+    outline-offset: 4px;
 }
 
 /* 23. ACCESSIBILITY */
@@ -930,7 +963,6 @@ button:focus-visible {
         font-size: 12px;
         padding: 8px 6px;
     }
-
 }
 
 /* 25. MOBILE NAVIGATION */
@@ -973,7 +1005,6 @@ button:focus-visible {
         font-size: 14px;
         background: rgba(255,255,255,.10);
     }
-
 }
 
 /* 26. SMALL MOBILE */
@@ -1117,20 +1148,22 @@ button:focus-visible {
     }
 
     .info-nav-links {
-        gap: 7px;
-        padding: 10px 6px;
+        gap: 9px;
+        padding: 12px 8px;
     }
 
     .info-nav-links a {
-        font-size: 12px;
-        padding: 8px 10px;
+        flex: 1 1 42%;
+        min-height: 43px;
+        padding: 10px 7px;
+        font-size: 13px;
+        text-align: center;
     }
 
     .site-footer {
         margin-top: 40px;
         padding: 26px 12px;
     }
-
 }
 
 /* 27. VERY SMALL MOBILE */
@@ -1151,6 +1184,14 @@ button:focus-visible {
         height: 165px;
     }
 
+    .info-nav-links {
+        gap: 7px;
+    }
+
+    .info-nav-links a {
+        flex-basis: 100%;
+        font-size: 13px;
+    }
 }
 
 /* 28. REDUCED MOTION */
@@ -1164,137 +1205,39 @@ button:focus-visible {
         animation-duration: .01ms;
         transition-duration: .01ms;
     }
-
 }
 
 /* =========================================
-   INFO PAGE NAVIGATION
-   PREMIUM DEVOTIONAL STYLE
+   29. SWAMI SAMARTH IMAGE
+   MEDIUM SIZE - DESKTOP + MOBILE
 ========================================= */
 
-.info-nav-links {
-    width: min(1100px, 94%);
-    margin: 20px auto 28px;
-    padding: 14px;
-
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-
-    background: #fff1d6;
-    border: 1px solid #e9a52b;
-    border-radius: 16px;
-
-    box-shadow: 0 4px 14px rgba(91, 38, 0, 0.08);
-}
-
-/* Navigation Links */
-
-.info-nav-links a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    padding: 11px 17px;
-
-    background: #8f3500;
-    color: #fff8e8;
-
-    border: 1px solid #8f3500;
-    border-radius: 10px;
-
-    font-size: 14px;
-    font-weight: 700;
-    line-height: 1.5;
-
-    text-decoration: none;
-    transition: background 0.2s ease,
-                color 0.2s ease,
-                transform 0.2s ease;
-}
-
-/* Hover */
-
-.info-nav-links a:hover {
-    background: #ffc266;
-    color: #4a2000;
-    transform: translateY(-2px);
-}
-
-/* Active Page */
-
-.info-nav-links a.active,
-.info-nav-links a[aria-current="page"] {
-    background: #ffc266;
-    color: #4a2000;
-    border-color: #a84300;
-    font-weight: 800;
-}
-
-/* Keyboard Accessibility */
-
-.info-nav-links a:focus-visible {
-    outline: 3px solid #e9a52b;
-    outline-offset: 4px;
-}
-
-/* Mobile Navigation */
-
-@media (max-width: 650px) {
-
-    .info-nav-links {
-        width: 94%;
-        padding: 12px 8px;
-        gap: 9px;
-        border-radius: 13px;
-    }
-
-    .info-nav-links a {
-        flex: 1 1 42%;
-        min-height: 43px;
-        padding: 10px 7px;
-        font-size: 13px;
-        text-align: center;
-    }
-}
-
-/* Small Mobile */
-
-@media (max-width: 360px) {
-
-    .info-nav-links {
-        gap: 7px;
-    }
-
-    .info-nav-links a {
-        flex-basis: 100%;
-        font-size: 13px;
-    }
-}
-
 .devotion-card {
-  background: #fff8e8;
-  border: 1px solid #d4af37;
-  border-radius: 16px;
-  padding: 20px;
-  text-align: center;
-  max-width: 380px;
-  margin: 0 auto;
+    background: #fff8e8;
+    border: 1px solid #d4af37;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    max-width: 380px;
+    margin: 0 auto;
 }
 
 .swami-img {
-  width: 240px;          /* Medium width (adjust between 200px–280px if needed) */
-  max-width: 100%;       /* Keeps it responsive on small mobile screens */
-  height: auto;          /* Preserves image proportions */
-  display: block;
-  margin: 15px auto;     /* Centers the image horizontally */
-  border-radius: 12px;   /* Rounded corners */
-  border: 2px solid #d49a2a;
-  object-fit: cover;
+    display: block;
+    width: 220px;
+    height: 220px;
+    max-width: 90%;
+    object-fit: cover;
+    object-position: center;
+    margin: 15px auto;
+    border-radius: 15px;
+    border: 2px solid #d49a2a;
+    box-shadow: 0 5px 15px rgba(91, 38, 0, 0.15);
 }
-/* SEO AND WEBSITE GROWTH SECTION */
+
+/* =========================================
+   30. SEO AND WEBSITE GROWTH SECTION
+========================================= */
 
 .seo-growth-section {
     background: #fff8e8;
@@ -1393,6 +1336,7 @@ button:focus-visible {
 }
 
 @media (max-width: 600px) {
+
     .growth-grid {
         grid-template-columns: 1fr;
     }
@@ -1404,10 +1348,18 @@ button:focus-visible {
     .growth-card {
         padding: 18px;
     }
+
+    .swami-img {
+        width: 190px;
+        height: 190px;
+    }
 }
 
+/* REDUCED MOTION FOR GROWTH CARDS */
+
 @media (prefers-reduced-motion: reduce) {
+
     .growth-card {
         transition: none;
     }
-}
+       }
