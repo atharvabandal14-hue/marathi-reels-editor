@@ -317,3 +317,162 @@ a:focus-visible {
         font-size: 15px;
     }
 }
+/* =====================================
+   MARATHI REELS EDITOR
+   PREMIUM BHAKTI PAGES SECTION
+===================================== */
+
+.bhakti-pages {
+    width: min(100% - 28px, 1000px);
+    margin: 35px auto;
+    padding: 25px 18px;
+    text-align: center;
+    background: #fff8e8;
+    border: 1px solid #edcf9d;
+    border-radius: 20px;
+}
+
+.bhakti-pages > h2 {
+    color: #702900;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.bhakti-pages > p {
+    color: #4a2000;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* GRID */
+
+.bhakti-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+/* CARDS */
+
+.bhakti-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 14px;
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #fff0d5
+    );
+    border: 1px solid #edcf9d;
+    border-radius: 17px;
+    box-shadow: 0 3px 10px rgba(112, 41, 0, 0.07);
+    transition: background 0.2s ease,
+                border-color 0.2s ease;
+}
+
+/* ICON */
+
+.bhakti-card > span {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+/* TITLE */
+
+.bhakti-card h3 {
+    color: #a84300;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+/* DESCRIPTION */
+
+.bhakti-card p {
+    color: #4a2000;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* LINKS */
+
+.bhakti-card a {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 9px 8px;
+    background: #fff8e8;
+    border: 1px solid #e9c68e;
+    border-radius: 9px;
+    color: #702900;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    line-height: 1.5;
+}
+
+.bhakti-card a:hover {
+    background: #ffe0b2;
+    border-color: #a84300;
+    color: #702900;
+}
+
+.bhakti-card a:focus-visible {
+    outline: 3px solid #702900;
+    outline-offset: 3px;
+}
+
+/* HOVER */
+
+@media (hover: hover) {
+    .bhakti-card:hover {
+        border-color: #d49a27;
+        background: #fff0d5;
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .bhakti-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+    .bhakti-pages {
+        padding: 20px 12px;
+        margin: 25px auto;
+    }
+
+    .bhakti-pages > h2 {
+        font-size: 22px;
+    }
+
+    .bhakti-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .bhakti-card {
+        padding: 18px 14px;
+    }
+
+    .bhakti-card h3 {
+        font-size: 18px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .bhakti-card {
+        transition: none;
+    }
+}
