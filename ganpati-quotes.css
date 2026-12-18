@@ -447,3 +447,89 @@ a:focus-visible {
 .skip-link:focus {
     top: 10px;
 }
+/* PAGE ACTION BUTTONS */
+
+.page-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin: 30px auto;
+    padding: 22px 16px;
+    background: #fff0d5;
+    border: 1px solid #edcf9d;
+    border-radius: 20px;
+}
+
+.action-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 46px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.back-btn {
+    background: #702900;
+    color: #ffffff;
+}
+
+.home-btn {
+    background: #ffcc80;
+    color: #4a2000;
+}
+
+.share-btn {
+    background: #a84300;
+    color: #ffffff;
+}
+
+.action-btn:hover {
+    filter: brightness(0.92);
+}
+
+.action-btn:focus-visible {
+    outline: 3px solid #4a2000;
+    outline-offset: 3px;
+}
+
+@media (max-width: 500px) {
+    .page-actions {
+        flex-direction: column;
+        padding: 18px 12px;
+    }
+
+    .action-btn {
+        width: 100%;
+    }
+} 
+.back-to-top {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 28px;
+    background: #a84300;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.back-to-top:hover {
+    background: #702900;
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid #4a2000;
+    outline-offset: 3px;
+}
