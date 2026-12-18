@@ -547,3 +547,70 @@ summary:focus-visible {
         box-sizing: border-box;
     }
 }
+/* =================================
+   PERFORMANCE OPTIMIZATION
+================================= */
+
+/* Prevent horizontal overflow */
+html {
+    overflow-x: clip;
+}
+
+/* Stable image rendering */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Hero image */
+.hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    margin-inline: auto;
+}
+
+/* Optimize below-the-fold sections */
+.meaning-section,
+.knowledge-section,
+.related-section,
+.faq-section,
+.cta-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 700px;
+}
+
+/* Mobile optimization */
+@media (max-width: 600px) {
+
+    .container {
+        width: 100%;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .aarti-text {
+        line-height: 1.9;
+        overflow-wrap: break-word;
+    }
+
+    .main-navigation {
+        max-width: 100%;
+    }
+}
+
+/* Accessibility: Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto;
+        animation-duration: 0.01ms;
+        animation-iteration-count: 1;
+        transition-duration: 0.01ms;
+    }
+}
