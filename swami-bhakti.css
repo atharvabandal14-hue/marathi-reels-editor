@@ -1,24 +1,32 @@
 
 /* =========================================
-   SWAMI BHAKTI PAGE
-   ACCESSIBILITY + PERFORMANCE OPTIMIZED
+   MARATHI REELS EDITOR
+   SWAMI BHAKTI PREMIUM CSS
+   MOBILE + SEO + ACCESSIBILITY
 ========================================= */
 
 /* 1. ROOT */
 
 :root {
     --cream: #fff8e8;
-    --cream-dark: #ffedcf;
-    --panel: #ffe0b2;
+    --cream-dark: #fff0d5;
+    --panel: #ffffff;
+    --panel-warm: #fff1dc;
+
     --primary: #a84300;
     --primary-dark: #702900;
-    --orange: #e87516;
+    --orange: #ff8c00;
     --gold: #d4af37;
+
     --text: #4a2000;
+    --muted: #704b32;
     --white: #ffffff;
 
-    --radius: 16px;
-    --shadow: 0 2px 8px rgba(91, 38, 0, 0.08);
+    --border: #e8c28e;
+
+    --radius: 18px;
+    --shadow: 0 4px 14px rgba(91, 38, 0, 0.08);
+    --shadow-hover: 0 6px 18px rgba(91, 38, 0, 0.13);
 }
 
 /* 2. RESET */
@@ -31,20 +39,23 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 15px;
+    scroll-padding-top: 85px;
 }
 
 body {
     font-family:
-        "Noto Sans Devanagari",
         "Nirmala UI",
+        "Noto Sans Devanagari",
         sans-serif;
 
     background: var(--cream);
     color: var(--text);
-    line-height: 1.8;
+
     font-size: 16px;
+    line-height: 1.8;
+
     overflow-wrap: break-word;
+    -webkit-text-size-adjust: 100%;
 }
 
 /* 3. SKIP LINK */
@@ -52,20 +63,21 @@ body {
 .skip-link {
     position: absolute;
     top: -100px;
-    left: 10px;
-    z-index: 9999;
+    left: 12px;
+    z-index: 10000;
 
     padding: 12px 18px;
+
     background: var(--primary-dark);
     color: var(--white);
 
-    border-radius: 8px;
+    border-radius: 10px;
     font-weight: 700;
     text-decoration: none;
 }
 
 .skip-link:focus {
-    top: 10px;
+    top: 12px;
 }
 
 /* 4. HEADER */
@@ -79,12 +91,14 @@ body {
 
     color: var(--text);
     text-align: center;
-    padding: 25px 15px;
+
+    padding: 28px 15px;
 }
 
 .main-header h1 {
-    font-size: 28px;
+    font-size: clamp(22px, 4vw, 30px);
     line-height: 1.5;
+
     margin-bottom: 8px;
     font-weight: 700;
 }
@@ -92,93 +106,170 @@ body {
 .main-header p {
     font-size: 16px;
     font-weight: 600;
+    line-height: 1.7;
 }
 
 /* 5. MAIN NAVIGATION */
 
 .main-navigation {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 7px;
+
     background: var(--primary);
-    padding: 12px 8px;
-    text-align: center;
+    padding: 10px 8px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
 }
 
 .main-navigation a {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 40px;
+
     color: var(--white);
     background: #853500;
 
     text-decoration: none;
-    padding: 9px 13px;
-    margin: 4px;
 
-    border-radius: 20px;
+    padding: 8px 13px;
+    border-radius: 22px;
+
     font-size: 14px;
     font-weight: 700;
+
+    transition: background-color 0.2s ease;
 }
 
 .main-navigation a:hover {
-    background: #ffb347;
+    background: #ffbd66;
     color: var(--text);
 }
 
-/* 6. MAIN CONTENT */
+/* 6. BREADCRUMB */
+
+.breadcrumb {
+    width: 92%;
+    max-width: 1000px;
+
+    margin: 16px auto 0;
+    padding: 10px 14px;
+
+    background: var(--cream-dark);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.breadcrumb a {
+    color: var(--primary-dark);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.breadcrumb span[aria-current="page"] {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+/* 7. MAIN CONTENT */
 
 main {
     width: 92%;
     max-width: 1000px;
+
     margin: 25px auto;
+}
+
+article {
+    width: 100%;
 }
 
 section {
     background: var(--panel);
-    padding: 22px;
+
+    padding: 24px;
     margin-bottom: 22px;
 
-    border-radius: var(--radius);
+    border: 1px solid var(--border);
     border-left: 5px solid var(--orange);
+
+    border-radius: var(--radius);
 
     box-shadow: var(--shadow);
 }
 
-/* 7. HEADINGS */
+/* 8. HEADINGS */
 
 section h2 {
     color: var(--primary-dark);
+
     font-size: 23px;
-    line-height: 1.5;
-    margin-bottom: 12px;
+    line-height: 1.55;
+
+    margin-bottom: 15px;
     font-weight: 700;
 }
 
 section h3 {
-    color: var(--primary-dark);
+    color: var(--primary);
+
     font-size: 19px;
-    line-height: 1.5;
-    margin: 15px 0 8px;
+    line-height: 1.6;
+
+    margin: 18px 0 8px;
     font-weight: 700;
 }
 
-/* 8. TEXT */
+/* 9. TEXT */
 
 section p {
+    color: var(--text);
+
     font-size: 16px;
-    line-height: 1.8;
-    margin-bottom: 12px;
+    line-height: 1.9;
+
+    margin-bottom: 13px;
     text-align: left;
+}
+
+section p:last-child {
+    margin-bottom: 0;
 }
 
 section ul,
 section ol {
-    padding-left: 25px;
-    margin: 10px 0;
+    padding-left: 26px;
+    margin: 12px 0;
 }
 
 section li {
-    margin-bottom: 8px;
-    line-height: 1.8;
+    color: var(--text);
+    line-height: 1.85;
+    margin-bottom: 9px;
 }
 
-/* 9. LINKS */
+section li::marker {
+    color: var(--primary);
+}
+
+/* 10. LINKS */
 
 a {
     color: var(--primary-dark);
@@ -186,15 +277,17 @@ a {
 
 section a {
     font-weight: 700;
+
     text-decoration: underline;
-    text-underline-offset: 3px;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
 }
 
 section a:hover {
-    color: #702900;
+    color: var(--orange);
 }
 
-/* 10. HERO */
+/* 11. HERO */
 
 .hero {
     text-align: center;
@@ -205,12 +298,12 @@ section a:hover {
         #ffe0b2
     );
 
-    border: 2px solid var(--orange);
-    padding: 30px 20px;
+    border: 2px solid var(--gold);
+    padding: 32px 22px;
 }
 
 .hero h2 {
-    font-size: 26px;
+    font-size: 27px;
     color: var(--primary-dark);
 }
 
@@ -218,55 +311,67 @@ section a:hover {
     text-align: center;
 }
 
-/* 11. QUOTE BOX */
+/* 12. QUOTE BOX */
 
-.quote-box {
-    background: var(--cream);
+section blockquote {
+    background: var(--cream-dark);
+
     border-left: 5px solid var(--orange);
+    border-radius: 12px;
 
     padding: 18px;
-    margin: 15px 0;
+    margin: 16px 0;
 
-    border-radius: 10px;
-    text-align: center;
+    color: var(--primary-dark);
 
     font-size: 18px;
     font-weight: 700;
-    color: var(--primary-dark);
+    line-height: 1.8;
+
+    text-align: center;
 }
 
-/* 12. FAQ */
+/* 13. FAQ */
 
 .faq-item {
     background: var(--cream);
-    padding: 15px;
-    margin: 12px 0;
 
-    border-radius: 10px;
-    border: 1px solid #d99b56;
+    padding: 17px;
+    margin: 14px 0;
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
 }
 
 .faq-item h3 {
     margin-top: 0;
+    color: var(--primary-dark);
 }
 
-/* 13. BUTTONS */
+/* 14. BUTTONS */
 
 button,
 .share-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 46px;
+
     border: 1px solid var(--primary-dark);
+
     background: var(--primary);
-
     color: var(--white);
-    padding: 11px 20px;
 
-    border-radius: 25px;
+    padding: 11px 22px;
+
+    border-radius: 28px;
+
     font-family: inherit;
     font-size: 15px;
     font-weight: 700;
 
     cursor: pointer;
-    display: inline-block;
     margin: 8px 5px;
 }
 
@@ -275,10 +380,22 @@ button:hover,
     background: var(--primary-dark);
 }
 
-/* 14. BACK HOME */
+/* 15. SHARE STATUS */
+
+#shareStatus {
+    color: var(--primary-dark);
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+/* 16. BACK HOME */
 
 .back-home {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 46px;
 
     background: linear-gradient(
         135deg,
@@ -287,94 +404,121 @@ button:hover,
     );
 
     color: var(--text);
-    padding: 12px 22px;
+
+    padding: 12px 24px;
 
     border: 1px solid var(--gold);
-    border-radius: 25px;
+    border-radius: 28px;
 
     font-weight: 700;
     text-decoration: none;
 }
 
-/* 15. FOOTER */
+.back-home:hover {
+    background: #ffc266;
+    color: var(--primary-dark);
+}
+
+/* 17. FOOTER */
 
 .site-footer {
     background: #5b2600;
     color: var(--white);
 
     text-align: center;
-    padding: 22px 12px;
-    margin-top: 30px;
+
+    padding: 25px 14px;
+    margin-top: 35px;
 }
 
 .site-footer p {
-    margin: 5px 0;
+    color: var(--white);
+    margin: 6px 0;
     font-size: 14px;
 }
 
-/* Footer navigation only */
-
 .site-footer nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
     background: transparent;
-    padding: 10px 5px;
+    padding: 14px 5px 5px;
 }
 
 .site-footer nav a {
     display: inline-block;
-    color: #ffffff;
+
+    color: var(--white);
 
     text-decoration: underline;
-    text-underline-offset: 3px;
+    text-underline-offset: 4px;
 
-    margin: 5px 7px;
-    padding: 5px;
+    padding: 6px 8px;
     font-size: 14px;
 }
 
-/* 16. BACK TO TOP */
+.site-footer nav a:hover {
+    color: #ffd28a;
+}
+
+/* 18. BACK TO TOP */
 
 .back-to-top {
     position: fixed;
     right: 18px;
     bottom: 20px;
+
     z-index: 999;
 
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
 
     background: var(--primary);
     color: var(--white);
 
-    padding: 10px 14px;
+    padding: 10px 15px;
     border-radius: 25px;
 
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 700;
+
     text-decoration: none;
 
     box-shadow: var(--shadow);
 }
 
-/* 17. KEYBOARD ACCESSIBILITY */
+.back-to-top:hover {
+    background: var(--primary-dark);
+}
+
+/* 19. ACCESSIBILITY */
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid #702900;
+    outline: 3px solid #d18a00;
     outline-offset: 4px;
 }
 
-/* 18. RESPONSIVE IMAGES */
+/* 20. IMAGES */
 
 img {
+    display: block;
     max-width: 100%;
     height: auto;
 }
 
-/* 19. MOBILE RESPONSIVE */
+/* 21. MOBILE */
 
 @media (max-width: 600px) {
 
-    body {
-        font-size: 16px;
+    html {
+        scroll-padding-top: 110px;
     }
 
     .main-header {
@@ -389,14 +533,32 @@ img {
         font-size: 14px;
     }
 
+    .main-navigation {
+        gap: 5px;
+        padding: 8px 5px;
+    }
+
+    .main-navigation a {
+        min-height: 42px;
+        font-size: 13px;
+        padding: 8px 11px;
+    }
+
+    .breadcrumb {
+        width: 94%;
+        margin-top: 12px;
+        font-size: 13px;
+    }
+
     main {
         width: 94%;
         margin: 18px auto;
     }
 
     section {
-        padding: 16px;
+        padding: 17px;
         margin-bottom: 16px;
+        border-radius: 15px;
     }
 
     section h2 {
@@ -407,22 +569,19 @@ img {
         font-size: 17px;
     }
 
-    section p {
+    section p,
+    section li {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    section blockquote {
         font-size: 16px;
-    }
-
-    .main-navigation {
-        padding: 8px 5px;
-    }
-
-    .main-navigation a {
-        font-size: 13px;
-        padding: 8px 10px;
-        margin: 3px;
+        padding: 15px;
     }
 
     .hero {
-        padding: 22px 12px;
+        padding: 23px 14px;
     }
 
     .hero h2 {
@@ -435,7 +594,29 @@ img {
     }
 }
 
-/* 20. REDUCED MOTION */
+/* 22. SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .main-header h1 {
+        font-size: 21px;
+    }
+
+    .main-navigation a {
+        font-size: 12px;
+        padding: 7px 9px;
+    }
+
+    section {
+        padding: 14px;
+    }
+
+    section h2 {
+        font-size: 19px;
+    }
+}
+
+/* 23. REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
 
