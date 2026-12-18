@@ -1,0 +1,319 @@
+
+/* =====================================
+   MARATHI REELS EDITOR
+   GANPATI QUOTES PREMIUM DESIGN
+   MOBILE + PERFORMANCE OPTIMIZED
+===================================== */
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #fff8e8;
+    --cream-dark: #fff0d5;
+    --primary: #a84300;
+    --primary-dark: #702900;
+    --orange: #ff8c00;
+    --gold: #d49a27;
+    --text: #4a2000;
+    --white: #ffffff;
+    --border: #edcf9d;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* HEADER */
+
+.site-header {
+    text-align: center;
+    padding: 30px 16px;
+    background: linear-gradient(
+        135deg,
+        #ff8c00,
+        #ffc266
+    );
+    border-bottom: 3px solid var(--gold);
+}
+
+.devotional-title {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--primary-dark);
+}
+
+.site-header h1 {
+    font-size: clamp(25px, 5vw, 36px);
+    line-height: 1.5;
+    color: #4a2000;
+    margin: 8px 0;
+}
+
+.header-subtitle {
+    font-size: 14px;
+    font-weight: 600;
+    color: #542700;
+}
+
+/* NAVIGATION */
+
+.main-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+    background: #fff0d5;
+    border-bottom: 1px solid var(--border);
+}
+
+.main-navigation a {
+    color: var(--primary-dark);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 7px 13px;
+    border-radius: 20px;
+}
+
+.main-navigation a:hover,
+.main-navigation a:focus-visible {
+    background: var(--primary);
+    color: var(--white);
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: min(100% - 28px, 900px);
+    margin: 0 auto;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 17px 0;
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+/* INTRO */
+
+.intro-section {
+    padding: 22px 18px;
+    margin: 10px 0 25px;
+    background: var(--cream-dark);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.intro-section h2 {
+    color: var(--primary-dark);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.intro-section p {
+    margin-bottom: 10px;
+}
+
+/* SECTION HEADINGS */
+
+.quotes-section,
+.status-section,
+.caption-section,
+.faq-section,
+.related-section {
+    margin: 28px 0;
+}
+
+.quotes-section > h2,
+.status-section > h2,
+.caption-section > h2,
+.faq-section > h2,
+.related-section > h2 {
+    color: var(--primary-dark);
+    font-size: 22px;
+    margin-bottom: 17px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--gold);
+}
+
+/* QUOTE CARDS */
+
+.quote-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--orange);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+.quote-card h3 {
+    color: var(--primary);
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.quote-card p {
+    font-size: 16px;
+    color: var(--text);
+}
+
+/* CAPTIONS */
+
+.caption-section ul {
+    padding-left: 24px;
+    background: var(--cream-dark);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 18px 18px 38px;
+}
+
+.caption-section li {
+    margin: 7px 0;
+}
+
+/* FAQ */
+
+.faq-section article {
+    margin-bottom: 15px;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.faq-section h3 {
+    font-size: 17px;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+/* RELATED LINKS */
+
+.related-link {
+    display: block;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    color: var(--primary-dark);
+    background: var(--cream-dark);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.related-link:hover,
+.related-link:focus-visible {
+    background: #ffe0b2;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+.site-footer {
+    text-align: center;
+    padding: 25px 15px;
+    background: #ffe7c1;
+    border-top: 2px solid var(--gold);
+    margin-top: 35px;
+}
+
+.site-footer p {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.site-footer a {
+    display: inline-block;
+    color: var(--primary-dark);
+    margin: 5px 8px;
+    font-size: 14px;
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 3px solid #702900;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .site-header {
+        padding: 23px 12px;
+    }
+
+    .site-header h1 {
+        font-size: 25px;
+    }
+
+    .main-navigation {
+        gap: 5px;
+        padding: 9px 5px;
+    }
+
+    .main-navigation a {
+        padding: 7px 9px;
+        font-size: 13px;
+    }
+
+    .container {
+        width: calc(100% - 24px);
+    }
+
+    .intro-section {
+        padding: 16px;
+    }
+
+    .intro-section h2,
+    .quotes-section > h2,
+    .status-section > h2,
+    .caption-section > h2,
+    .faq-section > h2,
+    .related-section > h2 {
+        font-size: 20px;
+    }
+
+    .quote-card {
+        padding: 13px;
+    }
+
+    .quote-card p {
+        font-size: 15px;
+    }
+}
