@@ -395,7 +395,30 @@
 
             </article>
         </div>
-    </section>
+    </section> 
+    <!-- PAGE ACTION BUTTONS -->
+<section class="page-actions" aria-label="पेज पर्याय">
+
+    <button type="button" class="action-btn back-btn"
+        onclick="history.back()">
+        ← मागे जा
+    </button>
+
+    <a href="index.html" class="action-btn home-btn">
+        🏠 Back to Home
+    </a>
+
+    <button type="button" class="action-btn share-btn"
+        onclick="shareGanpatiPage()">
+        📤 Share Ganpati Suvichar
+    </button>
+
+</section> 
+    <button type="button" class="back-to-top"
+        onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+        aria-label="पेजच्या वर जा">
+    ↑ वर जा
+    </button>
 </main>
 
 <!-- FOOTER -->
@@ -411,7 +434,34 @@
     <a href="disclaimer.html">Disclaimer</a>
     <a href="terms.html">Terms &amp; Conditions</a>
 
-</footer>
+</footer> 
+    
+<script>
+async function shareGanpatiPage() {
 
+    const shareData = {
+        title: "गणपती बाप्पा सुविचार | Marathi Reels Editor",
+        text: "🌺 गणपती बाप्पाचे सुंदर मराठी सुविचार वाचा आणि शेअर करा!",
+        url: window.location.href
+    };
+
+    if (navigator.share) {
+        try {
+            await navigator.share(shareData);
+        } catch (error) {
+            if (error.name !== "AbortError") {
+                console.error("Share failed:", error);
+            }
+        }
+    } else {
+        try {
+            await navigator.clipboard.writeText(window.location.href);
+            alert("गणपती सुविचार पेजची लिंक कॉपी झाली!");
+        } catch (error) {
+            alert("लिंक कॉपी करता आली नाही.");
+        }
+    }
+}
+</script>
 </body>
 </html>
