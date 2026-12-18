@@ -190,7 +190,7 @@ main {
     font-size: clamp(21px, 4vw, 29px);
     font-weight: 800;
     margin: 15px 0 !important;
-    text-align: center !important;
+    text-align: center;
 }
 
 .copy-button {
@@ -347,7 +347,7 @@ main {
 .copyright {
     font-size: 13px;
     opacity: 0.9;
-    margin-top: 15px !important;
+    margin-top: 15px;
 }
 
 /* ACCESSIBILITY */
@@ -425,7 +425,7 @@ summary:focus-visible {
     *,
     *::before,
     *::after {
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
     }
 }
