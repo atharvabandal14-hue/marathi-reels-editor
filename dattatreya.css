@@ -429,3 +429,96 @@ summary:focus-visible {
         animation-duration: 0.01ms;
     }
 }
+/* PAGE ACTION BUTTONS */
+
+.page-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.action-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 11px 24px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #a84300, #ff8c00);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.action-button:hover {
+    transform: translateY(-3px);
+}
+
+.home-button {
+    background: linear-gradient(135deg, #702900, #a84300);
+}
+
+.action-button:focus-visible,
+.go-top-button:focus-visible {
+    outline: 3px solid #e9a52b;
+    outline-offset: 3px;
+}
+
+/* GO TO TOP */
+
+.go-top-button {
+    position: fixed;
+    right: 18px;
+    bottom: 22px;
+    z-index: 999;
+    width: 48px;
+    height: 48px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    background: #a84300;
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.go-top-button.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+    .page-actions {
+        flex-direction: column;
+    }
+
+    .action-button {
+        width: 100%;
+    }
+
+    .go-top-button {
+        right: 14px;
+        bottom: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .action-button,
+    .go-top-button {
+        transition: none;
+    }
+}
