@@ -344,6 +344,19 @@
 
     </main>
 
+<!-- PAGE ACTION BUTTONS -->
+<section class="page-actions" aria-label="Page navigation and sharing">
+
+    <button type="button" id="shareButton" class="action-button share-button">
+        ↗ Share Page
+    </button>
+
+    <a href="index.html" class="action-button home-button">
+        🏠 Back to Home
+    </a>
+
+</section>
+
     <!-- FOOTER -->
     <footer class="site-footer">
 
@@ -361,7 +374,15 @@
         </p>
 
     </footer>
-
+<!-- GO TO TOP BUTTON -->
+<button
+    type="button"
+    id="goTopButton"
+    class="go-top-button"
+    aria-label="Go to top"
+    title="Go to top">
+    ↑
+</button>
     <!-- COPY MANTRA SCRIPT -->
     <script>
     document.querySelectorAll(".copy-button").forEach(button => {
@@ -381,6 +402,59 @@
 
     });
     </script>
+
+// SHARE PAGE
+
+const shareButton = document.getElementById("shareButton");
+
+shareButton.addEventListener("click", async () => {
+
+    const shareData = {
+        title: "श्री गुरुदेव दत्त | Marathi Reels Editor",
+        text: "श्री गुरुदेव दत्त मंत्र, स्तोत्र आणि भक्ती माहिती वाचा.",
+        url: window.location.href
+    };
+
+    try {
+        if (navigator.share) {
+            await navigator.share(shareData);
+        } else if (navigator.clipboard) {
+            await navigator.clipboard.writeText(shareData.url);
+            shareButton.textContent = "✓ Link Copied";
+        } else {
+            shareButton.textContent = "Sharing unavailable";
+        }
+    } catch (error) {
+        if (error.name !== "AbortError") {
+            shareButton.textContent = "Share unavailable";
+        }
+    }
+
+});
+
+
+// GO TO TOP
+
+const goTopButton = document.getElementById("goTopButton");
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 300) {
+        goTopButton.classList.add("show");
+    } else {
+        goTopButton.classList.remove("show");
+    }
+
+}, { passive: true });
+
+goTopButton.addEventListener("click", () => {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
 
 </body>
 </html>
