@@ -422,3 +422,38 @@ img {
     }
 }
 
+/* BREADCRUMB SEO NAVIGATION */
+
+.breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin: 10px auto 20px;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #a84300;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.breadcrumb span:last-child {
+    color: #5b2600;
+    font-weight: 600;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* GEO FAQ CONTENT */
+
+.info-box h3 {
+    color: #a84300;
+    font-size: 18px;
+    margin: 18px 0 8px;
+}
