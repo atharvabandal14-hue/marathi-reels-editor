@@ -606,3 +606,26 @@ footer a {
         transition-duration: 0.01ms;
     }
 }
+.read-ashtak-btn {
+    display: inline-block;
+    margin: 12px 0 18px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #ffcc80, #ffe0b2);
+    color: #702900;
+    border: 1px solid #e9a52b;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(100, 50, 0, 0.10);
+}
+
+.read-ashtak-btn:hover {
+    background: #ffbd59;
+    color: #542000;
+}
+
+.read-ashtak-btn:focus-visible {
+    outline: 3px solid #702900;
+    outline-offset: 4px;
+}
