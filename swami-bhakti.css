@@ -1,35 +1,12 @@
 
 /* =========================================
    MARATHI REELS EDITOR
-   SWAMI BHAKTI PREMIUM CSS
-   MOBILE + SEO + ACCESSIBILITY
+   SWAMI SAMARTH BHAKTI PAGE
+   PREMIUM DEVOTIONAL DESIGN
+   MOBILE RESPONSIVE
 ========================================= */
 
-/* 1. ROOT */
-
-:root {
-    --cream: #fff8e8;
-    --cream-dark: #fff0d5;
-    --panel: #ffffff;
-    --panel-warm: #fff1dc;
-
-    --primary: #a84300;
-    --primary-dark: #702900;
-    --orange: #ff8c00;
-    --gold: #d4af37;
-
-    --text: #4a2000;
-    --muted: #704b32;
-    --white: #ffffff;
-
-    --border: #e8c28e;
-
-    --radius: 18px;
-    --shadow: 0 4px 14px rgba(91, 38, 0, 0.08);
-    --shadow-hover: 0 6px 18px rgba(91, 38, 0, 0.13);
-}
-
-/* 2. RESET */
+/* RESET */
 
 * {
     margin: 0;
@@ -39,596 +16,344 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 85px;
+    scroll-padding-top: 90px;
 }
 
 body {
-    font-family:
-        "Nirmala UI",
-        "Noto Sans Devanagari",
-        sans-serif;
-
-    background: var(--cream);
-    color: var(--text);
-
-    font-size: 16px;
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    background: #fff8e8;
+    color: #4a2000;
     line-height: 1.8;
-
-    overflow-wrap: break-word;
-    -webkit-text-size-adjust: 100%;
 }
 
-/* 3. SKIP LINK */
-
-.skip-link {
-    position: absolute;
-    top: -100px;
-    left: 12px;
-    z-index: 10000;
-
-    padding: 12px 18px;
-
-    background: var(--primary-dark);
-    color: var(--white);
-
-    border-radius: 10px;
-    font-weight: 700;
-    text-decoration: none;
+a {
+    color: #a84300;
 }
 
-.skip-link:focus {
-    top: 12px;
-}
+/* HEADER */
 
-/* 4. HEADER */
-
-.main-header {
-    background: linear-gradient(
-        135deg,
-        #ff8c00,
-        #ffc266
-    );
-
-    color: var(--text);
+.site-header {
+    background: linear-gradient(135deg, #ff8c00, #ffc266);
+    color: #4a2000;
     text-align: center;
-
-    padding: 28px 15px;
+    padding: 25px 15px;
 }
 
-.main-header h1 {
-    font-size: clamp(22px, 4vw, 30px);
-    line-height: 1.5;
-
-    margin-bottom: 8px;
-    font-weight: 700;
+.site-header h1 {
+    font-size: clamp(25px, 5vw, 36px);
+    margin-bottom: 5px;
 }
 
-.main-header p {
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 1.7;
+.site-header p {
+    font-size: 15px;
 }
 
-/* 5. MAIN NAVIGATION */
+/* NAVIGATION */
 
 .main-navigation {
     position: sticky;
     top: 0;
     z-index: 1000;
-
+    background: #a84300;
+    padding: 12px 10px;
     display: flex;
-    align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-
-    gap: 7px;
-
-    background: var(--primary);
-    padding: 10px 8px;
-
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    gap: 8px 18px;
+    box-shadow: 0 3px 10px rgba(74, 32, 0, 0.15);
 }
 
 .main-navigation a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    min-height: 40px;
-
-    color: var(--white);
-    background: #853500;
-
+    color: #fff8e8;
     text-decoration: none;
-
-    padding: 8px 13px;
-    border-radius: 22px;
-
+    font-weight: bold;
     font-size: 14px;
-    font-weight: 700;
-
-    transition: background-color 0.2s ease;
 }
 
 .main-navigation a:hover {
-    background: #ffbd66;
-    color: var(--text);
+    color: #ffdc91;
 }
 
-/* 6. BREADCRUMB */
+/* BREADCRUMB */
 
 .breadcrumb {
-    width: 92%;
     max-width: 1000px;
-
-    margin: 16px auto 0;
-    padding: 10px 14px;
-
-    background: var(--cream-dark);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-
+    margin: 15px auto;
+    padding: 0 18px;
     font-size: 14px;
-
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
 }
 
 .breadcrumb a {
-    color: var(--primary-dark);
-    font-weight: 700;
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
 }
 
-.breadcrumb span[aria-current="page"] {
-    color: var(--muted);
-    font-weight: 600;
+/* MAIN CONTAINER */
+
+.container {
+    width: min(100% - 30px, 950px);
+    margin: 20px auto 40px;
 }
 
-/* 7. MAIN CONTENT */
-
-main {
-    width: 92%;
-    max-width: 1000px;
-
-    margin: 25px auto;
-}
-
-article {
-    width: 100%;
-}
-
-section {
-    background: var(--panel);
-
-    padding: 24px;
-    margin-bottom: 22px;
-
-    border: 1px solid var(--border);
-    border-left: 5px solid var(--orange);
-
-    border-radius: var(--radius);
-
-    box-shadow: var(--shadow);
-}
-
-/* 8. HEADINGS */
-
-section h2 {
-    color: var(--primary-dark);
-
-    font-size: 23px;
-    line-height: 1.55;
-
-    margin-bottom: 15px;
-    font-weight: 700;
-}
-
-section h3 {
-    color: var(--primary);
-
-    font-size: 19px;
-    line-height: 1.6;
-
-    margin: 18px 0 8px;
-    font-weight: 700;
-}
-
-/* 9. TEXT */
-
-section p {
-    color: var(--text);
-
-    font-size: 16px;
-    line-height: 1.9;
-
-    margin-bottom: 13px;
-    text-align: left;
-}
-
-section p:last-child {
-    margin-bottom: 0;
-}
-
-section ul,
-section ol {
-    padding-left: 26px;
-    margin: 12px 0;
-}
-
-section li {
-    color: var(--text);
-    line-height: 1.85;
-    margin-bottom: 9px;
-}
-
-section li::marker {
-    color: var(--primary);
-}
-
-/* 10. LINKS */
-
-a {
-    color: var(--primary-dark);
-}
-
-section a {
-    font-weight: 700;
-
-    text-decoration: underline;
-    text-underline-offset: 4px;
-    text-decoration-thickness: 1px;
-}
-
-section a:hover {
-    color: var(--orange);
-}
-
-/* 11. HERO */
+/* HERO SECTION */
 
 .hero {
+    background: linear-gradient(135deg, #fff0d5, #ffe0b2);
+    border: 1px solid #e9a52b;
+    border-radius: 22px;
+    padding: 28px 20px;
     text-align: center;
-
-    background: linear-gradient(
-        135deg,
-        #ffb347,
-        #ffe0b2
-    );
-
-    border: 2px solid var(--gold);
-    padding: 32px 22px;
+    margin-bottom: 25px;
 }
 
 .hero h2 {
-    font-size: 27px;
-    color: var(--primary-dark);
+    color: #8b3500;
+    font-size: clamp(23px, 5vw, 32px);
+    margin-bottom: 12px;
 }
 
 .hero p {
-    text-align: center;
+    margin-bottom: 12px;
 }
 
-/* 12. QUOTE BOX */
+.hero-quote {
+    font-size: 19px;
+    font-weight: bold;
+    color: #a84300;
+    margin: 15px 0;
+}
 
-section blockquote {
-    background: var(--cream-dark);
+/* CONTENT GUIDE AND SECTIONS */
 
-    border-left: 5px solid var(--orange);
+.content-guide,
+.content-section {
+    background: #fffdf6;
+    border: 1px solid #f0d5a8;
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 14px rgba(100, 55, 0, 0.05);
+}
+
+.content-guide h2,
+.content-section h2 {
+    color: #963d00;
+    font-size: 23px;
+    margin-bottom: 14px;
+}
+
+.content-section h3 {
+    color: #8b3500;
+    font-size: 19px;
+    margin: 17px 0 8px;
+}
+
+.content-section p {
+    margin-bottom: 12px;
+}
+
+.content-section ul,
+.content-section ol {
+    padding-left: 23px;
+    margin: 10px 0 15px;
+}
+
+.content-section li {
+    margin-bottom: 8px;
+}
+
+/* CONTENT GUIDE LINKS */
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 10px;
+}
+
+.guide-grid a {
+    display: block;
+    background: #fff0d5;
+    border: 1px solid #f0d5a8;
     border-radius: 12px;
-
-    padding: 18px;
-    margin: 16px 0;
-
-    color: var(--primary-dark);
-
-    font-size: 18px;
-    font-weight: 700;
-    line-height: 1.8;
-
-    text-align: center;
+    padding: 10px 13px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s ease;
 }
 
-/* 13. FAQ */
+.guide-grid a:hover {
+    background: #ffe0b2;
+    transform: translateY(-2px);
+}
+
+/* MANTRA, PRAYER AND QUOTE BOXES */
+
+.mantra-box,
+.prayer-box,
+.quote-box {
+    background: #fff0d5;
+    border-left: 4px solid #e9a52b;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 14px 0;
+}
+
+.mantra-box p,
+.prayer-box p,
+.quote-box p {
+    margin-bottom: 5px;
+}
+
+/* FAQ */
 
 .faq-item {
-    background: var(--cream);
+    border-bottom: 1px solid #efd8b5;
+    padding: 14px 0;
+}
 
-    padding: 17px;
-    margin: 14px 0;
-
-    border: 1px solid var(--border);
-    border-radius: 12px;
+.faq-item:last-child {
+    border-bottom: none;
 }
 
 .faq-item h3 {
     margin-top: 0;
-    color: var(--primary-dark);
 }
 
-/* 14. BUTTONS */
+/* RELATED PAGES */
 
-button,
-.share-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    min-height: 46px;
-
-    border: 1px solid var(--primary-dark);
-
-    background: var(--primary);
-    color: var(--white);
-
-    padding: 11px 22px;
-
-    border-radius: 28px;
-
-    font-family: inherit;
-    font-size: 15px;
-    font-weight: 700;
-
-    cursor: pointer;
-    margin: 8px 5px;
+.related-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 12px;
 }
 
-button:hover,
-.share-btn:hover {
-    background: var(--primary-dark);
-}
-
-/* 15. SHARE STATUS */
-
-#shareStatus {
-    color: var(--primary-dark);
-    font-weight: 600;
-    margin-top: 8px;
-}
-
-/* 16. BACK HOME */
-
-.back-home {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    min-height: 46px;
-
-    background: linear-gradient(
-        135deg,
-        #ff8c00,
-        #ffc266
-    );
-
-    color: var(--text);
-
-    padding: 12px 24px;
-
-    border: 1px solid var(--gold);
-    border-radius: 28px;
-
-    font-weight: 700;
+.related-links a {
+    background: #fff0d5;
+    border: 1px solid #f0d5a8;
+    border-radius: 12px;
+    padding: 13px;
     text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s ease;
 }
 
-.back-home:hover {
-    background: #ffc266;
-    color: var(--primary-dark);
+.related-links a:hover {
+    background: #ffe0b2;
+    transform: translateY(-2px);
 }
 
-/* 17. FOOTER */
+/* ACTION BUTTONS */
 
-.site-footer {
-    background: #5b2600;
-    color: var(--white);
-
-    text-align: center;
-
-    padding: 25px 14px;
-    margin-top: 35px;
-}
-
-.site-footer p {
-    color: var(--white);
-    margin: 6px 0;
-    font-size: 14px;
-}
-
-.site-footer nav {
+.action-buttons {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-
-    gap: 8px;
-
-    background: transparent;
-    padding: 14px 5px 5px;
+    gap: 12px;
+    margin: 20px 0;
 }
 
-.site-footer nav a {
+.action-buttons button,
+.action-buttons a {
     display: inline-block;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 20px;
+    background: #a84300;
+    color: #fff8e8;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
 
-    color: var(--white);
+.action-buttons button:hover,
+.action-buttons a:hover {
+    background: #702900;
+    transform: translateY(-2px);
+}
 
+/* FOOTER */
+
+.site-footer {
+    background: #702900;
+    color: #fff8e8;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.site-footer a {
+    color: #ffdc91;
+    text-decoration: none;
+    margin: 5px 8px;
+    display: inline-block;
+}
+
+.site-footer a:hover {
     text-decoration: underline;
-    text-underline-offset: 4px;
-
-    padding: 6px 8px;
-    font-size: 14px;
 }
 
-.site-footer nav a:hover {
-    color: #ffd28a;
-}
-
-/* 18. BACK TO TOP */
+/* BACK TO TOP */
 
 .back-to-top {
     position: fixed;
-    right: 18px;
-    bottom: 20px;
-
-    z-index: 999;
-
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    min-height: 44px;
-
-    background: var(--primary);
-    color: var(--white);
-
-    padding: 10px 15px;
-    border-radius: 25px;
-
-    font-size: 14px;
-    font-weight: 700;
-
+    right: 16px;
+    bottom: 18px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #a84300;
+    color: white;
     text-decoration: none;
-
-    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    z-index: 999;
 }
 
-.back-to-top:hover {
-    background: var(--primary-dark);
-}
-
-/* 19. ACCESSIBILITY */
-
-a:focus-visible,
-button:focus-visible {
-    outline: 3px solid #d18a00;
-    outline-offset: 4px;
-}
-
-/* 20. IMAGES */
-
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
-
-/* 21. MOBILE */
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
 
-    html {
-        scroll-padding-top: 110px;
-    }
-
-    .main-header {
-        padding: 22px 12px;
-    }
-
-    .main-header h1 {
-        font-size: 23px;
-    }
-
-    .main-header p {
-        font-size: 14px;
-    }
-
     .main-navigation {
-        gap: 5px;
-        padding: 8px 5px;
-    }
-
-    .main-navigation a {
-        min-height: 42px;
-        font-size: 13px;
-        padding: 8px 11px;
-    }
-
-    .breadcrumb {
-        width: 94%;
-        margin-top: 12px;
-        font-size: 13px;
-    }
-
-    main {
-        width: 94%;
-        margin: 18px auto;
-    }
-
-    section {
-        padding: 17px;
-        margin-bottom: 16px;
-        border-radius: 15px;
-    }
-
-    section h2 {
-        font-size: 20px;
-    }
-
-    section h3 {
-        font-size: 17px;
-    }
-
-    section p,
-    section li {
-        font-size: 15px;
-        line-height: 1.9;
-    }
-
-    section blockquote {
-        font-size: 16px;
-        padding: 15px;
-    }
-
-    .hero {
-        padding: 23px 14px;
-    }
-
-    .hero h2 {
-        font-size: 22px;
-    }
-
-    .back-to-top {
-        right: 12px;
-        bottom: 12px;
-    }
-}
-
-/* 22. SMALL MOBILE */
-
-@media (max-width: 360px) {
-
-    .main-header h1 {
-        font-size: 21px;
+        gap: 8px 13px;
+        padding: 11px 6px;
     }
 
     .main-navigation a {
         font-size: 12px;
-        padding: 7px 9px;
     }
 
-    section {
-        padding: 14px;
+    .content-guide,
+    .content-section {
+        padding: 17px;
     }
 
-    section h2 {
-        font-size: 19px;
+    .content-guide h2,
+    .content-section h2 {
+        font-size: 21px;
+    }
+
+    .hero {
+        padding: 23px 15px;
+    }
+
+    .guide-grid,
+    .related-links {
+        grid-template-columns: 1fr;
+    }
+
+    .action-buttons button,
+    .action-buttons a {
+        font-size: 14px;
     }
 }
 
-/* 23. REDUCED MOTION */
+/* ACCESSIBILITY */
 
-@media (prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms;
-        animation-iteration-count: 1;
-        transition-duration: 0.01ms;
-    }
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #e9a52b;
+    outline-offset: 3px;
 }
