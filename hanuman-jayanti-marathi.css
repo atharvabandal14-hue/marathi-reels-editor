@@ -1,0 +1,517 @@
+/* =========================================
+   MARATHI REELS EDITOR
+   HANUMAN JAYANTI SPECIAL PAGE
+   PREMIUM DEVOTIONAL DESIGN
+========================================= */
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: "Noto Sans Devanagari", Arial, sans-serif;
+    background: #fff8e8;
+    color: #4a2000;
+    line-height: 1.8;
+}
+
+/* HERO HEADER */
+
+.hero {
+    background: linear-gradient(135deg, #a84300, #ff8c00, #ffc266);
+    color: #fff;
+    text-align: center;
+    padding: 55px 18px;
+    border-radius: 0 0 35px 35px;
+    box-shadow: 0 5px 20px rgba(100, 45, 0, 0.18);
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero-symbol {
+    display: block;
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.hero-subtitle {
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(27px, 5vw, 43px);
+    line-height: 1.5;
+    margin: 12px 0;
+    color: #fff;
+}
+
+.hero-description {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.hero-line {
+    width: 100px;
+    height: 3px;
+    background: #ffe5a3;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.hero-message {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* QUICK NAVIGATION */
+
+.quick-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding: 12px 10px;
+    background: #fff1d6;
+    border-bottom: 1px solid #edc58a;
+    box-shadow: 0 3px 10px rgba(74, 32, 0, 0.08);
+}
+
+.quick-nav a {
+    text-decoration: none;
+    color: #8b3500;
+    background: #fff;
+    border: 1px solid #edb45e;
+    border-radius: 30px;
+    padding: 6px 15px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.quick-nav a:hover {
+    background: #a84300;
+    color: #fff;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 92%;
+    max-width: 950px;
+    margin: 30px auto;
+}
+
+/* SECTION CARDS */
+
+.section-card {
+    background: #fffdf7;
+    padding: 27px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    border: 1px solid #f0d5a8;
+    box-shadow: 0 5px 18px rgba(100, 50, 0, 0.07);
+}
+
+.section-icon {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.section-card h2 {
+    color: #a84300;
+    font-size: 25px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.section-card p {
+    font-size: 16px;
+    margin-bottom: 13px;
+    color: #4a2000;
+}
+
+.intro {
+    border-top: 5px solid #ff8c00;
+}
+
+/* LIST */
+
+.devotional-list {
+    padding-left: 24px;
+    margin-top: 15px;
+}
+
+.devotional-list li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+/* PUJA STEPS */
+
+.steps {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.step {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    padding: 15px;
+    background: #fff3df;
+    border-radius: 14px;
+    border-left: 4px solid #ff8c00;
+}
+
+.step > span {
+    min-width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: #a84300;
+    color: #fff;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.step h3 {
+    color: #923700;
+    font-size: 18px;
+    margin-bottom: 3px;
+}
+
+.step p {
+    margin: 0;
+}
+
+.note {
+    background: #fff1d6;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 20px !important;
+}
+
+/* MANTRA */
+
+.mantra-section {
+    background: linear-gradient(135deg, #fff1d6, #fffdf7);
+}
+
+.mantra-box {
+    text-align: center;
+    background: #fff;
+    border: 1px solid #edb45e;
+    border-radius: 15px;
+    padding: 20px 12px;
+    margin: 15px 0;
+}
+
+.mantra-text {
+    font-size: 23px !important;
+    font-weight: bold;
+    color: #a84300 !important;
+}
+
+.mantra-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* CONTENT LINKS */
+
+.content-links {
+    display: grid;
+    gap: 13px;
+}
+
+.content-links a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    background: #fff3df;
+    border: 1px solid #f0d0a0;
+    border-radius: 14px;
+    color: #4a2000;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.content-links a > span {
+    font-size: 30px;
+}
+
+.content-links a h3 {
+    color: #a84300;
+    font-size: 17px;
+}
+
+.content-links a p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.content-links a:hover {
+    background: #ffe3b6;
+    transform: translateY(-2px);
+}
+
+/* WISHES */
+
+.wishes-section {
+    background: #fff5e5;
+}
+
+.wish-card {
+    background: #fff;
+    border: 1px solid #efc47d;
+    border-left: 5px solid #ff8c00;
+    border-radius: 13px;
+    padding: 18px;
+    margin: 15px 0;
+}
+
+.wish-card p {
+    font-weight: 600;
+    margin: 0;
+}
+
+/* QUOTE */
+
+.quote {
+    background: #fff1d6;
+    border-left: 5px solid #a84300;
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 21px;
+    font-weight: bold;
+    color: #923700;
+    margin: 15px 0;
+}
+
+/* FAQ */
+
+.faq-section details {
+    background: #fff3df;
+    border: 1px solid #efd0a0;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 12px 0;
+}
+
+.faq-section summary {
+    cursor: pointer;
+    color: #923700;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.faq-section details p {
+    margin: 12px 0 0;
+}
+
+/* CLOSING */
+
+.closing-section {
+    text-align: center;
+    background: linear-gradient(135deg, #a84300, #ff8c00);
+    color: #fff;
+    border-radius: 22px;
+    padding: 35px 20px;
+    margin: 30px 0;
+}
+
+.closing-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.closing-section p {
+    margin-bottom: 15px;
+}
+
+.home-link {
+    display: inline-block;
+    text-decoration: none;
+    color: #8b3500;
+    background: #fff3d8;
+    padding: 11px 24px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #4a2000;
+    color: #fff1d6;
+    text-align: center;
+    padding: 22px 10px;
+    font-size: 14px;
+}
+
+/* FLOATING BUTTONS */
+
+.floating-actions {
+    position: fixed;
+    right: 15px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    z-index: 2000;
+}
+
+.action-btn {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+    text-decoration: none;
+    cursor: pointer;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    transform: scale(1.1);
+}
+
+.home-btn {
+    background: #a84300;
+}
+
+.share-btn {
+    background: #d98b00;
+}
+
+.whatsapp-btn {
+    background: #168b45;
+}
+
+.top-btn {
+    background: #4a2000;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 38px 15px;
+        border-radius: 0 0 25px 25px;
+    }
+
+    .hero-symbol {
+        font-size: 40px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-message {
+        font-size: 19px;
+    }
+
+    .quick-nav {
+        gap: 6px;
+        padding: 9px 5px;
+    }
+
+    .quick-nav a {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .section-card {
+        padding: 19px 16px;
+        border-radius: 16px;
+        margin-bottom: 18px;
+    }
+
+    .section-card h2 {
+        font-size: 21px;
+    }
+
+    .section-card p {
+        font-size: 15px;
+    }
+
+    .step {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .step h3 {
+        font-size: 16px;
+    }
+
+    .mantra-text {
+        font-size: 19px !important;
+    }
+
+    .quote {
+        font-size: 18px;
+    }
+
+    .floating-actions {
+        right: 10px;
+        bottom: 15px;
+        gap: 9px;
+    }
+
+    .action-btn {
+        width: 43px;
+        height: 43px;
+        font-size: 19px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
