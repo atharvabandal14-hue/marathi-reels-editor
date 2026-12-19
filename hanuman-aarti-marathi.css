@@ -1,0 +1,370 @@
+/* =====================================
+   MARATHI REELS EDITOR
+   SHRI HANUMAN AARTI
+   PREMIUM DEVOTIONAL DESIGN
+   MOBILE RESPONSIVE
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #fff8e8;
+    --cream-dark: #fff0d5;
+    --primary: #a84300;
+    --primary-dark: #702900;
+    --orange: #ff8c00;
+    --gold: #e9a52b;
+    --text: #4a2000;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.9;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #a84300,
+        #ff8c00,
+        #ffc266
+    );
+    color: white;
+    text-align: center;
+    padding: 55px 18px;
+    border-radius: 0 0 35px 35px;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.om {
+    font-size: 42px;
+}
+
+.top-line {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #fff5df;
+}
+
+.hero h1 {
+    font-size: clamp(27px, 5vw, 42px);
+    margin: 10px 0;
+    font-weight: 800;
+}
+
+.subtitle {
+    font-size: 17px;
+    color: #fff4dc;
+}
+
+.hero-text {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+
+.quick-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px 10px;
+    background: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.quick-nav a {
+    text-decoration: none;
+    color: white;
+    background: var(--primary);
+    padding: 7px 17px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* MAIN */
+
+.container {
+    width: min(100% - 30px, 900px);
+    margin: 25px auto;
+}
+
+.card {
+    background: #fffdf7;
+    padding: 25px;
+    margin-bottom: 22px;
+    border: 1px solid #f0d5a8;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(100, 55, 0, 0.07);
+}
+
+.card h2 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 12px;
+}
+
+/* AARTI */
+
+.aarti-card {
+    background: linear-gradient(
+        145deg,
+        #fff5dc,
+        #ffffff
+    );
+    border: 2px solid var(--gold);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.section-heading span {
+    font-size: 35px;
+}
+
+.section-heading h2 {
+    margin-top: 5px;
+}
+
+.aarti-verses {
+    text-align: center;
+}
+
+.aarti-verses p {
+    white-space: pre-line;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 2.1;
+    padding: 16px 8px;
+    margin: 15px 0;
+    border-bottom: 1px dashed #e5b65c;
+}
+
+.note {
+    background: var(--cream-dark);
+    border-left: 4px solid var(--gold);
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* IMPORTANCE LIST */
+
+.card ul {
+    padding-left: 23px;
+}
+
+.card li {
+    margin-bottom: 10px;
+}
+
+/* RELATED LINKS */
+
+.related-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.related-links a {
+    display: block;
+    text-decoration: none;
+    color: var(--primary);
+    background: var(--cream-dark);
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #edca8d;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.related-links a:hover {
+    background: #ffe0ad;
+    transform: translateY(-2px);
+}
+
+/* FAQ */
+
+details {
+    padding: 15px;
+    margin: 12px 0;
+    background: var(--cream-dark);
+    border-radius: 12px;
+    border: 1px solid #efd09c;
+}
+
+summary {
+    color: var(--primary-dark);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    padding-top: 12px;
+}
+
+/* GEO INFORMATION */
+
+.location-info {
+    background: #fff0d5;
+    border-radius: 15px;
+    padding: 18px;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--primary-dark);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+/* FLOATING BUTTONS */
+
+.action-buttons {
+    position: fixed;
+    right: 12px;
+    bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    z-index: 999;
+}
+
+.action-btn {
+    border: none;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+    font-family: inherit;
+}
+
+.home-btn {
+    background: var(--primary);
+}
+
+.top-btn {
+    background: #754000;
+}
+
+.share-btn {
+    background: #d18b00;
+}
+
+.whatsapp-btn {
+    background: #168b45;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 38px 14px;
+    }
+
+    .container {
+        width: calc(100% - 22px);
+        margin: 17px auto;
+    }
+
+    .card {
+        padding: 18px 15px;
+        border-radius: 16px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    .aarti-verses p {
+        font-size: 16px;
+        line-height: 2;
+    }
+
+    .quick-nav {
+        gap: 7px;
+        padding: 11px 5px;
+    }
+
+    .quick-nav a {
+        padding: 6px 11px;
+        font-size: 12px;
+    }
+
+    .related-links {
+        grid-template-columns: 1fr;
+    }
+
+    .action-buttons {
+        right: 8px;
+        bottom: 12px;
+        gap: 7px;
+    }
+
+    .action-btn {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #d18b00;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms;
+    }
+}
