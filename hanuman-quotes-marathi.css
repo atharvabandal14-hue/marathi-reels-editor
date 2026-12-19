@@ -1,0 +1,514 @@
+
+/* =========================================
+   HANUMAN BHAKTI SUVICHAR
+   MARATHI REELS EDITOR
+   PREMIUM DEVOTIONAL DESIGN
+========================================= */
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    background: #fff8e8;
+    color: #4a2000;
+    line-height: 1.85;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* HEADER */
+
+.hero {
+    text-align: center;
+    padding: 55px 20px 45px;
+    background: linear-gradient(135deg, #ff8500, #ffc266);
+    color: #4a2000;
+    border-bottom: 5px solid #a84300;
+}
+
+.hero-symbol {
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.sanskrit {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(26px, 5vw, 39px);
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.hero-description {
+    max-width: 680px;
+    margin: auto;
+    font-size: 16px;
+}
+
+.hero-tag {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 19px;
+    background: #fff8e8;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+
+.page-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+    background: #a84300;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.page-nav a {
+    text-decoration: none;
+    color: #fff;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.page-nav a:hover {
+    background: #ffcc80;
+    color: #4a2000;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding: 15px 4%;
+    background: #fff1d6;
+    border-bottom: 1px solid #edcf9e;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #a84300;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb span[aria-hidden="true"] {
+    color: #b47730;
+}
+
+.breadcrumb [aria-current="page"] {
+    color: #4a2000;
+    font-weight: 600;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: min(1100px, 92%);
+    margin: auto;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    text-align: center;
+    padding: 40px 15px 30px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #a84300;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.intro h2 {
+    color: #a84300;
+    font-size: 27px;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.intro p {
+    max-width: 850px;
+    margin: 0 auto 14px;
+    font-size: 16px;
+}
+
+/* SECTION TITLES */
+
+.section-title {
+    text-align: center;
+    font-size: 27px;
+    color: #a84300;
+    margin: 25px 0 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #704321;
+    margin-bottom: 28px;
+}
+
+/* QUOTE GRID */
+
+.quote-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.quote-card {
+    background: #fff;
+    border: 1px solid #f0c58d;
+    border-left: 5px solid #e98a00;
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0 5px 15px #6c350015;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.quote-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #6c350025;
+}
+
+.quote-number {
+    color: #a84300;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.quote-card h3 {
+    font-size: 19px;
+    color: #873700;
+    margin: 12px 0 8px;
+}
+
+.quote-card p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.quote-card button {
+    background: #a84300;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 9px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.quote-card button:hover {
+    background: #e87800;
+}
+
+/* SPECIAL MESSAGE */
+
+.special-message {
+    text-align: center;
+    margin: 45px 0;
+    padding: 35px 22px;
+    background: linear-gradient(135deg, #ffe0b2, #fff1d6);
+    border: 2px solid #e9a52b;
+    border-radius: 20px;
+}
+
+.message-symbol {
+    font-size: 35px;
+}
+
+.special-message h2 {
+    color: #a84300;
+    margin: 10px 0 15px;
+    font-size: 25px;
+}
+
+.special-message p {
+    max-width: 760px;
+    margin: auto;
+}
+
+.special-message h3 {
+    margin-top: 18px;
+    color: #a84300;
+}
+
+/* INFORMATION */
+
+.info-section {
+    padding: 28px 5px;
+    margin-bottom: 20px;
+}
+
+.info-section h2 {
+    color: #a84300;
+    margin-bottom: 20px;
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+.info-section p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.learning-card {
+    background: #fff;
+    border: 1px solid #efd2a6;
+    border-radius: 13px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.learning-card h3 {
+    color: #a84300;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.learning-card p {
+    margin-bottom: 0;
+}
+
+/* RELATED LINKS */
+
+.related {
+    padding: 25px;
+    background: #fff1d6;
+    border: 1px solid #eed0a3;
+    border-radius: 18px;
+    margin: 30px 0;
+}
+
+.related h2 {
+    color: #a84300;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.related a {
+    display: block;
+    color: #873700;
+    text-decoration: none;
+    padding: 11px 0;
+    font-weight: bold;
+    border-bottom: 1px solid #e9c99f;
+}
+
+.related a:last-child {
+    border-bottom: none;
+}
+
+.related a:hover {
+    color: #e87800;
+}
+
+/* FAQ */
+
+.faq-section {
+    padding: 25px 0;
+    margin-bottom: 25px;
+}
+
+.faq-section h2 {
+    color: #a84300;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.faq-section details {
+    background: #fff;
+    border: 1px solid #e9c99f;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+}
+
+.faq-section summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #873700;
+}
+
+.faq-section details p {
+    margin-top: 12px;
+}
+
+/* BOTTOM BUTTONS */
+
+.bottom-share {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px 0 40px;
+}
+
+.bottom-share button,
+.bottom-share a {
+    display: inline-block;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #a84300;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bottom-share button:hover,
+.bottom-share a:hover {
+    background: #e87800;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    background: #a84300;
+    color: white;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* GO TO TOP */
+
+#topButton {
+    display: none;
+    position: fixed;
+    right: 18px;
+    bottom: 20px;
+    z-index: 200;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #a84300;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 12px #0003;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 38px 15px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .page-nav {
+        gap: 5px;
+        padding: 9px 5px;
+    }
+
+    .page-nav a {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .breadcrumb {
+        font-size: 12px;
+        gap: 6px;
+        padding: 12px;
+    }
+
+    .quote-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .quote-card {
+        padding: 20px;
+    }
+
+    .intro h2,
+    .section-title {
+        font-size: 22px;
+    }
+
+    .special-message {
+        padding: 25px 17px;
+    }
+
+    .related {
+        padding: 20px;
+    }
+
+    .info-section h2,
+    .faq-section h2 {
+        font-size: 22px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .quote-card {
+        transition: none;
+    }
+
+}
