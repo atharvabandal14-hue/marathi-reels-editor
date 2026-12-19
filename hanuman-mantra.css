@@ -1,0 +1,477 @@
+
+/* ======================================
+   MARATHI REELS EDITOR
+   HANUMAN MANTRA PREMIUM CSS
+====================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #fff8e8;
+    --cream-dark: #fff0d5;
+    --primary: #a84300;
+    --primary-dark: #702900;
+    --orange: #ff8c00;
+    --gold: #e9a52b;
+    --text: #4a2000;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+/* HEADER */
+
+.site-header {
+    background: linear-gradient(135deg, #a84300, #ffad42);
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.brand span {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.brand strong {
+    font-size: 25px;
+}
+
+.brand small {
+    font-size: 13px;
+}
+
+/* NAVIGATION */
+
+.main-navigation {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #fff0d5;
+    border-bottom: 2px solid var(--gold);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.main-navigation a {
+    text-decoration: none;
+    color: var(--primary-dark);
+    font-weight: bold;
+    font-size: 14px;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+.main-navigation a:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* MAIN */
+
+.page-content {
+    width: min(900px, calc(100% - 28px));
+    margin: auto;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    padding: 15px 0;
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    margin: 10px 0 25px;
+    background: linear-gradient(135deg, #fff0d5, #ffe0b2);
+    border: 1px solid var(--gold);
+    border-radius: 24px;
+}
+
+.hero-icon {
+    font-size: 48px;
+}
+
+.subtitle {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.hero h1 {
+    color: var(--primary-dark);
+    font-size: clamp(25px, 5vw, 36px);
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+.hero p {
+    margin: 10px auto;
+    max-width: 650px;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 15px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    padding: 11px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* CONTENT */
+
+.content-section {
+    margin: 25px 0;
+    padding: 24px;
+    background: #fffdf7;
+    border: 1px solid #f0d9b5;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(100, 50, 0, 0.05);
+}
+
+.content-section h2 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.content-section p {
+    margin-bottom: 12px;
+}
+
+.content-section ul,
+.content-section ol {
+    padding-left: 24px;
+}
+
+.content-section li {
+    padding: 4px 0;
+}
+
+/* MANTRA CARD */
+
+.mantra-card {
+    margin-top: 20px;
+    padding: 22px;
+    background: linear-gradient(145deg, #fff8e8, #fff0d5);
+    border: 1px solid #e9bd72;
+    border-left: 5px solid var(--orange);
+    border-radius: 16px;
+}
+
+.number {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    font-size: 12px;
+    padding: 4px 13px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.mantra-card h3 {
+    font-size: 20px;
+    color: var(--primary-dark);
+    margin: 12px 0;
+}
+
+.mantra {
+    text-align: center;
+    background: #fffdf7;
+    padding: 18px 10px;
+    margin: 15px 0;
+    border-radius: 12px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #8b3100;
+    line-height: 2;
+}
+
+.meaning {
+    padding: 12px;
+    background: #fffdf7;
+    border-radius: 10px;
+}
+
+.copy-btn {
+    border: none;
+    background: var(--primary);
+    color: white;
+    padding: 10px 18px;
+    margin-top: 12px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.copy-btn:hover {
+    background: var(--primary-dark);
+}
+
+/* NOTE */
+
+.note {
+    border-top: 1px solid #e9bd72;
+    padding-top: 12px;
+    color: #72543b;
+    font-size: 13px;
+}
+
+/* FAQ */
+
+.faq-section details {
+    background: var(--cream);
+    border: 1px solid #e9bd72;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 12px;
+}
+
+.faq-section summary {
+    color: var(--primary-dark);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-section details p {
+    margin-top: 10px;
+}
+
+/* RELATED LINKS */
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.related-grid a {
+    background: var(--cream-dark);
+    border: 1px solid #e9bd72;
+    color: var(--primary-dark);
+    text-decoration: none;
+    text-align: center;
+    padding: 15px 8px;
+    border-radius: 13px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.related-grid a:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* SHARE SECTION */
+
+.share-section {
+    text-align: center;
+    padding: 30px 15px;
+    margin: 30px 0;
+    background: linear-gradient(135deg, #ff8c00, #ffc266);
+    border-radius: 22px;
+    color: white;
+}
+
+.share-section h2 {
+    font-size: 23px;
+}
+
+.share-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.whatsapp-btn,
+.share-btn {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.whatsapp-btn {
+    background: #168b48;
+    color: white;
+}
+
+.share-btn {
+    background: white;
+    color: var(--primary-dark);
+}
+
+/* BACK HOME */
+
+.back-home {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.back-home a {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--primary);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #702900;
+    color: white;
+    text-align: center;
+    padding: 25px 12px;
+    font-size: 13px;
+}
+
+.site-footer a {
+    color: #ffe0a8;
+    text-decoration: none;
+    margin: 0 3px;
+}
+
+/* GO TO TOP */
+
+#backToTop {
+    position: fixed;
+    right: 18px;
+    bottom: 20px;
+    height: 46px;
+    width: 46px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 200;
+    transition: 0.2s;
+}
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .brand strong {
+        font-size: 21px;
+    }
+
+    .main-navigation {
+        gap: 5px;
+        padding: 8px 4px;
+    }
+
+    .main-navigation a {
+        font-size: 12px;
+        padding: 6px 8px;
+    }
+
+    .page-content {
+        width: calc(100% - 20px);
+    }
+
+    .hero {
+        padding: 28px 12px;
+    }
+
+    .content-section {
+        padding: 17px 13px;
+    }
+
+    .content-section h2 {
+        font-size: 20px;
+    }
+
+    .mantra-card {
+        padding: 15px 12px;
+    }
+
+    .mantra-card h3 {
+        font-size: 18px;
+    }
+
+    .mantra {
+        font-size: 19px;
+        padding: 14px 5px;
+    }
+
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .share-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .whatsapp-btn,
+    .share-btn {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none;
+    }
+}
