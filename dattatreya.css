@@ -522,3 +522,90 @@ summary:focus-visible {
         transition: none;
     }
 }
+/* GURUDEV DATTA CATEGORY CARD */
+
+.category-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(145deg, #fff8e8, #ffedcf);
+    border: 1px solid #e9a52b;
+    border-radius: 20px;
+    padding: 25px 18px;
+    gap: 12px;
+    box-shadow: 0 5px 15px rgba(168, 67, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ICON */
+
+.category-icon {
+    font-size: 38px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* TITLE */
+
+.category-title {
+    color: #a84300;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+/* DESCRIPTION */
+
+.category-description {
+    color: #4a2000;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* READ MORE */
+
+.category-link {
+    display: inline-block;
+    color: #a84300;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+/* HOVER */
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(168, 67, 0, 0.16);
+    border-color: #a84300;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .category-card {
+        padding: 20px 14px;
+        border-radius: 17px;
+    }
+
+    .category-icon {
+        font-size: 32px;
+    }
+
+    .category-title {
+        font-size: 19px;
+    }
+
+    .category-description {
+        font-size: 14px;
+    }
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.category-card:focus-visible {
+    outline: 3px solid #a84300;
+    outline-offset: 4px;
+}
