@@ -628,3 +628,29 @@ button:focus-visible {
         animation-duration: 0.01ms;
     }
 }
+.swami-bhakti-image {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 12px;
+    background: #fff1d6;
+    border: 2px solid #e9a52b;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(120, 60, 0, 0.15);
+}
+
+.swami-bhakti-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.swami-bhakti-image p {
+    color: #a84300;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 14px 0 5px;
+}
