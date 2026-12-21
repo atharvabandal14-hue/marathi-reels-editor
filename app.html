@@ -7,325 +7,742 @@
   <meta name="theme-color" content="#a84300">
 
   <title>Marathi Reels Editor App | भक्ती संग्रह</title>
-
-  <meta name="description" content="Marathi Reels Editor App - मराठी भक्तीमय Reels, Status, आरती, मंत्र आणि सुविचार.">
+  <meta name="description" content="स्वामी समर्थ, गणपती बाप्पा, हनुमान, विठ्ठल माऊली आणि गुरुदेव दत्त भक्ती संग्रह. आरती, मंत्र, अभंग, सुविचार आणि मंदिर माहिती.">
 
   <link rel="stylesheet" href="app.css">
-
   <link rel="manifest" href="app-manifest.json">
   <link rel="icon" href="app-icon.svg" type="image/svg+xml">
 </head>
 
 <body>
 
-  <!-- HEADER -->
-  <header class="app-header">
-    <a href="app.html" class="brand">
-      <div class="brand-logo">🪔</div>
-      <div class="brand-text">
-        <h1>Marathi Reels Editor</h1>
-        <p>॥ श्री स्वामी समर्थ ॥</p>
-      </div>
+<!-- HEADER -->
+<header class="app-header">
+  <a href="#home" class="brand" data-screen="home">
+    <div class="brand-logo">🪔</div>
+    <div class="brand-text">
+      <h1>Marathi Reels Editor</h1>
+      <p>॥ श्री स्वामी समर्थ ॥</p>
+    </div>
+  </a>
+
+  <button class="install-btn" id="installBtn">
+    ⬇ Install
+  </button>
+</header>
+
+<main class="container">
+
+<!-- HOME -->
+<section id="home" class="screen active">
+
+  <div class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">🙏 भक्ती • श्रद्धा • अध्यात्म</span>
+      <h2>भक्तीचा सुंदर अनुभव</h2>
+      <p>आरती, मंत्र, Reels, Status आणि मंदिर दर्शन.</p>
+      <a href="#bhakti" class="hero-btn" data-screen="bhakti">
+        भक्ती संग्रह पाहा →
+      </a>
+    </div>
+    <div class="hero-symbol">🪔</div>
+  </div>
+
+  <div class="daily-quote">
+    <span>✨ आजचा सुविचार</span>
+    <h2>भिऊ नकोस, मी तुझ्या पाठीशी आहे.</h2>
+    <p>॥ श्री स्वामी समर्थ ॥</p>
+  </div>
+
+  <div class="section-heading">
+    <div>
+      <span class="small-label">EXPLORE</span>
+      <h2>आमचे भक्ती विभाग</h2>
+    </div>
+    <span class="heading-icon">🙏</span>
+  </div>
+
+  <div class="category-grid">
+
+    <a href="#swami" class="category-card" data-screen="swami">
+      <div class="category-icon">🙏</div>
+      <h3>स्वामी समर्थ</h3>
+      <p>स्वामी भक्ती संग्रह</p>
+      <span class="card-arrow">→</span>
     </a>
 
-    <button class="install-btn" id="installBtn">
-      ⬇ Install
+    <a href="#ganpati" class="category-card" data-screen="ganpati">
+      <div class="category-icon">🐘</div>
+      <h3>गणपती बाप्पा</h3>
+      <p>आरती आणि मंत्र</p>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <a href="#hanuman" class="category-card" data-screen="hanuman">
+      <div class="category-icon">🚩</div>
+      <h3>श्री हनुमान</h3>
+      <p>हनुमान भक्ती</p>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <a href="#vitthal" class="category-card" data-screen="vitthal">
+      <div class="category-icon">🙏</div>
+      <h3>विठ्ठल माऊली</h3>
+      <p>अभंग आणि भक्ती</p>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <a href="#datta" class="category-card" data-screen="datta">
+      <div class="category-icon">🕉️</div>
+      <h3>गुरुदेव दत्त</h3>
+      <p>दत्त भक्ती संग्रह</p>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <a href="#temples" class="category-card" data-screen="temples">
+      <div class="category-icon">🏛️</div>
+      <h3>११ मारुती मंदिरे</h3>
+      <p>मंदिर दर्शन आणि माहिती</p>
+      <span class="card-arrow">→</span>
+    </a>
+
+  </div>
+
+  <div class="instagram-banner">
+    <div>
+      <h3>आमच्यासोबत जोडले जा</h3>
+      <p>Instagram वर भक्तीमय Reels पाहा.</p>
+    </div>
+    <a href="https://www.instagram.com/marathi_reels_editor__bhakti/"
+       target="_blank" rel="noopener">Follow →</a>
+  </div>
+
+</section>
+
+
+<!-- ALL BHAKTI -->
+<section id="bhakti" class="screen">
+
+  <div class="page-banner">
+    <span>🪔</span>
+    <h2>भक्ती संग्रह</h2>
+    <p>तुमच्या आवडत्या देवतेची भक्ती करा.</p>
+  </div>
+
+  <div class="category-grid">
+
+    <a href="#swami" data-screen="swami" class="category-card">
+      <div class="category-icon">🙏</div>
+      <h3>श्री स्वामी समर्थ</h3>
+    </a>
+
+    <a href="#temples" data-screen="temples" class="category-card">
+      <div class="category-icon">🏛️</div>
+      <h3>स्वामी ११ मंदिरे</h3>
+    </a>
+
+    <a href="#ganpati" data-screen="ganpati" class="category-card">
+      <div class="category-icon">🐘</div>
+      <h3>गणपती बाप्पा</h3>
+    </a>
+
+    <a href="#hanuman" data-screen="hanuman" class="category-card">
+      <div class="category-icon">🚩</div>
+      <h3>श्री हनुमान</h3>
+    </a>
+
+    <a href="#vitthal" data-screen="vitthal" class="category-card">
+      <div class="category-icon">🙏</div>
+      <h3>विठ्ठल माऊली</h3>
+    </a>
+
+    <a href="#datta" data-screen="datta" class="category-card">
+      <div class="category-icon">🕉️</div>
+      <h3>गुरुदेव दत्त</h3>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- SWAMI -->
+<section id="swami" class="screen">
+
+  <div class="page-banner">
+    <span>🙏</span>
+    <h2>श्री स्वामी समर्थ</h2>
+    <p>अनंतकोटी ब्रह्मांडनायक राजाधिराज योगीराज</p>
+  </div>
+
+  <div class="content-card">
+    <h3>स्वामी समर्थ मंत्र</h3>
+    <p>॥ श्री स्वामी समर्थ ॥</p>
+  </div>
+
+  <div class="content-card">
+    <h3>स्वामी समर्थ संदेश</h3>
+    <p>भिऊ नकोस, मी तुझ्या पाठीशी आहे.</p>
+  </div>
+
+  <div class="category-grid">
+
+    <a href="swami-samarth.html" class="category-card">
+      <div class="category-icon">🙏</div>
+      <h3>स्वामी विशेष विभाग</h3>
+      <p>संपूर्ण स्वामी संग्रह</p>
+    </a>
+
+    <a href="swami-reels.html" class="category-card">
+      <div class="category-icon">🎬</div>
+      <h3>स्वामी Reels</h3>
+      <p>भक्तीमय व्हिडिओ</p>
+    </a>
+
+    <a href="swami-status.html" class="category-card">
+      <div class="category-icon">📱</div>
+      <h3>स्वामी Status</h3>
+      <p>भक्तीमय स्टेटस</p>
+    </a>
+
+    <a href="swami-bhakti.html" class="category-card">
+      <div class="category-icon">🪔</div>
+      <h3>स्वामी भक्ती</h3>
+      <p>भक्ती आणि उपासना</p>
+    </a>
+
+    <a href="#temples" data-screen="temples" class="category-card">
+      <div class="category-icon">🏛️</div>
+      <h3>११ स्वामी मंदिरे</h3>
+      <p>तीर्थस्थळांची माहिती</p>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- SWAMI TEMPLES -->
+<section id="temples" class="screen">
+
+  <div class="page-banner">
+    <span>🏛️</span>
+    <h2>श्री स्वामी समर्थ तीर्थस्थळे</h2>
+    <p>स्वामी समर्थांशी संबंधित पवित्र स्थळे</p>
+  </div>
+
+  <div class="content-card">
+    <h3>🙏 श्री स्वामी समर्थ</h3>
+    <p>
+      खाली स्वामी समर्थांच्या परंपरेशी संबंधित
+      मंदिर, समाधीस्थळे आणि तीर्थक्षेत्रांची माहिती दिली आहे.
+    </p>
+  </div>
+
+  <div class="temple-list">
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🙏</span>
+      <h3>१. श्री वटवृक्ष स्वामी महाराज मंदिर</h3>
+      <p>अक्कलकोट, जिल्हा सोलापूर</p>
+      <p>स्वामी समर्थांशी संबंधित प्रसिद्ध वटवृक्ष मंदिर.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🪔</span>
+      <h3>२. श्री स्वामी समर्थ समाधी मठ</h3>
+      <p>चोळाप्पा यांचे घर, अक्कलकोट</p>
+      <p>स्वामी समर्थांचे पवित्र समाधीस्थान.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🙏</span>
+      <h3>३. श्री बाळप्पा महाराज गुरुमंदिर</h3>
+      <p>अक्कलकोट, सोलापूर</p>
+      <p>बाळप्पा महाराजांशी संबंधित गुरुमंदिर.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🪔</span>
+      <h3>४. श्री स्वामी समर्थ राजेराय मठ</h3>
+      <p>अक्कलकोट, सोलापूर</p>
+      <p>अक्कलकोटमधील स्वामी समर्थांशी संबंधित मठ.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🙏</span>
+      <h3>५. अक्कलकोट निवासी श्री स्वामी समर्थ मंदिर</h3>
+      <p>अंधेरी पश्चिम, मुंबई</p>
+      <p>स्वामी समर्थ भक्तांचे प्रसिद्ध मंदिर.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🪔</span>
+      <h3>६. श्री सद्गुरु बाबा महाराज समाधी मंदिर</h3>
+      <p>शिवाजीनगर, पुणे</p>
+      <p>सद्गुरु बाबा महाराज यांचे समाधीस्थान.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🙏</span>
+      <h3>७. श्री सद्गुरु दिगंबरदास महाराज समाधी मंदिर</h3>
+      <p>शिवाजीनगर, पुणे</p>
+      <p>दिगंबरदास महाराज यांचे समाधीस्थान.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🚩</span>
+      <h3>८. श्री स्वामी समर्थ - श्री राम मंदिर</h3>
+      <p>देवरुख परिसर, डेरवण, रत्नागिरी</p>
+      <p>स्वामी समर्थ परंपरेशी संबंधित मंदिर.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🪔</span>
+      <h3>९. श्री संत सीतारामबुवा वालावलकर समाधी मंदिर</h3>
+      <p>डेरवण, रत्नागिरी</p>
+      <p>संत सीतारामबुवा यांचे समाधीस्थान.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🙏</span>
+      <h3>१०. श्री संत दिगंबरबाबा वालावलकर समाधी मंदिर</h3>
+      <p>डेरवण, रत्नागिरी</p>
+      <p>संत दिगंबरबाबा यांचे समाधीस्थान.</p>
+    </article>
+
+    <article class="content-card temple-card">
+      <span class="category-icon">🏛️</span>
+      <h3>११. श्री शिव-समर्थ गड</h3>
+      <p>डेरवण, चिपळूण परिसर, रत्नागिरी</p>
+      <p>स्वामी समर्थ परंपरेशी संबंधित पवित्र तीर्थक्षेत्र.</p>
+    </article>
+
+  </div>
+
+  <p class="copyright">
+    टीप: या यादीत मंदिरे, समाधीस्थळे आणि एक तीर्थक्षेत्र
+    समाविष्ट आहे. ही सर्व ११ स्वतंत्र मंदिरे असल्याचा दावा नाही.
+  </p>
+
+</section>
+
+
+<!-- GANPATI -->
+<section id="ganpati" class="screen">
+
+  <div class="page-banner">
+    <span>🐘</span>
+    <h2>गणपती बाप्पा</h2>
+    <p>मंगलमूर्ती मोरया!</p>
+  </div>
+
+  <div class="content-card">
+    <h3>गणपती मंत्र</h3>
+    <p>ॐ गं गणपतये नमः।</p>
+  </div>
+
+  <div class="category-grid">
+
+    <a href="ganpati.html" class="category-card">
+      <div class="category-icon">🐘</div>
+      <h3>गणपती विशेष विभाग</h3>
+      <p>संपूर्ण गणपती संग्रह</p>
+    </a>
+
+    <a href="ganpati-aarti.html" class="category-card">
+      <div class="category-icon">🪔</div>
+      <h3>गणपती आरती</h3>
+      <p>सुखकर्ता दुखहर्ता</p>
+    </a>
+
+    <a href="ganpati-atharvashirsha.html" class="category-card">
+      <div class="category-icon">📿</div>
+      <h3>गणपती अथर्वशीर्ष</h3>
+      <p>अथर्वशीर्ष पठण</p>
+    </a>
+
+    <div class="category-card">
+      <div class="category-icon">🙏</div>
+      <h3>गणपती मंत्र</h3>
+      <p>ॐ गं गणपतये नमः।</p>
+    </div>
+
+    <a href="#reels" class="category-card" data-screen="reels">
+      <div class="category-icon">🎬</div>
+      <h3>गणपती Reels</h3>
+      <p>भक्तीमय व्हिडिओ</p>
+    </a>
+
+    <a href="#status" class="category-card" data-screen="status">
+      <div class="category-icon">📱</div>
+      <h3>गणपती Status</h3>
+      <p>भक्तीमय स्टेटस</p>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- HANUMAN -->
+<section id="hanuman" class="screen">
+
+  <div class="page-banner">
+    <span>🚩</span>
+    <h2>श्री हनुमान</h2>
+    <p>जय बजरंगबली!</p>
+  </div>
+
+  <div class="content-card">
+    <h3>हनुमान मंत्र</h3>
+    <p>ॐ हं हनुमते नमः।</p>
+  </div>
+
+  <div class="category-grid">
+
+    <a href="hanuman.html" class="category-card">
+      <div class="category-icon">🚩</div>
+      <h3>हनुमान विशेष विभाग</h3>
+      <p>संपूर्ण हनुमान संग्रह</p>
+    </a>
+
+    <a href="hanuman-aarti-marathi.html" class="category-card">
+      <div class="category-icon">🪔</div>
+      <h3>हनुमान आरती</h3>
+      <p>आरती संग्रह</p>
+    </a>
+
+    <a href="hanuman-ashtak-marathi.html" class="category-card">
+      <div class="category-icon">📿</div>
+      <h3>हनुमान अष्टक</h3>
+      <p>संकटमोचन अष्टक</p>
+    </a>
+
+    <div class="category-card">
+      <div class="category-icon">📖</div>
+      <h3>हनुमान चालीसा</h3>
+      <p>चालीसा पठण</p>
+    </div>
+
+    <div class="category-card">
+      <div class="category-icon">🙏</div>
+      <h3>हनुमान मंत्र</h3>
+      <p>ॐ हं हनुमते नमः।</p>
+    </div>
+
+    <a href="#reels" class="category-card" data-screen="reels">
+      <div class="category-icon">🎬</div>
+      <h3>हनुमान Reels</h3>
+      <p>भक्तीमय व्हिडिओ</p>
+    </a>
+
+    <a href="#status" class="category-card" data-screen="status">
+      <div class="category-icon">📱</div>
+      <h3>हनुमान Status</h3>
+      <p>भक्तीमय स्टेटस</p>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- VITHUMAULI -->
+<section id="vitthal" class="screen">
+
+  <div class="page-banner">
+    <span>🙏</span>
+    <h2>श्री विठ्ठल माऊली</h2>
+    <p>जय हरी विठ्ठल!</p>
+  </div>
+
+  <div class="content-card">
+    <h3>विठ्ठल नामस्मरण</h3>
+    <p>श्री विठ्ठलाय नमः।</p>
+    <p>राम कृष्ण हरी, जय जय राम कृष्ण हरी.</p>
+  </div>
+
+  <div class="category-grid">
+
+    <a href="vithumauli.html" class="category-card">
+      <div class="category-icon">🙏</div>
+      <h3>विठ्ठल विशेष विभाग</h3>
+      <p>संपूर्ण विठ्ठल संग्रह</p>
+    </a>
+
+    <div class="category-card">
+      <div class="category-icon">🎵</div>
+      <h3>विठ्ठल अभंग</h3>
+      <p>संतांचे अभंग</p>
+    </div>
+
+    <div class="category-card">
+      <div class="category-icon">📿</div>
+      <h3>विठ्ठल मंत्र</h3>
+      <p>श्री विठ्ठलाय नमः।</p>
+    </div>
+
+    <div class="category-card">
+      <div class="category-icon">✨</div>
+      <h3>विठ्ठल सुविचार</h3>
+      <p>भक्तीमय विचार</p>
+    </div>
+
+    <a href="#reels" class="category-card" data-screen="reels">
+      <div class="category-icon">🎬</div>
+      <h3>विठ्ठल Reels</h3>
+      <p>भक्तीमय व्हिडिओ</p>
+    </a>
+
+    <a href="#status" class="category-card" data-screen="status">
+      <div class="category-icon">📱</div>
+      <h3>विठ्ठल Status</h3>
+      <p>भक्तीमय स्टेटस</p>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- GURUDEV DATTA -->
+<section id="datta" class="screen">
+
+  <div class="page-banner">
+    <span>🕉️</span>
+    <h2>श्री गुरुदेव दत्त</h2>
+    <p>दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा</p>
+  </div>
+
+  <div class="content-card">
+    <h3>श्री दत्त मंत्र</h3>
+    <p>ॐ श्री गुरुदेव दत्त।</p>
+  </div>
+
+  <div class="content-card">
+    <h3>दत्त नामस्मरण</h3>
+    <p>दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा।</p>
+  </div>
+
+  <div class="category-grid">
+
+    <div class="category-card">
+      <div class="category-icon">🪔</div>
+      <h3>दत्त आरती</h3>
+      <p>श्री दत्ताची आरती</p>
+    </div>
+
+    <div class="category-card">
+      <div class="category-icon">📿</div>
+      <h3>दत्त मंत्र</h3>
+      <p>गुरुदेव दत्त मंत्र</p>
+    </div>
+
+    <div class="category-card">
+      <div class="category-icon">📖</div>
+      <h3>श्री गुरुचरित्र</h3>
+      <p>पारायण आणि अध्याय</p>
+    </div>
+
+    <div class="category-card">
+      <div class="category-icon">🙏</div>
+      <h3>दत्त भक्ती</h3>
+      <p>गुरु उपासना</p>
+    </div>
+
+    <div class="category-card">
+      <div class="category-icon">✨</div>
+      <h3>दत्त सुविचार</h3>
+      <p>गुरुवाणी आणि विचार</p>
+    </div>
+
+    <div class="category-card">
+      <div class="category-icon">🎉</div>
+      <h3>दत्त जयंती</h3>
+      <p>उत्सव आणि माहिती</p>
+    </div>
+
+    <a href="#reels" class="category-card" data-screen="reels">
+      <div class="category-icon">🎬</div>
+      <h3>दत्त Reels</h3>
+      <p>भक्तीमय व्हिडिओ</p>
+    </a>
+
+    <a href="#status" class="category-card" data-screen="status">
+      <div class="category-icon">📱</div>
+      <h3>दत्त Status</h3>
+      <p>भक्तीमय स्टेटस</p>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- REELS -->
+<section id="reels" class="screen">
+
+  <div class="page-banner">
+    <span>🎬</span>
+    <h2>भक्तीमय Reels</h2>
+    <p>नवीन भक्तीमय व्हिडिओ पाहा.</p>
+  </div>
+
+  <div class="content-card">
+    <h3>Instagram Reels</h3>
+    <p>आमच्या Instagram पेजवर भक्तीमय Reels पाहा.</p>
+    <a class="action-btn"
+       href="https://www.instagram.com/marathi_reels_editor__bhakti/"
+       target="_blank" rel="noopener">
+      Watch Reels →
+    </a>
+  </div>
+
+</section>
+
+
+<!-- STATUS -->
+<section id="status" class="screen">
+
+  <div class="page-banner">
+    <span>📱</span>
+    <h2>भक्तीमय Status</h2>
+    <p>तुमच्या आवडत्या भक्तीचे स्टेटस शेअर करा.</p>
+  </div>
+
+  <div class="content-card">
+    <h3>आजचा भक्ती स्टेटस</h3>
+    <p id="quoteText">
+      भिऊ नकोस, मी तुझ्या पाठीशी आहे.
+      ॥ श्री स्वामी समर्थ ॥
+    </p>
+    <button class="action-btn" id="shareQuote">
+      शेअर करा ↗
     </button>
-  </header>
+  </div>
 
-  <main class="container">
+</section>
 
-    <!-- HOME -->
-    <section id="home" class="screen active">
 
-      <div class="hero">
-        <div class="hero-content">
-          <span class="hero-tag">🙏 भक्ती • श्रद्धा • अध्यात्म</span>
+<!-- SETTINGS -->
+<section id="settings" class="screen">
 
-          <h2>भक्तीचा सुंदर अनुभव</h2>
+  <div class="page-banner">
+    <span>⚙️</span>
+    <h2>Settings</h2>
+    <p>तुमचे अॅप</p>
+  </div>
 
-          <p>
-            दररोज नवीन भक्तीमय Reels, Status,
-            आरती, मंत्र आणि सुविचार.
-          </p>
+  <div class="menu-list">
+    <button id="shareApp">📤 Share App <span>→</span></button>
+    <button id="installMenu">📲 Install App <span>→</span></button>
+    <a href="index.html">🌐 Main Website <span>→</span></a>
+    <a href="about.html">ℹ️ About Us <span>→</span></a>
+    <a href="contact.html">✉️ Contact Us <span>→</span></a>
+    <a href="privacy-policy.html">🔒 Privacy Policy <span>→</span></a>
+    <a href="disclaimer.html">📄 Disclaimer <span>→</span></a>
+    <a href="terms.html">📋 Terms & Conditions <span>→</span></a>
+  </div>
 
-          <a href="#bhakti" class="hero-btn" data-screen="bhakti">
-            भक्ती संग्रह पाहा →
-          </a>
-        </div>
-        <div class="hero-symbol">🪔</div>
-      </div>
+  <p class="copyright">© 2026 Marathi Reels Editor</p>
 
-      <!-- DAILY QUOTE -->
-      <div class="daily-quote">
-        <span>✨ आजचा सुविचार</span>
-        <h2>भिऊ नकोस, मी तुझ्या पाठीशी आहे.</h2>
-        <p>॥ श्री स्वामी समर्थ ॥</p>
-      </div>
+</section>
 
-      <!-- CATEGORIES -->
-      <div class="section-heading">
-        <div>
-          <span class="small-label">EXPLORE</span>
-          <h2>लोकप्रिय भक्ती संग्रह</h2>
-        </div>
-        <span class="heading-icon">🙏</span>
-      </div>
+</main>
 
-      <div class="category-grid">
 
-        <a href="#swami" class="category-card" data-screen="swami">
-          <div class="category-icon">🙏</div>
-          <h3>स्वामी समर्थ</h3>
-          <p>स्वामी भक्ती संग्रह</p>
-          <span class="card-arrow">→</span>
-        </a>
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-nav">
 
-        <a href="#ganpati" class="category-card" data-screen="ganpati">
-          <div class="category-icon">🕉️</div>
-          <h3>गणपती बाप्पा</h3>
-          <p>आरती आणि मंत्र</p>
-          <span class="card-arrow">→</span>
-        </a>
+  <button class="nav-item active" data-screen="home">
+    <span>⌂</span>Home
+  </button>
 
-        <a href="#vitthal" class="category-card" data-screen="vitthal">
-          <div class="category-icon">🙏</div>
-          <h3>विठ्ठल माऊली</h3>
-          <p>अभंग आणि भक्ती</p>
-          <span class="card-arrow">→</span>
-        </a>
+  <button class="nav-item" data-screen="bhakti">
+    <span>🪔</span>Bhakti
+  </button>
 
-        <a href="#hanuman" class="category-card" data-screen="hanuman">
-          <div class="category-icon">🚩</div>
-          <h3>श्री हनुमान</h3>
-          <p>हनुमान भक्ती</p>
-          <span class="card-arrow">→</span>
-        </a>
+  <button class="nav-item" data-screen="reels">
+    <span>🎬</span>Reels
+  </button>
 
-      </div>
+  <button class="nav-item" data-screen="status">
+    <span>📱</span>Status
+  </button>
 
-      <!-- QUICK ACCESS -->
-      <div class="section-heading">
-        <div>
-          <span class="small-label">QUICK ACCESS</span>
-          <h2>तुमच्यासाठी खास</h2>
-        </div>
-      </div>
+  <button class="nav-item" data-screen="settings">
+    <span>⚙️</span>Settings
+  </button>
 
-      <div class="quick-grid">
-        <a href="#reels" data-screen="reels">🎬<span>Reels</span></a>
-        <a href="#status" data-screen="status">📱<span>Status</span></a>
-        <a href="#bhakti" data-screen="bhakti">🪔<span>Bhakti</span></a>
-      </div>
+</nav>
 
-      <div class="instagram-banner">
-        <div>
-          <h3>आमच्यासोबत जोडले जा</h3>
-          <p>Instagram वर भक्तीमय Reels पाहा.</p>
-        </div>
-        <a href="https://www.instagram.com/marathi_reels_editor__bhakti/"
-           target="_blank" rel="noopener">
-          Follow →
-        </a>
-      </div>
 
-    </section>
+<!-- APP NAVIGATION -->
+<script>
+function showScreen(screenId) {
+  const screens = document.querySelectorAll(".screen");
+  const navItems = document.querySelectorAll(".nav-item");
 
-    <!-- BHAKTI -->
-    <section id="bhakti" class="screen">
-      <div class="page-banner">
-        <span>🪔</span>
-        <h2>भक्ती संग्रह</h2>
-        <p>तुमच्या आवडत्या देवतेची भक्ती करा.</p>
-      </div>
+  if (!document.getElementById(screenId)) return;
 
-      <div class="menu-list">
-        <a href="#swami" data-screen="swami">🙏 श्री स्वामी समर्थ <span>→</span></a>
-        <a href="#ganpati" data-screen="ganpati">🕉️ गणपती बाप्पा <span>→</span></a>
-        <a href="#vitthal" data-screen="vitthal">🙏 विठ्ठल माऊली <span>→</span></a>
-        <a href="#hanuman" data-screen="hanuman">🚩 श्री हनुमान <span>→</span></a>
-      </div>
-    </section>
+  screens.forEach(screen => {
+    screen.classList.toggle("active", screen.id === screenId);
+  });
 
-    <!-- SWAMI -->
-    <section id="swami" class="screen">
-      <div class="page-banner">
-        <span>🙏</span>
-        <h2>श्री स्वामी समर्थ</h2>
-        <p>अनंतकोटी ब्रह्मांडनायक</p>
-      </div>
+  navItems.forEach(item => {
+    item.classList.toggle(
+      "active",
+      item.dataset.screen === screenId
+    );
+  });
 
-      <div class="content-card">
-        <h3>स्वामी समर्थ मंत्र</h3>
-        <p>॥ श्री स्वामी समर्थ ॥</p>
-      </div>
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  history.replaceState(null, "", "#" + screenId);
+}
 
-      <div class="content-card">
-        <h3>स्वामी समर्थ संदेश</h3>
-        <p>भिऊ नकोस, मी तुझ्या पाठीशी आहे.</p>
-      </div>
+document.querySelectorAll("[data-screen]").forEach(item => {
+  item.addEventListener("click", function(event) {
+    event.preventDefault();
+    showScreen(this.dataset.screen);
+  });
+});
 
-      <div class="content-card">
-        <h3>स्वामी भक्ती संग्रह</h3>
-        <a href="swami-samarth.html" class="content-link">
-          स्वामी विशेष विभाग पाहा →
-        </a>
-      </div>
-    </section>
+window.addEventListener("load", function() {
+  const screenId = location.hash.replace("#", "");
+  if (screenId && document.getElementById(screenId)) {
+    showScreen(screenId);
+  }
+});
 
-    <!-- GANPATI -->
-    <section id="ganpati" class="screen">
-      <div class="page-banner">
-        <span>🕉️</span>
-        <h2>गणपती बाप्पा</h2>
-        <p>मंगलमूर्ती मोरया!</p>
-      </div>
+document.getElementById("shareQuote").addEventListener("click", async function() {
+  const quote = document.getElementById("quoteText").innerText;
 
-      <div class="content-card">
-        <h3>गणपती मंत्र</h3>
-        <p>ॐ गं गणपतये नमः।</p>
-      </div>
+  if (navigator.share) {
+    try {
+      await navigator.share({ text: quote });
+    } catch (error) {}
+  } else if (navigator.clipboard) {
+    await navigator.clipboard.writeText(quote);
+    alert("Status copied!");
+  } else {
+    alert(quote);
+  }
+});
 
-      <div class="content-card">
-        <h3>गणपती आरती</h3>
-        <a href="ganpati-aarti.html" class="content-link">
-          संपूर्ण आरती वाचा →
-        </a>
-      </div>
+document.getElementById("shareApp").addEventListener("click", async function() {
+  const shareData = {
+    title: "Marathi Reels Editor",
+    text: "भक्तीमय मराठी संग्रह पाहा!",
+    url: location.origin + location.pathname
+  };
 
-      <div class="content-card">
-        <h3>गणपती अथर्वशीर्ष</h3>
-        <a href="ganpati-atharvashirsha.html" class="content-link">
-          अथर्वशीर्ष वाचा →
-        </a>
-      </div>
-    </section>
+  if (navigator.share) {
+    try {
+      await navigator.share(shareData);
+    } catch (error) {}
+  } else if (navigator.clipboard) {
+    await navigator.clipboard.writeText(shareData.url);
+    alert("App link copied!");
+  }
+});
+</script>
 
-    <!-- VITTHAL -->
-    <section id="vitthal" class="screen">
-      <div class="page-banner">
-        <span>🙏</span>
-        <h2>विठ्ठल माऊली</h2>
-        <p>जय हरी विठ्ठल!</p>
-      </div>
-
-      <div class="content-card">
-        <h3>विठ्ठल नामस्मरण</h3>
-        <p>श्री विठ्ठलाय नमः।</p>
-      </div>
-
-      <div class="content-card">
-        <h3>विठ्ठल भक्ती</h3>
-        <p>राम कृष्ण हरी, जय जय राम कृष्ण हरी.</p>
-      </div>
-    </section>
-
-    <!-- HANUMAN -->
-    <section id="hanuman" class="screen">
-      <div class="page-banner">
-        <span>🚩</span>
-        <h2>श्री हनुमान</h2>
-        <p>जय बजरंगबली!</p>
-      </div>
-
-      <div class="content-card">
-        <h3>हनुमान मंत्र</h3>
-        <p>ॐ हं हनुमते नमः।</p>
-      </div>
-
-      <div class="content-card">
-        <h3>हनुमान आरती</h3>
-        <a href="hanuman-aarti-marathi.html" class="content-link">
-          आरती वाचा →
-        </a>
-      </div>
-
-      <div class="content-card">
-        <h3>हनुमान अष्टक</h3>
-        <a href="hanuman-ashtak-marathi.html" class="content-link">
-          अष्टक वाचा →
-        </a>
-      </div>
-    </section>
-
-    <!-- REELS -->
-    <section id="reels" class="screen">
-      <div class="page-banner">
-        <span>🎬</span>
-        <h2>भक्तीमय Reels</h2>
-        <p>नवीन भक्तीमय व्हिडिओ पाहा.</p>
-      </div>
-
-      <div class="content-card">
-        <h3>Instagram Reels</h3>
-        <p>आमच्या Instagram पेजवर भक्तीमय Reels पाहा.</p>
-        <a class="action-btn"
-           href="https://www.instagram.com/marathi_reels_editor__bhakti/"
-           target="_blank" rel="noopener">
-          Watch Reels →
-        </a>
-      </div>
-    </section>
-
-    <!-- STATUS -->
-    <section id="status" class="screen">
-      <div class="page-banner">
-        <span>📱</span>
-        <h2>भक्तीमय Status</h2>
-        <p>तुमच्या आवडत्या भक्तीचे स्टेटस शेअर करा.</p>
-      </div>
-
-      <div class="content-card">
-        <h3>आजचा भक्ती स्टेटस</h3>
-        <p>भिऊ नकोस, मी तुझ्या पाठीशी आहे. ॥ श्री स्वामी समर्थ ॥</p>
-        <button class="action-btn" id="shareQuote">
-          शेअर करा ↗
-        </button>
-      </div>
-    </section>
-
-    <!-- SETTINGS -->
-    <section id="settings" class="screen">
-      <div class="page-banner">
-        <span>⚙️</span>
-        <h2>Settings</h2>
-        <p>तुमचे अॅप</p>
-      </div>
-
-      <div class="menu-list">
-        <button id="shareApp">📤 Share App <span>→</span></button>
-        <button id="installMenu">📲 Install App <span>→</span></button>
-        <a href="index.html">🌐 Main Website <span>→</span></a>
-        <a href="about.html">ℹ️ About Us <span>→</span></a>
-        <a href="contact.html">✉️ Contact Us <span>→</span></a>
-        <a href="privacy-policy.html">🔒 Privacy Policy <span>→</span></a>
-      </div>
-
-      <p class="copyright">© 2026 Marathi Reels Editor</p>
-    </section>
-
-  </main>
-
-  <!-- BOTTOM NAVIGATION -->
-  <nav class="bottom-nav">
-    <button class="nav-item active" data-screen="home">
-      <span>⌂</span>Home
-    </button>
-    <button class="nav-item" data-screen="bhakti">
-      <span>🪔</span>Bhakti
-    </button>
-    <button class="nav-item" data-screen="reels">
-      <span>🎬</span>Reels
-    </button>
-    <button class="nav-item" data-screen="status">
-      <span>📱</span>Status
-    </button>
-    <button class="nav-item" data-screen="settings">
-      <span>⚙️</span>Settings
-    </button>
-  </nav>
-
-  <script src="app.js"></script>
+<script src="app.js"></script>
 
 </body>
 </html>
