@@ -523,3 +523,19 @@ button {
     font-size: 9px;
   }
 }
+ .brand-logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #e9a52b;
+  background: #fff8e8;
+  flex-shrink: 0;
+}
+
+.brand-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
