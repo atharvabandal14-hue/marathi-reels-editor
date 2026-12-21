@@ -15,7 +15,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 65px;
+  scroll-padding-top: 75px;
 }
 
 body {
@@ -23,7 +23,8 @@ body {
   font-family: Arial, "Noto Sans Devanagari", sans-serif;
   background: var(--cream);
   color: var(--text);
-  line-height: 1.8;
+  line-height: 1.85;
+  overflow-wrap: break-word;
 }
 
 /* HEADER */
@@ -67,7 +68,10 @@ body {
   padding: 10px 8px;
   text-align: center;
   overflow-x: auto;
+  overflow-y: hidden;
   white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
 }
 
 .main-navigation a {
@@ -80,7 +84,8 @@ body {
   border-radius: 20px;
 }
 
-.main-navigation a:hover {
+.main-navigation a:hover,
+.main-navigation a:focus-visible {
   background: var(--orange);
   color: white;
 }
@@ -104,6 +109,10 @@ body {
 .breadcrumb a {
   color: var(--orange);
   text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
 }
 
 /* HERO */
@@ -155,6 +164,7 @@ body {
 .content-card h2 {
   color: var(--orange);
   font-size: 21px;
+  line-height: 1.5;
   margin-top: 0;
   margin-bottom: 12px;
   border-bottom: 2px solid #f0d5a7;
@@ -164,6 +174,7 @@ body {
 .content-card h3 {
   color: #874000;
   font-size: 17px;
+  line-height: 1.6;
   margin-top: 18px;
 }
 
@@ -258,7 +269,8 @@ body {
   font-size: 14px;
 }
 
-.related-links a:hover {
+.related-links a:hover,
+.related-links a:focus-visible {
   background: var(--orange);
   color: white;
 }
@@ -328,10 +340,20 @@ footer a {
   text-decoration: none;
 }
 
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
 /* TABLET AND DESKTOP */
 
 @media (min-width: 768px) {
-
   .page-header h1 {
     font-size: 34px;
   }
@@ -364,7 +386,6 @@ footer a {
 /* SMALL MOBILE */
 
 @media (max-width: 380px) {
-
   .page-header h1 {
     font-size: 21px;
   }
@@ -381,16 +402,23 @@ footer a {
     font-size: 12px;
     padding: 11px 12px;
   }
+
+  .hero h2 {
+    font-size: 22px;
+  }
 }
 
-/* ACCESSIBILITY */
+/* ACCESSIBILITY AND PERFORMANCE */
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
-  .action-btn {
-    transition: none;
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms;
+    animation-duration: 0.01ms;
   }
 }
