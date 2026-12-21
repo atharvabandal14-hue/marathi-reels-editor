@@ -629,28 +629,27 @@ button:focus-visible {
     }
 }
 .swami-bhakti-image {
-    max-width: 650px;
+    max-width: 350px;
+    width: 90%;
     margin: 20px auto;
-    padding: 12px;
+    padding: 10px;
     background: #fff1d6;
     border: 2px solid #e9a52b;
-    border-radius: 22px;
+    border-radius: 18px;
     text-align: center;
-    box-shadow: 0 5px 18px rgba(120, 60, 0, 0.15);
 }
 
 .swami-bhakti-image img {
     display: block;
     width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1;
+    height: 280px;
     object-fit: cover;
-    border-radius: 16px;
+    border-radius: 12px;
 }
 
 .swami-bhakti-image p {
     color: #a84300;
-    font-size: 23px;
-    font-weight: 800;
-    margin: 14px 0 5px;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0 3px;
 }
