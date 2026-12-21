@@ -1,0 +1,22 @@
+
+{
+  "id": "./app.html",
+  "name": "Marathi Reels Editor",
+  "short_name": "Marathi Reels",
+  "description": "मराठी भक्तीमय Reels, Status आणि भक्ती संग्रह",
+  "lang": "mr",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff8e8",
+  "theme_color": "#a84300",
+  "icons": [
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
