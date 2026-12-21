@@ -15,7 +15,7 @@
     <image
       x="0" y="0"
       width="512" height="512"
-      xlink:href="swami-logo.png"
+      xlink:href="swami-logo.webp"
       preserveAspectRatio="xMidYMid meet"/>
       
     <rect x="6" y="6"
