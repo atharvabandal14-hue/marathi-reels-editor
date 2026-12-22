@@ -1,10 +1,17 @@
+
 User-agent: *
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: GPTBot
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /
 
 Sitemap: https://atharvabandal14-hue.github.io/marathi-reels-editor/sitemap.xml
