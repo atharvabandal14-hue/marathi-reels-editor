@@ -1,0 +1,432 @@
+
+:root {
+  --cream: #fff8e8;
+  --cream-dark: #fff1d6;
+  --orange: #a84300;
+  --orange-light: #ff8c00;
+  --gold: #d49a2a;
+  --text: #4a2000;
+  --border: #edcf9c;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.8;
+}
+
+/* Navigation */
+
+.main-navigation {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 13px 10px;
+  background: var(--orange);
+  box-shadow: 0 3px 12px rgba(74, 32, 0, 0.18);
+}
+
+.main-navigation a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.main-navigation a:hover {
+  background: var(--gold);
+  color: #3b1800;
+}
+
+/* Breadcrumb */
+
+.breadcrumb-container {
+  max-width: 1100px;
+  width: 92%;
+  margin: 15px auto;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  font-size: 14px;
+}
+
+.breadcrumbs a {
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs span {
+  color: var(--text);
+}
+
+/* Hero */
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #ff8c00,
+    #ffc266,
+    #ffe0a3
+  );
+  padding: 35px 15px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.hero-label {
+  display: inline-block;
+  background: rgba(255,255,255,0.7);
+  color: var(--orange);
+  padding: 7px 17px;
+  border-radius: 30px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 5px solid var(--white);
+  border-radius: 50%;
+  margin: 0 auto 18px;
+  box-shadow: 0 8px 25px rgba(74,32,0,0.2);
+}
+
+.hero h1 {
+  font-size: 34px;
+  color: #702b00;
+  margin-bottom: 5px;
+}
+
+.hero h2 {
+  font-size: 23px;
+  color: #702b00;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.hero-button {
+  display: inline-block;
+  background: var(--orange);
+  color: var(--white);
+  text-decoration: none;
+  padding: 11px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background: #702b00;
+  transform: translateY(-2px);
+}
+
+/* Main content */
+
+.page-container {
+  max-width: 1000px;
+  width: 92%;
+  margin: 25px auto;
+}
+
+.content-section {
+  background: var(--cream-dark);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 12px rgba(74,32,0,0.04);
+}
+
+.content-section h2 {
+  color: var(--orange);
+  font-size: 23px;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--gold);
+}
+
+.content-section p {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+/* Mantra */
+
+.mantra-box {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-align: center;
+  padding: 20px 12px;
+  margin: 15px 0;
+}
+
+.mantra-box p {
+  color: var(--orange);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Buttons */
+
+.action-button,
+.share-button {
+  border: none;
+  background: var(--orange);
+  color: var(--white);
+  padding: 11px 20px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.action-button:hover,
+.share-button:hover {
+  background: #702b00;
+  transform: translateY(-2px);
+}
+
+/* Aarti */
+
+.prayer-text {
+  text-align: center;
+  background: var(--cream);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.prayer-text p {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.note {
+  font-size: 13px !important;
+  color: #704c30;
+  margin-top: 12px;
+}
+
+/* Puja */
+
+.puja-list {
+  padding-left: 25px;
+}
+
+.puja-list li {
+  padding: 5px 0;
+}
+
+/* Temple cards */
+
+.temple-grid,
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.temple-card {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 17px;
+}
+
+.temple-card h3 {
+  color: var(--orange);
+  font-size: 18px;
+  margin-bottom: 7px;
+}
+
+.temple-card p {
+  font-size: 14px;
+}
+
+/* Wishes */
+
+.wishes-box {
+  background: var(--cream);
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.wishes-box p {
+  font-weight: bold;
+  color: var(--orange);
+}
+
+/* Related pages */
+
+.related-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  text-decoration: none;
+  background: var(--cream);
+  color: var(--orange);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.related-card span {
+  font-size: 13px;
+}
+
+.related-card:hover {
+  background: #ffe0b2;
+  transform: translateY(-3px);
+}
+
+/* Share */
+
+.share-section {
+  text-align: center;
+  padding: 30px 15px;
+  background: linear-gradient(135deg, #ff8c00, #ffc266);
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+.share-section h2 {
+  color: #702b00;
+  margin-bottom: 8px;
+}
+
+.share-section p {
+  margin-bottom: 15px;
+}
+
+.share-button {
+  background: #702b00;
+}
+
+/* Footer */
+
+.footer {
+  background: var(--orange);
+  color: var(--white);
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 30px;
+}
+
+.footer a {
+  color: var(--white);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer p {
+  margin-bottom: 6px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+  .main-navigation {
+    gap: 4px;
+    padding: 10px 5px;
+  }
+
+  .main-navigation a {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+
+  .hero {
+    padding: 25px 12px;
+  }
+
+  .hero-image {
+    max-width: 220px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .hero h2 {
+    font-size: 20px;
+  }
+
+  .page-container {
+    width: 94%;
+    margin: 18px auto;
+  }
+
+  .content-section {
+    padding: 17px;
+    margin-bottom: 17px;
+  }
+
+  .content-section h2 {
+    font-size: 20px;
+  }
+
+  .temple-grid,
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mantra-box p {
+    font-size: 19px;
+  }
+
+}
