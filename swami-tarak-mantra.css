@@ -1,8 +1,16 @@
 
+/* ========================================
+   GLOBAL RESET
+======================================== */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -16,6 +24,10 @@ a {
     color: #a84300;
     text-decoration: none;
 }
+
+/* ========================================
+   HEADER
+======================================== */
 
 .page-header {
     text-align: center;
@@ -35,13 +47,32 @@ a {
     margin: 8px 0;
 }
 
-.breadcrumb {
+/* ========================================
+   BREADCRUMB
+======================================== */
+
+.breadcrumbs {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 9px;
     padding: 14px 5%;
     font-size: 14px;
 }
+
+.breadcrumbs a {
+    color: #a84300;
+    font-weight: 600;
+}
+
+.breadcrumbs span[aria-current="page"] {
+    color: #702900;
+    font-weight: bold;
+}
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
 
 .container {
     width: 92%;
@@ -49,21 +80,47 @@ a {
     margin: 20px auto 40px;
 }
 
+/* ========================================
+   HERO CARD
+======================================== */
+
 .hero-card {
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 20px;
     background: #fffaf0;
     border: 1px solid #f2d4a4;
     border-radius: 20px;
     overflow: hidden;
+    text-align: center;
     box-shadow: 0 5px 18px #8b4a0015;
 }
 
-.hero-card img {
+/* MAIN SWAMI IMAGE */
+
+.hero-card .swami-image {
     display: block;
-    width: 100%;
+    width: 75%;
+    max-width: 450px;
     height: auto;
-    max-height: 420px;
-    object-fit: cover;
+    max-height: none;
+    object-fit: contain;
+    margin: 20px auto;
+    border-radius: 18px;
+    cursor: zoom-in;
+    transition: width 0.3s ease;
 }
+
+/* TAP TO EXPAND */
+
+.hero-card .swami-image.expanded {
+    width: 100%;
+    max-width: 100%;
+    cursor: zoom-out;
+}
+
+/* HERO CONTENT */
 
 .hero-content {
     padding: 22px;
@@ -74,7 +131,7 @@ a {
     display: inline-block;
     background: #ffedcf;
     color: #a84300;
-    padding: 5px 15px;
+    padding: 7px 18px;
     border-radius: 30px;
     font-size: 13px;
     font-weight: bold;
@@ -83,7 +140,18 @@ a {
 .hero-content h2 {
     margin: 12px 0;
     color: #a84300;
+    font-size: 26px;
 }
+
+.hero-content p {
+    color: #4a2000;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   CONTENT CARDS
+======================================== */
 
 .content-card,
 .faq-section,
@@ -108,13 +176,18 @@ a {
     margin-bottom: 12px;
 }
 
-.content-card ol {
+.content-card ol,
+.content-card ul {
     padding-left: 25px;
 }
 
 .content-card li {
     margin-bottom: 9px;
 }
+
+/* ========================================
+   MANTRA CARD
+======================================== */
 
 .mantra-card {
     margin-top: 24px;
@@ -147,6 +220,10 @@ a {
     color: #9c3c00;
 }
 
+/* ========================================
+   MESSAGE AND QUOTE
+======================================== */
+
 blockquote {
     padding: 15px 18px;
     border-left: 4px solid #ff8c00;
@@ -162,9 +239,17 @@ blockquote {
     font-size: 21px;
 }
 
+/* ========================================
+   FAQ SECTION
+======================================== */
+
 .faq-section details {
     padding: 14px 0;
     border-bottom: 1px solid #efd8b8;
+}
+
+.faq-section details:last-child {
+    border-bottom: none;
 }
 
 .faq-section summary {
@@ -177,6 +262,10 @@ blockquote {
     padding-top: 10px;
 }
 
+/* ========================================
+   RELATED LINKS
+======================================== */
+
 .related-link {
     display: block;
     background: #fff1d6;
@@ -184,7 +273,7 @@ blockquote {
     margin-top: 12px;
     padding: 12px 15px;
     font-weight: bold;
-    transition: 0.2s;
+    transition: 0.2s ease;
 }
 
 .related-link:hover {
@@ -192,9 +281,18 @@ blockquote {
     transform: translateX(4px);
 }
 
+/* ========================================
+   SHARE BUTTON
+======================================== */
+
 .share-section {
     text-align: center;
     padding: 25px 10px;
+}
+
+.share-section h2 {
+    margin-bottom: 15px;
+    color: #a84300;
 }
 
 .share-section button {
@@ -206,51 +304,40 @@ blockquote {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
+    transition: 0.3s ease;
 }
 
 .share-section button:hover {
     opacity: 0.9;
+    transform: translateY(-2px);
 }
 
-.page-footer {
-    background: #702900;
-    color: #fff1d6;
+/* ========================================
+   BACK TO HOME
+======================================== */
+
+.back-home {
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #a84300, #ff8c00);
+    color: #fff8e8;
+    font-weight: bold;
+    border-radius: 30px;
     text-align: center;
-    padding: 25px 10px;
+    transition: 0.3s ease;
 }
 
-.page-footer a {
-    color: #ffc266;
+.back-home:hover {
+    background: #702900;
+    transform: translateY(-3px);
 }
 
-@media (max-width: 600px) {
-    .container {
-        width: 94%;
-    }
+/* ========================================
+   GO TO TOP
+======================================== */
 
-    .content-card,
-    .faq-section,
-    .related-section {
-        padding: 18px;
-    }
-
-    .hero-content {
-        padding: 18px;
-    }
-
-    .content-card h2,
-    .faq-section h2,
-    .related-section h2 {
-        font-size: 19px;
-    }
-}
-
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible {
-    outline: 3px solid #ff8c00;
-    outline-offset: 4px;
-}
 .go-to-top {
     position: fixed;
     right: 20px;
@@ -277,38 +364,30 @@ summary:focus-visible {
     transform: translateY(-4px);
 }
 
-.go-to-top:focus-visible {
-    outline: 3px solid #ff8c00;
-    outline-offset: 4px;
-}
+/* ========================================
+   FOOTER
+======================================== */
 
-html {
-    scroll-behavior: smooth;
-} 
-.back-home {
-    display: block;
-    width: fit-content;
-    margin: 25px auto;
-    padding: 12px 25px;
-    background: linear-gradient(135deg, #a84300, #ff8c00);
-    color: #fff8e8;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 30px;
-    text-align: center;
-    transition: 0.3s ease;
-}
-
-.back-home:hover {
+.page-footer {
     background: #702900;
-    transform: translateY(-3px);
+    color: #fff1d6;
+    text-align: center;
+    padding: 25px 10px;
 }
 
-.back-home:focus-visible {
-    outline: 3px solid #ff8c00;
-    outline-offset: 4px;
+.page-footer p {
+    margin-bottom: 8px;
 }
-/* SWAMI SAMARTH ACCORDION */
+
+.page-footer a {
+    display: inline-block;
+    color: #ffc266;
+    margin: 5px 8px;
+}
+
+/* ========================================
+   SWAMI ACCORDION
+======================================== */
 
 .swami-accordion {
     max-width: 650px;
@@ -333,12 +412,16 @@ html {
     display: none;
 }
 
-.swami-image {
+/* ACCORDION IMAGE - SEPARATE FROM HERO IMAGE */
+
+.swami-accordion .swami-image {
     width: 85px;
     height: 85px;
     object-fit: cover;
     border-radius: 14px;
     flex-shrink: 0;
+    margin: 0;
+    cursor: pointer;
 }
 
 .swami-title {
@@ -348,3 +431,101 @@ html {
     font-weight: bold;
 }
 
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+.swami-image:focus-visible {
+    outline: 3px solid #ff8c00;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .page-header {
+        padding: 28px 12px;
+    }
+
+    .breadcrumbs {
+        padding: 12px 3%;
+        font-size: 13px;
+    }
+
+    .hero-card {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .hero-card .swami-image {
+        width: 85%;
+        max-width: 350px;
+    }
+
+    .hero-card .swami-image.expanded {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content {
+        padding: 18px;
+    }
+
+    .hero-content h2 {
+        font-size: 22px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .content-card,
+    .faq-section,
+    .related-section {
+        padding: 18px;
+    }
+
+    .content-card h2,
+    .faq-section h2,
+    .related-section h2 {
+        font-size: 19px;
+    }
+
+    .swami-title {
+        font-size: 16px;
+    }
+
+    .go-to-top {
+        right: 15px;
+        bottom: 18px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
