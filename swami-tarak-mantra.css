@@ -251,3 +251,60 @@ summary:focus-visible {
     outline: 3px solid #ff8c00;
     outline-offset: 4px;
 }
+.go-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 25px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a84300, #ff8c00);
+    color: #fff8e8;
+    font-size: 27px;
+    font-weight: bold;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px #70290040;
+    z-index: 999;
+    transition: 0.3s ease;
+}
+
+.go-to-top:hover {
+    background: #702900;
+    transform: translateY(-4px);
+}
+
+.go-to-top:focus-visible {
+    outline: 3px solid #ff8c00;
+    outline-offset: 4px;
+}
+
+html {
+    scroll-behavior: smooth;
+} 
+.back-home {
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #a84300, #ff8c00);
+    color: #fff8e8;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.back-home:hover {
+    background: #702900;
+    transform: translateY(-3px);
+}
+
+.back-home:focus-visible {
+    outline: 3px solid #ff8c00;
+    outline-offset: 4px;
+}
