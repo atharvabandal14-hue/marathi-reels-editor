@@ -384,7 +384,22 @@ shareBtn.addEventListener("click", async () => {
             alert("लिंक कॉपी करता आली नाही.");
         }
     }
+}); 
+ 
+const goToTop = document.getElementById("goToTop");
+
+window.addEventListener("scroll", () => {
+    goToTop.style.display =
+        window.scrollY > 300 ? "flex" : "none";
 });
+
+goToTop.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
 </script>
 
 </body>
