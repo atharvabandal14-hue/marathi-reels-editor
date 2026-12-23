@@ -960,3 +960,206 @@ footer nav {
 }
 
 }
+
+/* ==========================================
+   SWAMI STATUS FAQ BOX
+========================================== */
+
+.faq-box {
+    margin: 30px 0;
+    padding: 28px 22px;
+
+    background: linear-gradient(
+        135deg,
+        #fffdf8,
+        #fff0d9
+    );
+
+    border: 2px solid #e5bd87;
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(92, 47, 12, 0.10);
+}
+
+.faq-box h2 {
+    color: #a84300;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.faq-box details {
+    padding: 16px;
+    margin-bottom: 12px;
+
+    background: #ffffff;
+    border: 1px solid #ecd2ad;
+    border-radius: 13px;
+}
+
+.faq-box summary {
+    color: #702900;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.faq-box details p {
+    color: #78583f;
+    font-size: 14px;
+    margin-top: 12px;
+    line-height: 1.9;
+}
+
+/* ==========================================
+   RELATED SWAMI BHAKTI COLLECTION
+========================================== */
+
+.related-box {
+    margin: 28px 0;
+    padding: 28px 22px;
+
+    background: linear-gradient(
+        135deg,
+        #fffaf1,
+        #ffedcf
+    );
+
+    border: 2px solid #e5bd87;
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(92, 47, 12, 0.10);
+}
+
+.related-box h2 {
+    color: #a84300;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.related-box ul {
+    list-style: none;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.related-box li a {
+    display: block;
+    padding: 13px 16px;
+
+    background: #fffdf8;
+    color: #702900;
+
+    border: 1px solid #e8c99e;
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: 0.25s ease;
+}
+
+.related-box li a:hover {
+    background: #a84300;
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+.related-box .back-home-btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #a84300,
+        #e97816
+    );
+
+    color: #ffffff;
+    border-radius: 30px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+@media (max-width: 480px) {
+
+    .swami-image-box {
+        padding: 8px;
+        border-radius: 17px;
+    }
+
+    .swami-image-box img {
+        max-height: 380px;
+    }
+
+    .faq-box,
+    .related-box {
+        padding: 22px 14px;
+        border-radius: 18px;
+    }
+
+    .faq-box h2,
+    .related-box h2 {
+        font-size: 21px;
+    }
+
+    .related-box li a {
+        font-size: 14px;
+    }
+
+    .related-box .back-home-btn {
+        display: block;
+        text-align: center;
+    }
+}
+
+/* ==========================================
+   SWAMI SAMARTH IMAGE
+========================================== */
+
+.swami-image-box {
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #fffdf8,
+        #ffedcf
+    );
+
+    border: 2px solid #e4b66f;
+    border-radius: 22px;
+
+    box-shadow: 0 10px 28px rgba(92, 47, 12, 0.13);
+    overflow: hidden;
+}
+
+.swami-image-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+
+    object-fit: contain;
+    object-position: center;
+
+    border-radius: 14px;
+    background: #fff4e2;
+}
+
+.swami-image-box p {
+    text-align: center;
+    color: #702900;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 12px 5px 5px;
+}
+
