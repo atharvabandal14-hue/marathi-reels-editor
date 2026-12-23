@@ -308,3 +308,72 @@ html {
     outline: 3px solid #ff8c00;
     outline-offset: 4px;
 }
+/* SWAMI SAMARTH ACCORDION */
+
+.swami-accordion {
+    max-width: 650px;
+    margin: 20px auto;
+    background: #fff8e8;
+    border: 1px solid #e9a52b;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(120, 65, 0, 0.12);
+}
+
+.swami-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.swami-header::-webkit-details-marker {
+    display: none;
+}
+
+.swami-image {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 14px;
+    flex-shrink: 0;
+}
+
+.swami-title {
+    flex: 1;
+    color: #702900;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.swami-arrow {
+    color: #a84300;
+    font-size: 27px;
+    transition: transform 0.3s;
+}
+
+.swami-accordion[open] .swami-arrow {
+    transform: rotate(180deg);
+}
+
+.swami-content {
+    padding: 15px 20px 20px;
+    border-top: 1px solid #f0d39c;
+    color: #4a2000;
+    text-align: center;
+}
+
+.swami-content h3 {
+    color: #a84300;
+}
+
+.swami-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #a84300;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+}
