@@ -1,49 +1,33 @@
-/* ==========================================
-   SWAMI SAMARTH STATUS
+
+/* ============================================
+   SWAMI SAMARTH STATUS PAGE
    Marathi Reels Editor
    Premium Devotional Design
-   Responsive • Accessible • SEO Friendly
-========================================== */
+   Mobile Responsive • Accessible
+============================================ */
 
 
 /* 1. ROOT VARIABLES */
 
 :root {
-
     --cream: #fff8e8;
     --cream-light: #fffdf7;
     --cream-dark: #ffedcf;
 
-    --panel: #fff3df;
+    --orange: #ff8c00;
+    --orange-light: #ffc266;
 
     --primary: #a84300;
     --primary-dark: #702900;
 
-    --orange: #ff8c00;
-    --orange-light: #ffb347;
-
-    --gold: #ffc266;
-    --gold-light: #ffe0a3;
-
     --text: #4a2000;
-    --muted: #76553b;
+    --border: #e9b66e;
 
-    --white: #ffffff;
-
-    --border: #e8c69e;
-
-    --radius: 18px;
-
-    --shadow:
-        0 5px 18px rgba(74, 32, 0, 0.09);
-
-    --shadow-hover:
-        0 10px 26px rgba(74, 32, 0, 0.15);
-
+    --shadow: 0 10px 28px rgba(112, 41, 0, 0.12);
 }
 
 
-/* 2. RESET */
+/* 2. GLOBAL RESET */
 
 * {
     margin: 0;
@@ -52,990 +36,446 @@
 }
 
 html {
-
     scroll-behavior: smooth;
-
-    scroll-padding-top: 85px;
-
+    scroll-padding-top: 100px;
 }
 
 body {
+    font-family: "Noto Sans Devanagari",
+                 "Mukta",
+                 sans-serif;
 
-    width: 100%;
-
-    min-height: 100vh;
-
-    font-family:
-        "Noto Sans Devanagari",
-        "Nirmala UI",
-        Arial,
-        sans-serif;
-
-    background:
-        linear-gradient(
-            180deg,
-            #fff1d6 0%,
-            #fff8e8 45%,
-            #fffdf7 100%
-        );
+    background: linear-gradient(
+        180deg,
+        #fff1d6 0%,
+        #f8c58f 55%,
+        #f5bd83 100%
+    );
 
     color: var(--text);
-
-    line-height: 1.85;
-
-    overflow-wrap: break-word;
-
-    -webkit-font-smoothing: antialiased;
-
+    line-height: 1.9;
+    overflow-x: hidden;
 }
 
-img,
-video,
-iframe {
+img {
     max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 a {
-    -webkit-tap-highlight-color: transparent;
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
-
-/* 3. ACCESSIBILITY */
-
-.skip-link {
-
-    position: absolute;
-
-    top: -100px;
-
-    left: 12px;
-
-    z-index: 9999;
-
-    padding: 12px 18px;
-
-    background: var(--white);
-
+a:hover {
     color: var(--primary-dark);
-
-    border: 2px solid var(--primary-dark);
-
-    border-radius: 9px;
-
-    font-weight: 700;
-
 }
 
-.skip-link:focus {
-    top: 12px;
-}
-
-.visually-hidden {
-
-    position: absolute;
-
-    width: 1px;
-
-    height: 1px;
-
-    padding: 0;
-
-    margin: -1px;
-
-    overflow: hidden;
-
-    clip: rect(0, 0, 0, 0);
-
-    white-space: nowrap;
-
-    border: 0;
-
-}
-
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible {
-
-    outline: 3px solid var(--primary-dark);
-
-    outline-offset: 4px;
-
+button {
+    font-family: inherit;
 }
 
 
-/* 4. HEADER */
+/* 3. NAVIGATION */
 
-.site-header,
-header {
-
-    position: relative;
-
-    padding: 42px 18px 38px;
-
-    text-align: center;
-
-    color: var(--primary-dark);
-
-    background:
-        linear-gradient(
-            135deg,
-            #ff8c00 0%,
-            #ffb347 50%,
-            #ffe0a3 100%
-        );
-
-    border-bottom: 4px solid var(--gold);
-
-}
-
-.site-mantra {
-
-    font-size: 19px;
-
-    font-weight: 800;
-
-    margin-bottom: 8px;
-
-    letter-spacing: 1px;
-
-}
-
-header h1 {
-
-    font-size: clamp(26px, 5vw, 38px);
-
-    line-height: 1.45;
-
-    font-weight: 850;
-
-    margin-bottom: 8px;
-
-}
-
-header p {
-
-    font-size: 16px;
-
-    font-weight: 600;
-
-}
-
-
-/* 5. MAIN NAVIGATION */
-
-.main-nav {
-
+nav,
+.navbar {
     position: sticky;
-
     top: 0;
-
     z-index: 1000;
 
+    width: 100%;
+
+    background: rgba(255, 248, 232, 0.97);
+
+    border-bottom: 1px solid #eac28d;
+
+    box-shadow: 0 5px 15px rgba(74, 32, 0, 0.06);
+
+    backdrop-filter: blur(12px);
+}
+
+nav ul,
+.navbar ul {
     display: flex;
 
+    align-items: center;
     justify-content: center;
 
-    align-items: center;
-
-    flex-wrap: wrap;
-
-    gap: 10px;
-
-    padding: 13px 12px;
-
-    background: rgba(112, 41, 0, 0.97);
-
-    box-shadow:
-        0 3px 12px rgba(74, 32, 0, 0.15);
-
-    backdrop-filter: blur(10px);
-
-}
-
-.main-nav a {
-
-    display: inline-block;
-
-    padding: 9px 16px;
-
-    color: var(--white);
-
-    background: rgba(255, 255, 255, 0.08);
-
-    border: 1px solid rgba(255, 255, 255, 0.18);
-
-    border-radius: 25px;
-
-    text-decoration: none;
-
-    font-size: 14px;
-
-    font-weight: 650;
-
-    transition:
-        background 0.25s ease,
-        color 0.25s ease,
-        transform 0.25s ease;
-
-}
-
-.main-nav a:hover {
-
-    background: var(--gold);
-
-    color: var(--primary-dark);
-
-    transform: translateY(-2px);
-
-}
-
-
-/* 6. MAIN CONTENT */
-
-main {
-
-    width: min(1100px, 93%);
-
-    margin: 0 auto;
-
-}
-
-section {
-
-    scroll-margin-top: 85px;
-
-}
-
-
-/* 7. BREADCRUMB */
-
-.breadcrumbs {
-
-    display: flex;
-
-    flex-wrap: wrap;
-
-    align-items: center;
-
-    gap: 8px;
-
-    margin: 20px 0;
-
-    padding: 11px 15px;
-
-    background: rgba(255, 255, 255, 0.75);
-
-    border: 1px solid var(--border);
-
-    border-radius: 10px;
-
-    font-size: 13px;
-
-}
-
-.breadcrumbs a {
-
-    color: var(--primary);
-
-    text-decoration: none;
-
-    font-weight: 700;
-
-}
-
-.breadcrumbs a:hover {
-
-    text-decoration: underline;
-
-}
-
-.breadcrumbs span {
-
-    color: var(--muted);
-
-}
-
-
-/* 8. INTRODUCTION */
-
-.intro {
-
-    max-width: 880px;
-
-    margin: 25px auto 35px;
-
-    padding: 34px 24px;
-
-    text-align: center;
-
-    background: var(--cream-light);
-
-    border: 1px solid var(--border);
-
-    border-radius: var(--radius);
-
-    box-shadow: var(--shadow);
-
-}
-
-.intro h2 {
-
-    color: var(--primary);
-
-    font-size: clamp(23px, 4vw, 30px);
-
-    margin-bottom: 15px;
-
-}
-
-.intro p {
-
-    max-width: 760px;
-
-    margin: 0 auto 12px;
-
-    color: var(--muted);
-
-    font-size: 16px;
-
-}
-
-
-/* 9. SHARE BUTTON */
-
-.share-btn {
-
-    display: inline-block;
-
-    margin: 18px auto 5px;
-
-    padding: 13px 26px;
-
-    background:
-        linear-gradient(
-            135deg,
-            var(--orange),
-            var(--gold)
-        );
-
-    color: var(--primary-dark);
-
-    border: 2px solid transparent;
-
-    border-radius: 30px;
-
-    font-size: 15px;
-
-    font-weight: 800;
-
-    cursor: pointer;
-
-    box-shadow: var(--shadow);
-
-    transition:
-        transform 0.25s ease,
-        background 0.25s ease,
-        color 0.25s ease;
-
-}
-
-.share-btn:hover {
-
-    background: var(--primary);
-
-    color: var(--white);
-
-    transform: translateY(-3px);
-
-}
-
-
-/* 10. SECTION COMMON DESIGN */
-
-.status-section,
-.photo-section,
-.faq-section,
-.related-section {
-
-    margin: 30px 0;
-
-    padding: 28px 0;
-
-    text-align: center;
-
-}
-
-.status-section h2,
-.photo-section h2,
-.faq-section h2,
-.related-section h2 {
-
-    color: var(--primary);
-
-    font-size: clamp(22px, 4vw, 29px);
-
-    line-height: 1.5;
-
-    margin-bottom: 10px;
-
-}
-
-.status-section > p,
-.photo-section > p {
-
-    max-width: 760px;
-
-    margin: 0 auto 24px;
-
-    color: var(--muted);
-
-    font-size: 15px;
-
-}
-
-
-/* 11. STATUS GRID */
-
-.status-grid {
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(2, minmax(0, 1fr));
-
-    gap: 22px;
-
-    width: 100%;
-
-}
-
-
-/* 12. STATUS CARDS */
-
-.status-card {
-
-    min-width: 0;
-
-    padding: 24px 20px;
-
-    background:
-        linear-gradient(
-            145deg,
-            #fff4e2,
-            #ffedcf
-        );
-
-    border: 1px solid var(--border);
-
-    border-radius: var(--radius);
-
-    box-shadow: var(--shadow);
-
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
-
-}
-
-.status-card:hover {
-
-    transform: translateY(-4px);
-
-    box-shadow: var(--shadow-hover);
-
-}
-
-.status-card h3 {
-
-    color: var(--primary-dark);
-
-    font-size: 19px;
-
-    margin-bottom: 12px;
-
-}
-
-.status-card p {
-
-    color: var(--muted);
-
-    margin-bottom: 15px;
-
-    font-size: 15px;
-
-}
-
-
-/* 13. VIDEO */
-
-.status-card video {
-
-    display: block;
-
-    width: 100%;
-
-    max-height: 550px;
-
-    margin: 12px auto;
-
-    object-fit: contain;
-
-    background: #000;
-
-    border-radius: 13px;
-
-}
-
-
-/* 14. INSTAGRAM EMBEDS */
-
-.instagram-status,
-.instagram-video {
-
-    width: 100%;
-
-    max-width: 450px;
-
-    margin: 20px auto;
-
-    overflow: hidden;
-
-}
-
-.instagram-status .instagram-media,
-.instagram-video .instagram-media,
-.status-card .instagram-media {
-
-    width: 100% !important;
-
-    max-width: 100% !important;
-
-    min-width: 0 !important;
-
-    margin: 10px auto !important;
-
-}
-
-
-/* 15. WATCH BUTTON */
-
-.watch-btn {
-
-    display: inline-block;
-
-    max-width: 100%;
-
-    margin: 14px auto 5px;
-
-    padding: 12px 23px;
-
-    background:
-        linear-gradient(
-            135deg,
-            var(--orange),
-            var(--gold)
-        );
-
-    color: var(--primary-dark);
-
-    text-decoration: none;
-
-    font-size: 15px;
-
-    font-weight: 800;
-
-    border: 2px solid transparent;
-
-    border-radius: 30px;
-
-    box-shadow: 0 4px 10px rgba(74, 32, 0, 0.12);
-
-    transition:
-        transform 0.25s ease,
-        background 0.25s ease,
-        color 0.25s ease;
-
-}
-
-.watch-btn:hover {
-
-    background: var(--primary);
-
-    color: var(--white);
-
-    transform: translateY(-2px);
-
-}
-
-
-/* 16. PHOTO GRID */
-
-.photo-grid {
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(2, minmax(0, 1fr));
-
-    gap: 22px;
-
-}
-
-
-/* 17. PHOTO CARDS */
-
-.photo-card {
-
-    min-width: 0;
-
-    padding: 17px;
-
-    background: var(--cream-light);
-
-    border: 1px solid var(--border);
-
-    border-radius: var(--radius);
-
-    box-shadow: var(--shadow);
-
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
-
-}
-
-.photo-card:hover {
-
-    transform: translateY(-4px);
-
-    box-shadow: var(--shadow-hover);
-
-}
-
-.photo-card img {
-
-    display: block;
-
-    width: 100%;
-
-    aspect-ratio: 4 / 5;
-
-    height: auto;
-
-    object-fit: contain;
-
-    background: var(--cream-dark);
-
-    border-radius: 13px;
-
-}
-
-.photo-card h3 {
-
-    margin: 13px 0;
-
-    color: var(--primary-dark);
-
-}
-
-.photo-card a {
-
-    display: inline-block;
-
-    max-width: 100%;
-
-    margin-top: 15px;
-
-    padding: 11px 19px;
-
-    background: var(--primary);
-
-    color: var(--white);
-
-    text-decoration: none;
-
-    font-size: 14px;
-
-    font-weight: 750;
-
-    border-radius: 10px;
-
-    transition:
-        background 0.25s ease,
-        transform 0.25s ease;
-
-}
-
-.photo-card a:hover {
-
-    background: var(--primary-dark);
-
-    transform: translateY(-2px);
-
-}
-
-
-/* 18. DEVOTIONAL MESSAGE */
-
-.message-section {
-
-    margin: 35px 0;
-
-    padding: 38px 20px;
-
-    text-align: center;
-
-    background:
-        linear-gradient(
-            135deg,
-            #ffedcf,
-            #fff8e8
-        );
-
-    border: 1px solid var(--border);
-
-    border-left: 5px solid var(--orange);
-
-    border-radius: var(--radius);
-
-    box-shadow: var(--shadow);
-
-}
-
-.message-section h2 {
-
-    color: var(--primary);
-
-    font-size: 24px;
-
-    margin-bottom: 14px;
-
-}
-
-.message-section p {
-
-    color: var(--primary-dark);
-
-    font-size: 18px;
-
-    font-weight: 750;
-
-    margin: 5px 0;
-
-}
-
-
-/* 19. FAQ SECTION */
-
-.faq-section {
-
-    max-width: 850px;
-
-    margin: 35px auto;
-
-}
-
-.faq-section h2 {
-
-    margin-bottom: 22px;
-
-}
-
-.faq-section details {
-
-    margin: 12px 0;
-
-    padding: 16px 19px;
-
-    text-align: left;
-
-    background: var(--cream-light);
-
-    border: 1px solid var(--border);
-
-    border-radius: 12px;
-
-    box-shadow: 0 3px 10px rgba(74, 32, 0, 0.05);
-
-    transition:
-        border-color 0.2s ease,
-        background 0.2s ease;
-
-}
-
-.faq-section details[open] {
-
-    background: #fff1d6;
-
-    border-color: var(--orange);
-
-}
-
-.faq-section summary {
-
-    color: var(--primary-dark);
-
-    font-weight: 750;
-
-    cursor: pointer;
-
-    list-style-position: inside;
-
-}
-
-.faq-section details p {
-
-    margin-top: 12px;
-
-    padding-left: 5px;
-
-    color: var(--muted);
-
-    font-size: 14px;
-
-}
-
-
-/* 20. RELATED CONTENT */
-
-.related-section {
-
-    padding: 25px;
-
-    text-align: left;
-
-    background: rgba(255, 255, 255, 0.65);
-
-    border: 1px solid var(--border);
-
-    border-radius: var(--radius);
-
-}
-
-.related-section h2 {
-
-    text-align: center;
-
-    margin-bottom: 18px;
-
-}
-
-.related-section ul {
+    gap: 42px;
 
     list-style: none;
 
-    display: grid;
+    padding: 22px 15px;
 
-    grid-template-columns:
-        repeat(2, minmax(0, 1fr));
+    overflow-x: auto;
+    white-space: nowrap;
 
-    gap: 12px;
-
+    scrollbar-width: none;
 }
 
-.related-section li a {
+nav ul::-webkit-scrollbar,
+.navbar ul::-webkit-scrollbar {
+    display: none;
+}
 
-    display: block;
+nav a,
+.navbar a {
+    color: #702900;
 
-    padding: 13px 15px;
-
-    color: var(--primary);
-
-    background: var(--panel);
-
-    border: 1px solid var(--border);
-
-    border-radius: 10px;
-
-    text-decoration: none;
-
+    font-size: 18px;
     font-weight: 700;
 
-    transition:
-        background 0.2s ease,
-        transform 0.2s ease;
+    text-decoration: underline;
 
+    transition: color 0.2s ease;
 }
 
-.related-section li a:hover {
-
-    background: var(--gold-light);
-
-    transform: translateX(3px);
-
+nav a:hover,
+.navbar a:hover {
+    color: #ff8c00;
 }
 
 
-/* 21. BACK TO HOME */
+/* 4. MAIN CONTENT */
 
-.back-home {
+main,
+.page-content {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 30px 24px 55px;
+}
+
+
+/* 5. PAGE HEADING */
+
+h1 {
+    color: var(--primary-dark);
 
     text-align: center;
 
-    margin: 30px auto 40px;
+    font-size: clamp(27px, 4vw, 38px);
 
+    line-height: 1.5;
+
+    margin: 25px 0;
+
+    font-weight: 800;
 }
 
-.back-home a {
+h2 {
+    color: var(--primary-dark);
 
-    display: inline-block;
+    font-size: clamp(23px, 3.5vw, 32px);
 
-    padding: 12px 23px;
+    line-height: 1.5;
 
-    color: var(--white);
+    margin: 35px 0 15px;
 
-    background: var(--primary);
+    font-weight: 800;
+}
 
-    text-decoration: none;
+h3 {
+    color: var(--primary);
 
-    font-weight: 750;
+    font-size: 22px;
+
+    margin: 20px 0 12px;
+}
+
+
+/* 6. SWAMI QUOTE BOX */
+
+.quote-box {
+    background: linear-gradient(
+        135deg,
+        #ffdda8,
+        #fff0d6
+    );
+
+    border: 3px solid var(--border);
 
     border-radius: 30px;
 
-    transition:
-        background 0.2s ease,
-        transform 0.2s ease;
+    padding: 38px 25px;
 
-}
-
-.back-home a:hover {
-
-    background: var(--primary-dark);
-
-    transform: translateY(-2px);
-
-}
-
-
-/* 22. FOOTER */
-
-footer {
-
-    padding: 27px 15px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #702900,
-            #4a2000
-        );
-
-    color: var(--white);
+    margin: 30px 0 45px;
 
     text-align: center;
 
+    box-shadow: var(--shadow);
+}
+
+.quote-box h2 {
+    color: var(--primary);
+
+    margin: 0 0 20px;
+}
+
+.quote-box p {
+    font-size: 24px;
+
+    font-weight: 700;
+
+    line-height: 1.8;
+}
+
+
+/* 7. STATUS GALLERY */
+
+.status-gallery,
+.status-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+
+    width: 100%;
+
+    margin: 30px auto;
+}
+
+
+/* 8. STATUS IMAGE CARDS */
+
+.status-card,
+.status-item {
+    background: var(--cream-light);
+
+    border: 1px solid #e7b77e;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.status-card:hover,
+.status-item:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 15px 35px rgba(112, 41, 0, 0.17);
+}
+
+
+/* 9. STATUS PHOTOS */
+
+.status-card img,
+.status-item img,
+.status-image {
+    width: 100%;
+
+    height: auto;
+
+    aspect-ratio: 4 / 5;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    background: #f5d4a5;
+}
+
+
+/* 10. DOWNLOAD BUTTON AREA */
+
+.download-area {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 22px 15px 28px;
+
+    background: var(--cream-light);
+}
+
+
+/* 11. DOWNLOAD BUTTON */
+
+.download-btn,
+.download-button {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    background: var(--primary);
+
+    color: #ffffff;
+
+    padding: 15px 30px;
+
+    border-radius: 50px;
+
+    border: 2px solid var(--primary);
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.download-btn:hover,
+.download-button:hover {
+    background: #702900;
+
+    border-color: #702900;
+
+    color: #ffffff;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 18px rgba(112, 41, 0, 0.2);
+}
+
+.download-btn:focus-visible,
+.download-button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #ff8c00;
+
+    outline-offset: 4px;
+}
+
+
+/* 12. FAQ SECTION */
+
+.faq-section {
+    margin: 45px 0 30px;
+}
+
+.faq-section details {
+    margin: 14px 0;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid rgba(112, 41, 0, 0.2);
+}
+
+.faq-section summary {
+    color: var(--text);
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    line-height: 1.8;
+}
+
+.faq-section details p {
+    padding: 12px 25px;
+
+    font-size: 17px;
+}
+
+
+/* 13. RELATED LINKS */
+
+.related-links {
+    margin: 30px 0;
+}
+
+.related-links ul {
+    padding-left: 25px;
+}
+
+.related-links li {
+    margin: 12px 0;
+
+    font-size: 19px;
+}
+
+.related-links a {
+    color: #7020a0;
+
+    font-weight: 500;
+}
+
+.related-links a:hover {
+    color: var(--primary);
+
+    text-decoration-thickness: 2px;
+}
+
+
+/* 14. BACK TO HOME */
+
+.back-home {
+    display: inline-block;
+
+    margin: 20px 0;
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    color: var(--primary);
+}
+
+
+/* 15. FOOTER */
+
+footer {
+    background: linear-gradient(
+        110deg,
+        #b84e0b,
+        #d87527
+    );
+
+    color: #fff8e8;
+
+    text-align: center;
+
+    padding: 42px 20px 55px;
+
+    border-top: 7px solid #e9a52b;
 }
 
 footer p {
+    font-size: 18px;
 
-    margin-bottom: 12px;
-
-    font-size: 14px;
-
+    margin-bottom: 22px;
 }
 
-footer nav {
+footer a {
+    color: #ffe0b2;
 
+    font-size: 17px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffffff;
+
+    text-decoration: underline;
+}
+
+.footer-links {
     display: flex;
 
     justify-content: center;
@@ -1044,353 +484,198 @@ footer nav {
 
     flex-wrap: wrap;
 
-    gap: 10px 18px;
+    gap: 18px 35px;
 
-    padding: 10px;
-
-    background: transparent;
-
-}
-
-footer nav a {
-
-    color: var(--gold-light);
-
-    font-size: 13px;
-
-    font-weight: 650;
-
-    text-decoration: underline;
-
-    text-underline-offset: 4px;
-
-}
-
-footer nav a:hover {
-
-    color: var(--white);
-
+    margin-top: 20px;
 }
 
 
-/* 23. GO TO TOP */
+/* 16. BACK TO TOP BUTTON */
 
-#goTopBtn {
-
+#backToTop,
+.back-to-top {
     position: fixed;
 
-    right: 18px;
+    right: 22px;
+    bottom: 22px;
 
-    bottom: 18px;
+    width: 76px;
+    height: 76px;
 
-    z-index: 999;
+    display: flex;
 
-    width: 49px;
-
-    height: 49px;
-
-    display: grid;
-
-    place-items: center;
-
-    border: 2px solid var(--white);
-
-    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
 
     background: var(--primary);
 
-    color: var(--white);
+    color: #ffffff;
 
-    font-size: 26px;
+    border: none;
+
+    border-radius: 50%;
+
+    font-size: 32px;
 
     font-weight: 800;
 
     cursor: pointer;
 
-    box-shadow: var(--shadow-hover);
+    box-shadow: 0 7px 20px rgba(74, 32, 0, 0.2);
 
-    transition:
-        background 0.2s ease,
-        transform 0.2s ease;
-
+    z-index: 999;
 }
 
-#goTopBtn:hover {
-
-    background: var(--orange);
-
-    color: var(--primary-dark);
-
-    transform: translateY(-3px);
-
-}
-
-#goTopBtn[hidden] {
-
-    display: none;
-
+#backToTop:hover,
+.back-to-top:hover {
+    background: var(--primary-dark);
 }
 
 
-/* 24. TABLET */
+/* 17. MOBILE RESPONSIVE */
 
-@media (max-width: 800px) {
+@media (max-width: 768px) {
 
-    main {
-
-        width: 94%;
-
+    main,
+    .page-content {
+        padding: 22px 16px 40px;
     }
 
-    .status-grid,
-    .photo-grid {
+    nav ul,
+    .navbar ul {
+        justify-content: flex-start;
 
-        gap: 16px;
+        gap: 30px;
 
+        padding: 20px 22px;
     }
 
-}
-
-
-/* 25. MOBILE */
-
-@media (max-width: 600px) {
-
-    html {
-
-        scroll-padding-top: 120px;
-
-    }
-
-    .site-header,
-    header {
-
-        padding: 29px 13px;
-
-    }
-
-    header h1 {
-
-        font-size: 25px;
-
-    }
-
-    header p {
-
-        font-size: 14px;
-
-    }
-
-    .site-mantra {
-
+    nav a,
+    .navbar a {
         font-size: 17px;
-
     }
 
-    .main-nav {
+    .status-gallery,
+    .status-grid {
+        grid-template-columns: 1fr;
 
-        gap: 7px;
+        gap: 24px;
 
-        padding: 10px 7px;
-
-    }
-
-    .main-nav a {
-
-        padding: 8px 11px;
-
-        font-size: 12px;
-
-    }
-
-    main {
-
-        width: 92%;
-
-    }
-
-    .breadcrumbs {
-
-        font-size: 12px;
-
-        padding: 10px;
-
-    }
-
-    .intro {
-
-        margin: 20px auto 27px;
-
-        padding: 25px 16px;
-
-    }
-
-    .intro p {
-
-        font-size: 14px;
-
-    }
-
-    .status-section,
-    .photo-section,
-    .faq-section {
-
-        padding: 20px 0;
-
-        margin: 20px 0;
-
-    }
-
-    .status-grid,
-    .photo-grid {
-
-        grid-template-columns: minmax(0, 1fr);
-
-        gap: 17px;
-
+        margin: 22px auto;
     }
 
     .status-card,
-    .photo-card {
-
-        padding: 16px;
-
+    .status-item {
+        border-radius: 30px;
     }
 
-    .status-card h3 {
+    .status-card img,
+    .status-item img,
+    .status-image {
+        width: 100%;
 
+        aspect-ratio: 4 / 5;
+
+        object-fit: cover;
+    }
+
+    .download-area {
+        padding: 20px 12px 25px;
+    }
+
+    .download-btn,
+    .download-button {
         font-size: 18px;
 
+        padding: 14px 25px;
+
+        width: auto;
+
+        max-width: 100%;
     }
 
-    .status-card video {
+    .quote-box {
+        padding: 28px 18px;
 
-        max-height: 480px;
-
+        border-radius: 25px;
     }
 
-    .watch-btn {
-
-        font-size: 14px;
-
-        padding: 11px 19px;
-
+    .quote-box p {
+        font-size: 20px;
     }
 
-    .message-section {
-
-        padding: 27px 15px;
-
+    .faq-section summary {
+        font-size: 18px;
     }
 
-    .message-section p {
-
-        font-size: 16px;
-
-    }
-
-    .related-section {
-
-        padding: 18px 13px;
-
-    }
-
-    .related-section ul {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .faq-section details {
-
-        padding: 14px;
-
-    }
-
-    #goTopBtn {
-
-        right: 13px;
-
-        bottom: 13px;
-
-        width: 45px;
-
-        height: 45px;
-
+    .related-links li {
+        font-size: 17px;
     }
 
     footer {
-
-        padding: 22px 12px;
-
+        padding: 35px 15px 45px;
     }
 
+    .footer-links {
+        gap: 15px 22px;
+    }
+
+    #backToTop,
+    .back-to-top {
+        width: 60px;
+        height: 60px;
+
+        right: 15px;
+        bottom: 18px;
+
+        font-size: 27px;
+    }
 }
 
 
-/* 26. SMALL MOBILE */
+/* 18. SMALL MOBILE DEVICES */
 
-@media (max-width: 360px) {
+@media (max-width: 380px) {
 
-    header h1 {
-
-        font-size: 22px;
-
+    nav ul,
+    .navbar ul {
+        gap: 22px;
     }
 
-    .main-nav a {
-
-        font-size: 11px;
-
-        padding: 8px 9px;
-
+    nav a,
+    .navbar a {
+        font-size: 15px;
     }
 
-    .intro {
+    .download-btn,
+    .download-button {
+        font-size: 16px;
 
-        padding: 20px 12px;
-
+        padding: 13px 18px;
     }
 
-    .status-card,
-    .photo-card {
-
-        padding: 12px;
-
+    .quote-box p {
+        font-size: 18px;
     }
 
-    .share-btn,
-    .watch-btn {
-
-        font-size: 13px;
-
-        padding: 10px 15px;
-
+    .footer-links {
+        gap: 12px 16px;
     }
-
 }
 
 
-/* 27. REDUCED MOTION */
+/* 19. REDUCED MOTION ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
-
-    html {
-
-        scroll-behavior: auto;
-
-    }
 
     *,
     *::before,
     *::after {
+        scroll-behavior: auto;
 
-        animation-duration: 0.01ms;
+        transition: none;
 
-        animation-iteration-count: 1;
-
-        transition-duration: 0.01ms;
-
+        animation: none ;
     }
 
 }
