@@ -253,7 +253,7 @@
             <a href="#verse6">षष्ठम पद</a>
             <a href="#verse7">सप्तम पद</a>
             <a href="#verse8">अष्टम पद</a>
-          
+             <a href="#verse9">शेवटचा दोहा</a>
       </div>
 
     </section>
@@ -692,23 +692,26 @@ async function copyAshtak() {
     }
 
 }
-
+// CLEAN PAGE URL WITHOUT VERSE FRAGMENT
+function getCleanPageUrl() {
+    return window.location.origin + window.location.pathname;
+}
 
 // WHATSAPP SHARE
 function shareWhatsApp() {
 
+    const pageUrl = getCleanPageUrl();
+
     const message =
         "🚩 जय श्री हनुमान! 🙏\n\n" +
         "संकटमोचन हनुमान अष्टकाचा संपूर्ण पाठ आणि मराठी भावार्थ येथे वाचा:\n\n" +
-        window.location.href;
+        pageUrl;
 
     const url =
         "https://wa.me/?text=" + encodeURIComponent(message);
 
     window.open(url, "_blank", "noopener,noreferrer");
-
 }
-
 
 // NATIVE SHARE
 async function sharePage() {
@@ -719,7 +722,7 @@ async function sharePage() {
 
         text: "संपूर्ण संकटमोचन हनुमान अष्टक आणि मराठी भावार्थ वाचा.",
 
-        url: window.location.href
+        url: getCleanPageUrl()
 
     };
 
@@ -750,7 +753,7 @@ async function copyPageLink() {
 
     try {
 
-        await navigator.clipboard.writeText(window.location.href);
+        await navigator.clipboard.writeText(getCleanPageUrl());
 
         alert("वेबसाइट लिंक कॉपी झाली!");
 
@@ -759,10 +762,7 @@ async function copyPageLink() {
         alert("लिंक कॉपी करता आली नाही.");
 
     }
-
 }
-
-
 // GO TO TOP
 const topButton = document.getElementById("topButton");
 
@@ -771,8 +771,6 @@ window.addEventListener("scroll", function() {
     topButton.hidden = window.scrollY <= 300;
 
 }, { passive: true });
-
-
 topButton.addEventListener("click", function() {
 
     const reduceMotion = window.matchMedia(
