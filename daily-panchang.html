@@ -41,7 +41,8 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="panchang.css">
-
+<!-- JAVASCRIPT -->
+<script src="panchang.js" defer></script>
     <!-- STRUCTURED DATA -->
     <script type="application/ld+json">
     {
@@ -191,8 +192,17 @@
 
             </div>
 
-        </section>
-
+        </section> 
+        <!-- PANCHANG SOURCE -->
+        <p class="panchang-source">
+            Panchang data by
+            <a href="https://kaalsetu.com/developers"
+               target="_blank"
+               rel="noopener noreferrer">
+                KaalSetu
+            </a>
+        </p>
+        
         <!-- SUNRISE -->
         <section class="section-card">
 
@@ -222,8 +232,8 @@
 
             </div>
 
-        </section>
-
+        </section> 
+  
         <!-- INAUSPICIOUS TIME -->
         <section class="section-card">
 
@@ -335,207 +345,7 @@
         aria-label="Go to top"
         title="Go to Top">
         ↑
-    </button>
-
-    <!-- JAVASCRIPT -->
-    <script>
-
-        const dateElement = document.getElementById("currentDate");
-        const dayElement = document.getElementById("currentDay");
-
-        let selectedDate = new Date();
-
-        function updateDate() {
-
-            dateElement.textContent =
-                selectedDate.toLocaleDateString("mr-IN", {
-                    day: "numeric",
-                    month: "long",
-                    year: "numeric",
-                    timeZone: "Asia/Kolkata"
-                });
-
-            dayElement.textContent =
-                selectedDate.toLocaleDateString("mr-IN", {
-                    weekday: "long",
-                    timeZone: "Asia/Kolkata"
-                });
-
-        }
-
-        function clearPanchangData() {
-
-            const fields = [
-                "tithi",
-                "paksha",
-                "nakshatra",
-                "yoga",
-                "karana",
-                "month",
-                "sunrise",
-                "sunset",
-                "moonrise",
-                "moonset",
-                "rahukaal",
-                "yamaganda",
-                "gulika"
-            ];
-
-            fields.forEach(function(id) {
-
-                document.getElementById(id).textContent = "--";
-
-            });
-
-            document.getElementById("specialDay").textContent =
-                "या तारखेची विशेष माहिती उपलब्ध नाही.";
-
-        }
-
-        document.getElementById("previousDay")
-            .addEventListener("click", function() {
-
-                selectedDate.setDate(selectedDate.getDate() - 1);
-
-                updateDate();
-                clearPanchangData();
-
-            });
-
-        document.getElementById("nextDay")
-            .addEventListener("click", function() {
-
-                selectedDate.setDate(selectedDate.getDate() + 1);
-
-                updateDate();
-                clearPanchangData();
-
-            });
-
-        document.getElementById("todayButton")
-            .addEventListener("click", function() {
-
-                selectedDate = new Date();
-
-                updateDate();
-                clearPanchangData();
-
-            });
-
-        // WHATSAPP SHARE
-        document.getElementById("whatsappShare")
-            .addEventListener("click", function() {
-
-                const url = window.location.href;
-
-                const message =
-                    "🙏 आजचे मराठी पंचांग पाहा.\n\n" +
-                    "॥ श्री स्वामी समर्थ ॥\n\n" +
-                    "पंचांग पाहण्यासाठी येथे क्लिक करा:\n" +
-                    url;
-
-                const whatsappURL =
-                    "https://wa.me/?text=" +
-                    encodeURIComponent(message);
-
-                window.open(whatsappURL, "_blank", "noopener,noreferrer");
-
-            });
-
-        // NATIVE WEBSITE SHARE
-        document.getElementById("shareButton")
-            .addEventListener("click", async function() {
-
-                const shareData = {
-
-                    title: "आजचे मराठी पंचांग",
-
-                    text: "Marathi Reels Editor वरील आजचे मराठी पंचांग पाहा.",
-
-                    url: window.location.href
-
-                };
-
-                try {
-
-                    if (navigator.share) {
-
-                        await navigator.share(shareData);
-
-                    } else {
-
-                        await copyWebsiteLink();
-
-                    }
-
-                } catch (error) {
-
-                    if (error.name !== "AbortError") {
-                        alert("शेअर करता आले नाही. पुन्हा प्रयत्न करा.");
-                    }
-
-                }
-
-            });
-
-        // COPY WEBSITE LINK
-        async function copyWebsiteLink() {
-
-            try {
-
-                await navigator.clipboard.writeText(window.location.href);
-
-                alert("Website Link कॉपी झाली!");
-
-            } catch (error) {
-
-                alert("लिंक कॉपी करता आली नाही.");
-
-            }
-
-        }
-
-        document.getElementById("copyButton")
-            .addEventListener("click", copyWebsiteLink);
-
-        // GO TO TOP
-        const goTop = document.getElementById("goTop");
-
-        window.addEventListener("scroll", function() {
-
-            if (window.scrollY > 300) {
-
-                goTop.classList.add("show");
-
-            } else {
-
-                goTop.classList.remove("show");
-
-            }
-
-        }, { passive: true });
-
-        goTop.addEventListener("click", function() {
-
-            window.scrollTo({
-
-                top: 0,
-
-                behavior: "smooth"
-
-            });
-
-        });
-
-        // FOOTER YEAR
-        document.getElementById("year").textContent =
-            new Date().getFullYear();
-
-        // INITIALIZE
-        updateDate();
-        clearPanchangData();
-
-    </script>
+    </button>  
 
 </body>
 </html>
