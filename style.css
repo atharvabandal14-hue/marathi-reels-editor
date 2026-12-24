@@ -1457,3 +1457,29 @@ button:focus-visible {
         transform: none;
     }
 }
+/* SWAMI IMAGE - MEDIUM SIZE */
+
+.reel-card img.swami-img,
+.devotion-card img.swami-img,
+img.swami-img {
+    display: block;
+    width: 220px;
+    height: 220px;
+    max-width: 90%;
+    object-fit: cover;
+    object-position: center;
+    margin: 15px auto;
+    border-radius: 15px;
+    border: 2px solid #d49a2a;
+    box-shadow: 0 5px 15px rgba(91, 38, 0, 0.15);
+}
+
+/* Mobile size */
+@media (max-width: 650px) {
+    .reel-card img.swami-img,
+    .devotion-card img.swami-img,
+    img.swami-img {
+        width: 190px;
+        height: 190px;
+    }
+}
