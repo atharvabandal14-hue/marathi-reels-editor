@@ -1,3 +1,4 @@
+
 /* =========================================
    MARATHI REELS EDITOR
    PREMIUM DEVOTIONAL DESIGN
@@ -44,7 +45,6 @@ body {
                  "Nirmala UI",
                  "Mangal",
                  sans-serif;
-
     background: var(--cream);
     color: var(--text);
     line-height: 1.75;
@@ -836,12 +836,12 @@ button {
 .page-content h1,
 .page-content h2,
 .page-content h3 {
-    background: none !important;
-    color: #4a2000 !important;
-    text-align: left !important;
-    padding: 0 !important;
-    border: 0 !important;
-    box-shadow: none !important;
+    background: none;
+    color: #4a2000;
+    text-align: left;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
 }
 
 .page-content h1 {
@@ -872,17 +872,14 @@ button {
     width: min(1100px, 94%);
     margin: 20px auto 28px;
     padding: 14px;
-
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 12px;
-
     background: #fff1d6;
     border: 1px solid #e9a52b;
     border-radius: 16px;
-
     box-shadow: 0 4px 14px rgba(91, 38, 0, 0.08);
 }
 
@@ -890,19 +887,14 @@ button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
     padding: 11px 17px;
-
     background: #8f3500;
     color: #fff8e8;
-
     border: 1px solid #8f3500;
     border-radius: 10px;
-
     font-size: 14px;
     font-weight: 700;
     line-height: 1.5;
-
     text-decoration: none;
     transition: background 0.2s ease,
                 color 0.2s ease,
@@ -1207,10 +1199,7 @@ button:focus-visible {
     }
 }
 
-/* =========================================
-   29. SWAMI SAMARTH IMAGE
-   MEDIUM SIZE - DESKTOP + MOBILE
-========================================= */
+/* 29. SWAMI SAMARTH IMAGE */
 
 .devotion-card {
     background: #fff8e8;
@@ -1224,20 +1213,18 @@ button:focus-visible {
 
 .swami-img {
     display: block;
-    width: 220px;
-    height: 220px;
-    max-width: 90%;
+    width: 240px;
+    height: 240px;
+    max-width: 85%;
     object-fit: cover;
     object-position: center;
-    margin: 15px auto;
-    border-radius: 15px;
+    margin: 18px auto;
+    border-radius: 18px;
     border: 2px solid #d49a2a;
-    box-shadow: 0 5px 15px rgba(91, 38, 0, 0.15);
+    box-shadow: 0 6px 18px rgba(91, 38, 0, 0.15);
 }
 
-/* =========================================
-   30. SEO AND WEBSITE GROWTH SECTION
-========================================= */
+/* 30. SEO AND WEBSITE GROWTH SECTION */
 
 .seo-growth-section {
     background: #fff8e8;
@@ -1335,6 +1322,94 @@ button:focus-visible {
     background: #702900;
 }
 
+/* 31. YOUTUBE CHANNEL SECTION */
+
+.youtube-section {
+    width: min(1120px, 92%);
+    margin: 35px auto;
+}
+
+.youtube-container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #fff8e8,
+        #ffedcf,
+        #fff3df
+    );
+    border: 1px solid #e9c18e;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+.youtube-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ff0000;
+    color: #ffffff;
+    border-radius: 20px;
+    font-size: 38px;
+}
+
+.youtube-label {
+    color: #a84300;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.youtube-container h2 {
+    color: #702900;
+    font-size: clamp(22px, 4vw, 32px);
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.youtube-description {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #4a2000;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.youtube-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 27px;
+    background: #ff0000;
+    color: #ffffff;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.youtube-btn:hover {
+    background: #cc0000;
+    transform: translateY(-3px);
+}
+
+.youtube-note {
+    margin-top: 22px;
+    color: #a84300;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* 32. MOBILE IMAGE AND GROWTH */
+
 @media (max-width: 600px) {
 
     .growth-grid {
@@ -1350,16 +1425,35 @@ button:focus-visible {
     }
 
     .swami-img {
-        width: 190px;
-        height: 190px;
+        width: 200px;
+        height: 200px;
+    }
+
+    .youtube-section {
+        margin: 25px auto;
+    }
+
+    .youtube-container {
+        padding: 30px 18px;
+    }
+
+    .youtube-btn {
+        width: 100%;
+        box-sizing: border-box;
     }
 }
 
-/* REDUCED MOTION FOR GROWTH CARDS */
+/* 33. REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
 
-    .growth-card {
+    .growth-card,
+    .youtube-btn {
         transition: none;
     }
-       }
+
+    .growth-card:hover,
+    .youtube-btn:hover {
+        transform: none;
+    }
+}
