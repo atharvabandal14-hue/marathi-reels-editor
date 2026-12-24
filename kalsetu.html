@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>कालसेतू | आजचे संपूर्ण मराठी पंचांग 2026</title>
+
+    <meta name="description" content="कालसेतूवर आजचे संपूर्ण हिंदू पंचांग, तिथी, नक्षत्र, योग, करण, सूर्योदय, सूर्यास्त, राहुकाळ, सण, व्रत आणि शुभ मुहूर्त जाणून घ्या.">
+
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Marathi Reels Editor">
+    <meta name="theme-color" content="#8c3900">
+    <meta name="language" content="Marathi">
+
+    <link rel="canonical" href="https://atharvabandal14-hue.github.io/marathi-reels-editor/kalsetu.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="कालसेतू | भारतीय कालगणना">
+    <meta property="og:description" content="पंचांग, हिंदू कॅलेंडर, सण-उत्सव आणि शुभ मुहूर्त एका ठिकाणी.">
+    <meta property="og:url" content="https://atharvabandal14-hue.github.io/marathi-reels-editor/kalsetu.html">
+
+    <link rel="stylesheet" href="kalsetu.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "कालसेतू - भारतीय कालगणना",
+      "description": "मराठी पंचांग, तिथी, नक्षत्र, सण आणि हिंदू कालगणना.",
+      "inLanguage": "mr-IN",
+      "url": "https://atharvabandal14-hue.github.io/marathi-reels-editor/kalsetu.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Marathi Reels Editor",
+        "url": "https://atharvabandal14-hue.github.io/marathi-reels-editor/"
+      }
+    }
+    </script>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="brand">॥ कालसेतू ॥</a>
+    <button class="menu-btn" id="menuBtn" aria-label="मेनू उघडा">☰</button>
+
+    <nav id="navigation">
+        <a href="#home">मुख्यपृष्ठ</a>
+        <a href="#panchang">पंचांग</a>
+        <a href="#calendar">कॅलेंडर</a>
+        <a href="#festivals">सण-उत्सव</a>
+        <a href="#muhurat">शुभ मुहूर्त</a>
+    </nav>
+</header>
+
+<main id="home">
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">भारतीय कालगणना • सनातन परंपरा</p>
+        <h1>॥ कालसेतू ॥</h1>
+        <h2>परंपरेचा वारसा, काळाशी नाते</h2>
+        <p>पंचांग, तिथी, नक्षत्र, सण-उत्सव आणि शुभ काळ जाणून घ्या.</p>
+        <a href="#panchang" class="primary-btn">आजचे पंचांग पहा ↓</a>
+    </div>
+</section>
+
+<section class="date-panel">
+    <h2>तारीख आणि शहर निवडा</h2>
+
+    <div class="selectors">
+        <div>
+            <label for="dateInput">तारीख निवडा</label>
+            <input type="date" id="dateInput">
+        </div>
+
+        <div>
+            <label for="citySelect">शहर निवडा</label>
+            <select id="citySelect">
+                <option value="pune">पुणे</option>
+                <option value="mumbai">मुंबई</option>
+                <option value="nashik">नाशिक</option>
+                <option value="nagpur">नागपूर</option>
+                <option value="kolhapur">कोल्हापूर</option>
+                <option value="sambhajinagar">छत्रपती संभाजीनगर</option>
+                <option value="delhi">दिल्ली</option>
+                <option value="varanasi">वाराणसी</option>
+                <option value="ayodhya">अयोध्या</option>
+                <option value="bengaluru">बेंगळुरू</option>
+            </select>
+        </div>
+    </div>
+
+    <button id="showPanchang" class="primary-btn">पंचांग पहा</button>
+    <p id="selectedDate" class="selected-date"></p>
+</section>
+
+<section id="panchang" class="section">
+    <div class="section-heading">
+        <span>☀</span>
+        <h2>आजचे संपूर्ण पंचांग</h2>
+        <p>भारतीय चांद्र-सौर कालगणनेनुसार</p>
+    </div>
+
+    <div class="today-card">
+        <p id="todayDate"></p>
+        <h3 id="todayTithi">पंचांग लोड होत आहे...</h3>
+        <p id="todayPaksha"></p>
+    </div>
+
+    <div class="grid">
+
+        <article class="info-card">
+            <span>📅</span>
+            <h3>वार</h3>
+            <p id="weekday">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>🌙</span>
+            <h3>तिथी</h3>
+            <p id="tithi">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>⭐</span>
+            <h3>नक्षत्र</h3>
+            <p id="nakshatra">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>🔱</span>
+            <h3>योग</h3>
+            <p id="yoga">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>🪔</span>
+            <h3>करण</h3>
+            <p id="karana">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>🌗</span>
+            <h3>पक्ष</h3>
+            <p id="paksha">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>🌞</span>
+            <h3>अयन</h3>
+            <p id="ayana">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>🌺</span>
+            <h3>ऋतू</h3>
+            <p id="ritu">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>📜</span>
+            <h3>संवत्सर</h3>
+            <p id="samvatsara">—</p>
+        </article>
+
+        <article class="info-card">
+            <span>🌕</span>
+            <h3>चांद्रमास</h3>
+            <p id="month">—</p>
+        </article>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <span>🌅</span>
+        <h2>सूर्य आणि चंद्र वेळा</h2>
+    </div>
+
+    <div class="grid">
+        <article class="info-card">
+            <h3>सूर्योदय</h3>
+            <p id="sunrise">—</p>
+        </article>
+        <article class="info-card">
+            <h3>सूर्यास्त</h3>
+            <p id="sunset">—</p>
+        </article>
+        <article class="info-card">
+            <h3>चंद्रोदय</h3>
+            <p id="moonrise">गणना उपलब्ध नाही</p>
+        </article>
+        <article class="info-card">
+            <h3>चंद्रास्त</h3>
+            <p id="moonset">गणना उपलब्ध नाही</p>
+        </article>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <span>⏳</span>
+        <h2>दैनिक कालखंड</h2>
+    </div>
+
+    <div class="grid">
+        <article class="info-card">
+            <h3>राहुकाळ</h3>
+            <p id="rahukaal">—</p>
+        </article>
+        <article class="info-card">
+            <h3>यमगंड</h3>
+            <p id="yamaganda">—</p>
+        </article>
+        <article class="info-card">
+            <h3>गुलिक काळ</h3>
+            <p id="gulika">—</p>
+        </article>
+        <article class="info-card">
+            <h3>अभिजित मुहूर्त</h3>
+            <p id="abhijit">—</p>
+        </article>
+    </div>
+</section>
+
+<section class="section" id="calendar">
+    <div class="section-heading">
+        <span>🗓</span>
+        <h2>हिंदू कॅलेंडर</h2>
+        <p>भारतीय कालगणनेचे महत्त्वाचे घटक</p>
+    </div>
+    <div class="calendar-box">
+        <p>विक्रम संवत, शक संवत, चांद्रमास, पक्ष, ऋतू आणि अयन यांची माहिती वरील पंचांग विभागात पहा.</p>
+        <p>तारीख बदलून त्या दिवसाचे पंचांग पाहता येईल.</p>
+    </div>
+</section>
+
+<section class="section" id="festivals">
+    <div class="section-heading">
+        <span>🎉</span>
+        <h2>सण आणि व्रत</h2>
+        <p>हिंदू सण, उत्सव आणि धार्मिक व्रत</p>
+    </div>
+    <div class="calendar-box">
+        <p>सण आणि व्रतांच्या अचूक तारखांसाठी प्रमाणित वार्षिक सण-तक्ता जोडणे आवश्यक आहे.</p>
+        <p>स्थानिक परंपरा आणि पंचांग पद्धतीनुसार तारखांमध्ये फरक असू शकतो.</p>
+    </div>
+</section>
+
+<section class="section" id="muhurat">
+    <div class="section-heading">
+        <span>🙏</span>
+        <h2>शुभ मुहूर्त</h2>
+    </div>
+    <div class="calendar-box">
+        <p>विवाह, गृहप्रवेश, मुंज, नामकरण आणि इतर संस्कारांसाठी मुहूर्त पंचांगाच्या प्रमाणित नियमांनुसार स्वतंत्रपणे निश्चित करावा.</p>
+        <p>सध्या या आवृत्तीत केवळ दैनिक अभिजित मुहूर्त दाखवला जातो.</p>
+    </div>
+</section>
+
+<section class="disclaimer">
+    <h3>महत्त्वाची सूचना</h3>
+    <p>हे प्राथमिक खगोलशास्त्रीय गणनांवर आधारित माहिती साधन आहे. स्थानिक सूर्योदय, अयनांश, पंचांग पद्धती आणि गणना पद्धतीनुसार निकाल बदलू शकतात. धार्मिक विधींसाठी प्रमाणित स्थानिक पंचांगाचा संदर्भ घ्यावा.</p>
+</section>
+
+</main>
+
+<footer>
+    <p>॥ श्री स्वामी समर्थ ॥</p>
+    <p>KalSetu | Marathi Reels Editor</p>
+    <a href="index.html">← मुख्य वेबसाइटवर जा</a>
+    <p>© 2026 Marathi Reels Editor</p>
+</footer>
+
+<button id="topBtn" aria-label="वर जा">↑</button>
+
+<script src="kalsetu.js"></script>
+</body>
+</html>
