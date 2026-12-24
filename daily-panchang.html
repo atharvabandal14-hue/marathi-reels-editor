@@ -42,7 +42,8 @@
     <!-- CSS -->
     <link rel="stylesheet" href="panchang.css">
 <!-- JAVASCRIPT -->
-<script src="panchang.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
+<script src="panchang.js" defer></script>  
     <!-- STRUCTURED DATA -->
     <script type="application/ld+json">
     {
@@ -151,7 +152,19 @@
 
             </div>
 
-        </section>
+        </section> 
+        <div class="location-selector">
+    <label for="citySelect">📍 शहर निवडा</label>
+
+    <select id="citySelect">
+        <option value="18.5204,73.8567">पुणे</option>
+        <option value="19.0760,72.8777">मुंबई</option>
+        <option value="19.9975,73.7898">नाशिक</option>
+        <option value="16.7050,74.2433">कोल्हापूर</option>
+        <option value="21.1458,79.0882">नागपूर</option>
+        <option value="17.6599,75.9064">सोलापूर</option>
+    </select>
+        </div>
 
         <!-- PANCHANG -->
         <section class="section-card">
@@ -194,14 +207,6 @@
 
         </section> 
         <!-- PANCHANG SOURCE -->
-        <p class="panchang-source">
-            Panchang data by
-            <a href="https://kaalsetu.com/developers"
-               target="_blank"
-               rel="noopener noreferrer">
-                KaalSetu
-            </a>
-        </p>
         
         <!-- SUNRISE -->
         <section class="section-card">
@@ -318,8 +323,11 @@
             ← Back to Home
         </a>
 
-    </main>
-
+    </main> 
+    
+    <p id="panchangStatus" role="status" aria-live="polite">
+    पंचांग गणना सुरू होत आहे...
+    </p>
     <!-- FOOTER -->
     <footer class="footer">
 
