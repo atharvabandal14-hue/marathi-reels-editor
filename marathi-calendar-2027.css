@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --cream:#fff8e9;--cream2:#fff0d5;--orange:#f28a16;--saffron:#a84300;
+  --dark:#4a2000;--deep:#702900;--gold:#e9a52b;--line:#f0d7b4;
+  --white:#fffdf8;--shadow:0 12px 32px rgba(93,43,0,.09);--radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:linear-gradient(180deg,#fff1d6 0,#fffaf0 420px,#fff8e9 100%);color:var(--dark);font-family:'Noto Sans Devanagari',system-ui,sans-serif;line-height:1.7}
+a{color:inherit}
+button,input,select{font:inherit}
+button,a,select,input{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #c56b00;outline-offset:3px}
+.container{width:min(1080px,calc(100% - 32px));margin-inline:auto}
+.skip-link{position:absolute;left:12px;top:-60px;background:#fff;color:#000;padding:10px 14px;z-index:99}
+.skip-link:focus{top:10px}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(255,249,237,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(168,67,0,.12)}
+.header-inner{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--deep)}
+.brand-symbol{font-size:28px;color:var(--gold);font-weight:800}
+.brand strong,.brand small{display:block;line-height:1.35}
+.brand small{font-size:11px;color:#94603a}
+.top-nav{display:flex;gap:20px}.top-nav a{font-size:13px;text-decoration:none;font-weight:600;color:var(--deep)}
+.top-nav a:hover,.source-note a:hover{color:#d36b00;text-decoration:underline}
+.breadcrumbs{display:flex;gap:9px;align-items:center;padding:17px 2px;color:#966b49;font-size:12px}
+.breadcrumbs a{text-decoration:none}
+.hero{position:relative;overflow:hidden;text-align:center;padding:48px 20px 42px;border-radius:0 0 30px 30px;background:radial-gradient(circle at 12% 15%,rgba(255,220,151,.28),transparent 28%),linear-gradient(135deg,#8d3100,#c65a00 55%,#f09a22);color:#fff8e9;box-shadow:var(--shadow)}
+.hero:before,.hero:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(255,224,170,.22);border-radius:50%}
+.hero:before{left:-95px;top:-90px}.hero:after{right:-95px;bottom:-100px}
+.hero-ornament{font-size:42px;color:#ffd58a;opacity:.9}
+.eyebrow{margin:0 0 6px;color:#c27824;font-size:11px;font-weight:800;letter-spacing:.08em}
+.hero .eyebrow{color:#ffdda5}
+h1,h2,h3,p{margin-top:0}
+.hero h1{font-size:clamp(25px,5vw,42px);line-height:1.35;margin:8px auto;max-width:780px}
+.hero-subtitle{font-weight:600;color:#ffe5bd;margin:10px 0 3px}
+.hero-note{font-size:12px;color:#ffedda}
+.hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{border:0;border-radius:999px;padding:10px 20px;font-weight:700;text-decoration:none;cursor:pointer}
+.btn-light{background:#fff4df;color:#873500}.btn-outline-light{background:transparent;color:white;border:1px solid #ffdfad}
+.quick-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px auto 24px}
+.quick-stats article{background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:16px;text-align:center;padding:13px;box-shadow:0 5px 16px rgba(100,50,0,.04)}
+.quick-stats strong{display:block;font-size:22px;color:var(--saffron)}.quick-stats span{font-size:11px;color:#916444}
+.section-card{background:var(--white);border:1px solid #f1dfc6;border-radius:var(--radius);padding:clamp(16px,3vw,26px);margin:20px auto;box-shadow:var(--shadow)}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.section-heading h2,.panchang-info h2{font-size:clamp(19px,3vw,25px);margin:0;color:var(--deep)}
+.year-pill{background:#fff0d7;color:#994100;border:1px solid #f1d2a5;border-radius:99px;padding:5px 13px;font-size:12px;font-weight:800}
+.toolbar{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px;margin-bottom:18px}
+.field-label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700;color:#70401e}
+.field-label select,.field-label input{width:100%;min-width:0;background:#fffaf2;border:1px solid var(--line);border-radius:11px;padding:10px 12px;color:var(--dark)}
+.calendar-nav{display:flex;align-items:center;justify-content:space-between;margin:12px 0}
+.calendar-nav h3{margin:0;font-size:18px;color:var(--deep)}
+.icon-btn{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:#fff5e5;color:var(--saffron);font-size:25px;cursor:pointer}
+.calendar-wrap{border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.weekdays,.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.weekdays{background:#fff0d7;color:#874000;font-size:11px;font-weight:800;text-align:center}
+.weekdays span{padding:9px 2px}
+.day-cell{position:relative;min-height:78px;padding:7px 4px;border-top:1px solid #f3e5d2;border-right:1px solid #f3e5d2;background:#fffdf9;text-align:center;cursor:pointer;color:var(--dark)}
+.day-cell:nth-child(7n){border-right:0}
+.day-cell.empty{background:#fffaf3;cursor:default}
+.day-cell .day-number{display:block;font-size:14px;font-weight:700}
+.day-cell .day-label{display:block;margin-top:4px;font-size:9px;line-height:1.35;color:#98501a;overflow-wrap:anywhere}
+.day-cell.has-event{background:#fff4e3}
+.day-cell.selected{box-shadow:inset 0 0 0 2px #c96a09;background:#ffebc9}
+.day-cell.today{background:#fff0d8}
+.day-cell:focus-visible{z-index:2}
+.calendar-hint{font-size:11px;color:#97785c;margin:10px 0 0}
+.event-list{display:grid;gap:10px}
+.event-item{display:flex;align-items:center;gap:13px;padding:12px;border:1px solid #f0dfc8;border-radius:14px;background:#fffaf2}
+.event-date{flex:0 0 58px;text-align:center;border-radius:11px;background:#fff0d6;color:#8d3900;padding:7px 3px}
+.event-date strong{display:block;font-size:21px;line-height:1.2}.event-date span{font-size:10px}
+.event-copy{min-width:0;flex:1}.event-copy strong{display:block;color:#682900;font-size:14px}.event-copy small{color:#997455;font-size:11px}
+.event-tag{font-size:10px;font-weight:700;color:#9c4a08;background:#fff0d7;padding:4px 8px;border-radius:99px;white-space:nowrap}
+.empty-message{text-align:center;color:#9b7654;padding:18px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:17px}
+.info-grid article{padding:13px;border-radius:13px;background:#fff7e9;border:1px solid #f3e1c5}
+.info-grid span{font-weight:800;color:#873700;font-size:13px}.info-grid p{font-size:11px;color:#8e7259;margin:5px 0 0}
+.notice{margin-top:18px;padding:14px 16px;border-left:4px solid #dc8a1e;background:#fff4df;border-radius:8px;color:#70431f;font-size:12px}
+.source-note{padding:8px 4px 25px;color:#876b51;font-size:11px}.source-note h2{font-size:15px;color:#70401e}.source-note p{margin:6px 0}.source-note a{color:#9a4808}
+.site-footer{margin-top:24px;padding:28px 16px;text-align:center;background:#512000;color:#ffe5bf;font-size:11px}
+.site-footer p:first-child{font-size:19px;color:#ffc66b;font-weight:800;margin-bottom:3px}
+.site-footer div{display:flex;justify-content:center;gap:17px;flex-wrap:wrap;margin-top:10px}
+.site-footer a{color:#ffd36f;text-decoration:none}
+.floating-actions{position:fixed;right:14px;bottom:18px;display:grid;gap:8px;z-index:15}
+.float-btn{display:grid;place-items:center;width:42px;height:42px;border:0;border-radius:50%;background:#a84300;color:#fff8e9;text-decoration:none;font-size:22px;box-shadow:0 5px 15px #57270040;cursor:pointer}
+@media(max-width:650px){
+ .container{width:min(100% - 22px,1080px)}.header-inner{min-height:60px}.top-nav{gap:11px}.top-nav a{font-size:11px}
+ .hero{padding:35px 14px 32px}.quick-stats{gap:8px}.quick-stats article{padding:10px 4px}
+ .toolbar{grid-template-columns:1fr 1fr}.search-field{grid-column:1/-1}
+ .day-cell{min-height:66px;padding:6px 2px}.day-cell .day-label{font-size:8px}.day-cell .day-number{font-size:13px}
+ .info-grid{grid-template-columns:repeat(2,1fr)}.event-tag{display:none}
+}
+@media(max-width:380px){.top-nav a:nth-child(2){display:none}.day-cell{min-height:58px}.day-cell .day-label{font-size:7px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
