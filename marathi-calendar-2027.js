@@ -1,204 +1,961 @@
-'use strict';
+
+"use strict";
+
+/* =========================================
+   KALSETU CALENDAR 2027
+   Marathi + English
+   Default location: Pune, Maharashtra
+========================================= */
 
 const YEAR = 2027;
-const MONTHS = ['जानेवारी','फेब्रुवारी','मार्च','एप्रिल','मे','जून','जुलै','ऑगस्ट','सप्टेंबर','ऑक्टोबर','नोव्हेंबर','डिसेंबर'];
-const WEEKDAYS = ['रवि','सोम','मंगळ','बुध','गुरु','शुक्र','शनि'];
-const TYPE_LABELS = {festival:'सण / उत्सव',ekadashi:'एकादशी',purnima:'पौर्णिमा',amavasya:'अमावस्या',sankashti:'संकष्टी'};
 
-// Pune/Maharashtra reference dates. Verify local observance and vrat tradition before religious use.
-const EVENTS = [
- ['2027-01-03','सफला एकादशी','ekadashi','मार्गशीर्ष कृष्ण एकादशी'],
- ['2027-01-15','मकर संक्रांत','festival','सूर्याचा मकर राशीत प्रवेश'],
- ['2027-01-18','पौष पुत्रदा एकादशी','ekadashi','पौष शुक्ल एकादशी'],
- ['2027-01-22','शाकंभरी पौर्णिमा','purnima','पौष शुक्ल पौर्णिमा'],
- ['2027-01-25','लंबोदर संकष्टी चतुर्थी','sankashti','पौष कृष्ण चतुर्थी'],
- ['2027-02-02','षट्तिला एकादशी','ekadashi','पौष कृष्ण एकादशी'],
- ['2027-02-06','माघ अमावस्या','amavasya','माघ कृष्ण अमावस्या'],
- ['2027-02-10','गणेश जयंती','festival','माघ शुक्ल चतुर्थी'],
- ['2027-02-11','वसंत पंचमी','festival','माघ शुक्ल पंचमी'],
- ['2027-02-13','रथ सप्तमी','festival','माघ शुक्ल सप्तमी'],
- ['2027-02-17','जया एकादशी','ekadashi','माघ शुक्ल एकादशी'],
- ['2027-02-20','माघ पौर्णिमा','purnima','माघ शुक्ल पौर्णिमा'],
- ['2027-02-24','द्विजप्रिय संकष्टी','sankashti','माघ कृष्ण चतुर्थी'],
- ['2027-03-03','विजया एकादशी','ekadashi','फाल्गुन कृष्ण एकादशी'],
- ['2027-03-06','महाशिवरात्री','festival','फाल्गुन कृष्ण चतुर्दशी'],
- ['2027-03-08','सोमवती अमावस्या','amavasya','फाल्गुन अमावस्या'],
- ['2027-03-18','आमलकी एकादशी','ekadashi','फाल्गुन शुक्ल एकादशी'],
- ['2027-03-21','होळी / होलिका दहन','festival','फाल्गुन पौर्णिमा'],
- ['2027-03-22','धुळवड','festival','फाल्गुन कृष्ण प्रतिपदा'],
- ['2027-03-22','फाल्गुन पौर्णिमा','purnima','पौर्णिमा संदर्भ दिनांक'],
- ['2027-03-25','भालचंद्र संकष्टी','sankashti','फाल्गुन कृष्ण चतुर्थी'],
- ['2027-03-27','रंगपंचमी','festival','फाल्गुन कृष्ण पंचमी'],
- ['2027-04-02','पापमोचनी एकादशी','ekadashi','फाल्गुन कृष्ण एकादशी'],
- ['2027-04-07','गुढीपाडवा','festival','चैत्र शुक्ल प्रतिपदा; शके १९४९ प्रारंभ'],
- ['2027-04-07','चैत्र नवरात्रारंभ','festival','चैत्र शुक्ल प्रतिपदा'],
- ['2027-04-09','चैत्रगौर / गौरी तृतीया','festival','चैत्र शुक्ल तृतीया'],
- ['2027-04-14','मेष संक्रांत','festival','सूर्याचा मेष राशीत प्रवेश'],
- ['2027-04-14','डॉ. बाबासाहेब आंबेडकर जयंती','festival','राष्ट्रीय स्मृतिदिन'],
- ['2027-04-15','श्रीराम नवमी','festival','चैत्र शुक्ल नवमी'],
- ['2027-04-17','कामदा एकादशी','ekadashi','चैत्र शुक्ल एकादशी'],
- ['2027-04-20','हनुमान जयंती','festival','चैत्र पौर्णिमा'],
- ['2027-04-20','चैत्र पौर्णिमा','purnima','चैत्र शुक्ल पौर्णिमा'],
- ['2027-04-24','विकट संकष्टी','sankashti','चैत्र कृष्ण चतुर्थी'],
- ['2027-05-01','महाराष्ट्र दिन','festival','महाराष्ट्र स्थापना दिन'],
- ['2027-05-02','वरुथिनी एकादशी','ekadashi','चैत्र कृष्ण एकादशी'],
- ['2027-05-06','वैशाख अमावस्या','amavasya','वैशाख कृष्ण अमावस्या'],
- ['2027-05-08','परशुराम जयंती','festival','वैशाख शुक्ल तृतीया'],
- ['2027-05-09','अक्षय्य तृतीया','festival','वैशाख शुक्ल तृतीया'],
- ['2027-05-16','मोहिनी एकादशी','ekadashi','वैशाख शुक्ल एकादशी'],
- ['2027-05-18','नृसिंह जयंती','festival','वैशाख शुक्ल चतुर्दशी'],
- ['2027-05-20','बुद्ध पौर्णिमा','purnima','वैशाख शुक्ल पौर्णिमा'],
- ['2027-05-23','एकदंत संकष्टी','sankashti','वैशाख कृष्ण चतुर्थी'],
- ['2027-06-01','अपरा एकादशी','ekadashi','वैशाख कृष्ण एकादशी'],
- ['2027-06-04','शनी जयंती / ज्येष्ठ अमावस्या','amavasya','ज्येष्ठ कृष्ण अमावस्या'],
- ['2027-06-13','गंगा दशहरा','festival','ज्येष्ठ शुक्ल दशमी'],
- ['2027-06-14','निर्जला एकादशी','ekadashi','ज्येष्ठ शुक्ल एकादशी'],
- ['2027-06-18','वटपौर्णिमा','purnima','ज्येष्ठ शुक्ल पौर्णिमा'],
- ['2027-06-22','कृष्णपिंगळा संकष्टी','sankashti','ज्येष्ठ कृष्ण चतुर्थी'],
- ['2027-06-30','योगिनी एकादशी','ekadashi','ज्येष्ठ कृष्ण एकादशी'],
- ['2027-07-04','आषाढ अमावस्या','amavasya','आषाढ कृष्ण अमावस्या'],
- ['2027-07-14','देवशयनी / आषाढी एकादशी','ekadashi','आषाढ शुक्ल एकादशी'],
- ['2027-07-18','गुरुपौर्णिमा','purnima','आषाढ शुक्ल पौर्णिमा'],
- ['2027-07-22','गजानन संकष्टी','sankashti','आषाढ कृष्ण चतुर्थी'],
- ['2027-07-29','कामिका एकादशी','ekadashi','आषाढ कृष्ण एकादशी'],
- ['2027-08-02','सोमवती अमावस्या','amavasya','श्रावण अमावस्या'],
- ['2027-08-06','नागपंचमी','festival','श्रावण शुक्ल पंचमी'],
- ['2027-08-12','श्रावण पुत्रदा एकादशी','ekadashi','श्रावण शुक्ल एकादशी'],
- ['2027-08-13','वरलक्ष्मी व्रत','festival','श्रावणातील शुक्रवार'],
- ['2027-08-17','नारळी पौर्णिमा','purnima','श्रावण शुक्ल पौर्णिमा'],
- ['2027-08-17','रक्षाबंधन','festival','श्रावण पौर्णिमा'],
- ['2027-08-20','हेरंब संकष्टी','sankashti','श्रावण कृष्ण चतुर्थी'],
- ['2027-08-25','श्रीकृष्ण जन्माष्टमी','festival','श्रावण कृष्ण अष्टमी'],
- ['2027-08-26','दहीहंडी / गोपाळकाला','festival','जन्माष्टमी उत्सव'],
- ['2027-08-28','अजा एकादशी','ekadashi','श्रावण कृष्ण एकादशी'],
- ['2027-08-31','बैलपोळा / पिठोरी अमावस्या','festival','श्रावण अमावस्या'],
- ['2027-08-31','भाद्रपदपूर्व अमावस्या','amavasya','अमावस्या संदर्भ दिनांक'],
- ['2027-09-03','हरतालिका तृतीया','festival','भाद्रपद शुक्ल तृतीया'],
- ['2027-09-04','श्री गणेश चतुर्थी','festival','भाद्रपद शुक्ल चतुर्थी'],
- ['2027-09-04','ऋषी पंचमी','festival','भाद्रपद शुक्ल पंचमी'],
- ['2027-09-08','गौरी पूजन','festival','भाद्रपद शुक्ल अष्टमी'],
- ['2027-09-11','पार्श्व एकादशी','ekadashi','भाद्रपद शुक्ल एकादशी'],
- ['2027-09-14','अनंत चतुर्दशी / गणेश विसर्जन','festival','गणेशोत्सव समारोप'],
- ['2027-09-15','भाद्रपद पौर्णिमा','purnima','भाद्रपद शुक्ल पौर्णिमा'],
- ['2027-09-16','पितृपक्षारंभ','festival','भाद्रपद कृष्ण प्रतिपदा'],
- ['2027-09-19','विघ्नराज संकष्टी','sankashti','आश्विन कृष्ण चतुर्थी'],
- ['2027-09-26','इंदिरा एकादशी','ekadashi','आश्विन कृष्ण एकादशी'],
- ['2027-09-29','आश्विन अमावस्या','amavasya','आश्विन कृष्ण अमावस्या'],
- ['2027-09-30','शारदीय नवरात्रारंभ','festival','आश्विन शुक्ल प्रतिपदा'],
- ['2027-10-09','दसरा / विजयादशमी','festival','आश्विन शुक्ल दशमी'],
- ['2027-10-11','पापांकुशा एकादशी','ekadashi','आश्विन शुक्ल एकादशी'],
- ['2027-10-14','कोजागिरी पौर्णिमा','purnima','आश्विन पौर्णिमा'],
- ['2027-10-25','रमा एकादशी','ekadashi','कार्तिक कृष्ण एकादशी'],
- ['2027-10-26','वसुबारस','festival','दीपावली प्रारंभ'],
- ['2027-10-28','नरक चतुर्दशी','festival','दीपावली उत्सव'],
- ['2027-10-29','लक्ष्मीपूजन / दिवाळी','festival','अमावस्या; लक्ष्मीपूजन'],
- ['2027-10-29','कार्तिक अमावस्या','amavasya','कार्तिक कृष्ण अमावस्या'],
- ['2027-10-30','दिवाळी पाडवा / बलिप्रतिपदा','festival','कार्तिक शुक्ल प्रतिपदा'],
- ['2027-10-31','भाऊबीज','festival','कार्तिक शुक्ल द्वितीया'],
- ['2027-11-10','देवउठनी / प्रबोधिनी एकादशी','ekadashi','कार्तिक शुक्ल एकादशी'],
- ['2027-11-11','तुळशी विवाह','festival','कार्तिक शुक्ल द्वादशीपर्यंत प्रचलित'],
- ['2027-11-14','कार्तिक पौर्णिमा / त्रिपुरारी पौर्णिमा','purnima','कार्तिक शुक्ल पौर्णिमा'],
- ['2027-11-24','उत्पन्ना एकादशी','ekadashi','मार्गशीर्ष कृष्ण एकादशी'],
- ['2027-11-28','मार्गशीर्ष अमावस्या','amavasya','मार्गशीर्ष कृष्ण अमावस्या'],
- ['2027-12-06','महापरिनिर्वाण दिन','festival','डॉ. बाबासाहेब आंबेडकर स्मृतिदिन'],
- ['2027-12-09','मोक्षदा एकादशी','ekadashi','मार्गशीर्ष शुक्ल एकादशी'],
- ['2027-12-13','दत्त जयंती','festival','मार्गशीर्ष पौर्णिमा'],
- ['2027-12-13','मार्गशीर्ष पौर्णिमा','purnima','मार्गशीर्ष शुक्ल पौर्णिमा'],
- ['2027-12-23','सफला एकादशी','ekadashi','पौष कृष्ण एकादशी'],
- ['2027-12-27','पौष अमावस्या','amavasya','पौष कृष्ण अमावस्या']
-].map(([date,name,type,detail])=>({date,name,type,detail}));
+const months = [
+  { en: "January", mr: "जानेवारी" },
+  { en: "February", mr: "फेब्रुवारी" },
+  { en: "March", mr: "मार्च" },
+  { en: "April", mr: "एप्रिल" },
+  { en: "May", mr: "मे" },
+  { en: "June", mr: "जून" },
+  { en: "July", mr: "जुलै" },
+  { en: "August", mr: "ऑगस्ट" },
+  { en: "September", mr: "सप्टेंबर" },
+  { en: "October", mr: "ऑक्टोबर" },
+  { en: "November", mr: "नोव्हेंबर" },
+  { en: "December", mr: "डिसेंबर" }
+];
+
+const weekdays = [
+  "Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"
+];
+
+const weekdaysMarathi = [
+  "रवि", "सोम", "मंगळ", "बुध",
+  "गुरु", "शुक्र", "शनि"
+];
+
+const marathiDigits = [
+  "०", "१", "२", "३", "४",
+  "५", "६", "७", "८", "९"
+];
+
+function toMarathiNumber(number) {
+  return String(number).replace(/[0-9]/g, digit =>
+    marathiDigits[Number(digit)]
+  );
+}
+
+function dateKey(month, day) {
+  return `${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+}
+
+function formatDate(date) {
+  return new Intl.DateTimeFormat("en-IN", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "Asia/Kolkata"
+  }).format(date);
+}
+
+/* =========================================
+   EVENTS DATABASE
+   Categories:
+   holiday, national, festival,
+   jayanti, international
+========================================= */
+
+const events = [
+
+  // JANUARY
+
+  {
+    date: "01-01",
+    en: "New Year's Day",
+    mr: "नववर्ष दिन",
+    category: "international"
+  },
+  {
+    date: "01-12",
+    en: "National Youth Day",
+    mr: "राष्ट्रीय युवा दिन",
+    category: "national"
+  },
+  {
+    date: "01-15",
+    en: "Indian Army Day",
+    mr: "भारतीय सैन्य दिन",
+    category: "national"
+  },
+  {
+    date: "01-23",
+    en: "Netaji Subhas Chandra Bose Jayanti",
+    mr: "नेताजी सुभाषचंद्र बोस जयंती",
+    category: "jayanti"
+  },
+  {
+    date: "01-24",
+    en: "National Girl Child Day",
+    mr: "राष्ट्रीय बालिका दिन",
+    category: "national"
+  },
+  {
+    date: "01-25",
+    en: "National Voters' Day",
+    mr: "राष्ट्रीय मतदार दिन",
+    category: "national"
+  },
+  {
+    date: "01-26",
+    en: "Republic Day",
+    mr: "प्रजासत्ताक दिन",
+    category: "holiday"
+  },
+  {
+    date: "01-30",
+    en: "Martyrs' Day",
+    mr: "हुतात्मा दिन",
+    category: "national"
+  },
+
+  // FEBRUARY
+
+  {
+    date: "02-04",
+    en: "World Cancer Day",
+    mr: "जागतिक कर्करोग दिन",
+    category: "international"
+  },
+  {
+    date: "02-19",
+    en: "Chhatrapati Shivaji Maharaj Jayanti",
+    mr: "छत्रपती शिवाजी महाराज जयंती",
+    category: "holiday"
+  },
+  {
+    date: "02-21",
+    en: "International Mother Language Day",
+    mr: "आंतरराष्ट्रीय मातृभाषा दिन",
+    category: "international"
+  },
+  {
+    date: "02-28",
+    en: "National Science Day",
+    mr: "राष्ट्रीय विज्ञान दिन",
+    category: "national"
+  },
+
+  // MARCH
+
+  {
+    date: "03-06",
+    en: "Maha Shivratri",
+    mr: "महाशिवरात्री",
+    category: "holiday"
+  },
+  {
+    date: "03-08",
+    en: "International Women's Day",
+    mr: "जागतिक महिला दिन",
+    category: "international"
+  },
+  {
+    date: "03-10",
+    en: "Ramzan Id",
+    mr: "रमजान ईद",
+    category: "holiday"
+  },
+  {
+    date: "03-22",
+    en: "Holi - Second Day / Dhulivandan",
+    mr: "धुळवड",
+    category: "holiday"
+  },
+  {
+    date: "03-26",
+    en: "Good Friday",
+    mr: "गुड फ्रायडे",
+    category: "holiday"
+  },
+
+  // APRIL
+
+  {
+    date: "04-07",
+    en: "Gudi Padwa",
+    mr: "गुढीपाडवा",
+    category: "holiday"
+  },
+  {
+    date: "04-07",
+    en: "World Health Day",
+    mr: "जागतिक आरोग्य दिन",
+    category: "international"
+  },
+  {
+    date: "04-11",
+    en: "Mahatma Jyotiba Phule Jayanti",
+    mr: "महात्मा ज्योतिबा फुले जयंती",
+    category: "jayanti"
+  },
+  {
+    date: "04-14",
+    en: "Dr. Babasaheb Ambedkar Jayanti",
+    mr: "डॉ. बाबासाहेब आंबेडकर जयंती",
+    category: "holiday"
+  },
+  {
+    date: "04-15",
+    en: "Ram Navami",
+    mr: "रामनवमी",
+    category: "holiday"
+  },
+  {
+    date: "04-19",
+    en: "Mahavir Janma Kalyanak",
+    mr: "महावीर जयंती",
+    category: "holiday"
+  },
+  {
+    date: "04-22",
+    en: "Earth Day",
+    mr: "जागतिक वसुंधरा दिन",
+    category: "international"
+  },
+
+  // MAY
+
+  {
+    date: "05-01",
+    en: "Maharashtra Day",
+    mr: "महाराष्ट्र दिन",
+    category: "holiday"
+  },
+  {
+    date: "05-01",
+    en: "International Workers' Day",
+    mr: "आंतरराष्ट्रीय कामगार दिन",
+    category: "international"
+  },
+  {
+    date: "05-11",
+    en: "National Technology Day",
+    mr: "राष्ट्रीय तंत्रज्ञान दिन",
+    category: "national"
+  },
+  {
+    date: "05-17",
+    en: "Bakri Id",
+    mr: "बकरी ईद",
+    category: "holiday"
+  },
+  {
+    date: "05-20",
+    en: "Buddha Purnima",
+    mr: "बुद्ध पौर्णिमा",
+    category: "holiday"
+  },
+  {
+    date: "05-31",
+    en: "World No Tobacco Day",
+    mr: "जागतिक तंबाखू विरोधी दिन",
+    category: "international"
+  },
+
+  // JUNE
+
+  {
+    date: "06-05",
+    en: "World Environment Day",
+    mr: "जागतिक पर्यावरण दिन",
+    category: "international"
+  },
+  {
+    date: "06-16",
+    en: "Muharram",
+    mr: "मोहरम",
+    category: "holiday"
+  },
+  {
+    date: "06-21",
+    en: "International Yoga Day",
+    mr: "आंतरराष्ट्रीय योग दिन",
+    category: "international"
+  },
+
+  // JULY
+
+  {
+    date: "07-01",
+    en: "National Doctors' Day",
+    mr: "राष्ट्रीय डॉक्टर दिन",
+    category: "national"
+  },
+  {
+    date: "07-26",
+    en: "Kargil Vijay Diwas",
+    mr: "कारगिल विजय दिवस",
+    category: "national"
+  },
+
+  // AUGUST
+
+  {
+    date: "08-09",
+    en: "Quit India Movement Day",
+    mr: "ऑगस्ट क्रांती दिन",
+    category: "national"
+  },
+  {
+    date: "08-15",
+    en: "Independence Day",
+    mr: "स्वातंत्र्य दिन",
+    category: "holiday"
+  },
+  {
+    date: "08-15",
+    en: "Parsi New Year",
+    mr: "पारशी नववर्ष",
+    category: "holiday"
+  },
+  {
+    date: "08-15",
+    en: "Id-e-Milad",
+    mr: "ईद-ए-मिलाद",
+    category: "holiday"
+  },
+  {
+    date: "08-29",
+    en: "National Sports Day",
+    mr: "राष्ट्रीय क्रीडा दिन",
+    category: "national"
+  },
+
+  // SEPTEMBER
+
+  {
+    date: "09-04",
+    en: "Ganesh Chaturthi",
+    mr: "श्री गणेश चतुर्थी",
+    category: "holiday"
+  },
+  {
+    date: "09-05",
+    en: "Teachers' Day",
+    mr: "शिक्षक दिन",
+    category: "national"
+  },
+  {
+    date: "09-14",
+    en: "Hindi Diwas",
+    mr: "हिंदी दिवस",
+    category: "national"
+  },
+
+  // OCTOBER
+
+  {
+    date: "10-02",
+    en: "Mahatma Gandhi Jayanti",
+    mr: "महात्मा गांधी जयंती",
+    category: "holiday"
+  },
+  {
+    date: "10-02",
+    en: "International Day of Non-Violence",
+    mr: "आंतरराष्ट्रीय अहिंसा दिन",
+    category: "international"
+  },
+  {
+    date: "10-09",
+    en: "Dussehra / Vijayadashami",
+    mr: "विजयादशमी / दसरा",
+    category: "holiday"
+  },
+  {
+    date: "10-29",
+    en: "Diwali Amavasya / Lakshmi Pujan",
+    mr: "लक्ष्मीपूजन",
+    category: "holiday"
+  },
+  {
+    date: "10-30",
+    en: "Diwali / Balipratipada",
+    mr: "दिवाळी पाडवा",
+    category: "holiday"
+  },
+  {
+    date: "10-31",
+    en: "Bhaubeej",
+    mr: "भाऊबीज",
+    category: "holiday"
+  },
+
+  // NOVEMBER
+
+  {
+    date: "11-14",
+    en: "Children's Day",
+    mr: "बालदिन",
+    category: "national"
+  },
+  {
+    date: "11-14",
+    en: "Guru Nanak Jayanti",
+    mr: "गुरुनानक जयंती",
+    category: "holiday"
+  },
+  {
+    date: "11-26",
+    en: "Constitution Day",
+    mr: "संविधान दिन",
+    category: "national"
+  },
+
+  // DECEMBER
+
+  {
+    date: "12-04",
+    en: "Indian Navy Day",
+    mr: "भारतीय नौदल दिन",
+    category: "national"
+  },
+  {
+    date: "12-10",
+    en: "Human Rights Day",
+    mr: "मानवाधिकार दिन",
+    category: "international"
+  },
+  {
+    date: "12-16",
+    en: "Vijay Diwas",
+    mr: "विजय दिवस",
+    category: "national"
+  },
+  {
+    date: "12-25",
+    en: "Christmas",
+    mr: "नाताळ",
+    category: "holiday"
+  }
+
+];
+
+/* =========================================
+   CALENDAR STATE
+========================================= */
 
 let currentMonth = 0;
-let selectedDate = null;
-const $ = id => document.getElementById(id);
-const monthSelect = $('monthSelect');
-const filterSelect = $('filterSelect');
-const searchInput = $('searchInput');
 
-MONTHS.forEach((month,index)=>{
-  const option=document.createElement('option');
-  option.value=String(index); option.textContent=month; monthSelect.append(option);
-});
+const calendarGrid =
+  document.getElementById("calendarGrid");
 
-function dateKey(y,m,d){return `${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;}
-function eventsForMonth(month){
-  return EVENTS.filter(event=>Number(event.date.slice(5,7))===month+1);
+const monthTitle =
+  document.getElementById("monthTitle");
+
+const monthMarathi =
+  document.getElementById("monthMarathi");
+
+const dayDetails =
+  document.getElementById("dayDetails");
+
+/* =========================================
+   FIND EVENTS
+========================================= */
+
+function getEvents(month, day) {
+  const key = dateKey(month, day);
+
+  return events.filter(event => event.date === key);
 }
-function filteredEvents(){
-  const query=searchInput.value.trim().toLocaleLowerCase('mr');
-  const type=filterSelect.value;
-  return eventsForMonth(currentMonth).filter(event=>{
-    const matchesType=type==='all'||event.type===type;
-    const matchesQuery=!query||(event.name+' '+event.detail).toLocaleLowerCase('mr').includes(query);
-    return matchesType&&matchesQuery;
-  }).sort((a,b)=>a.date.localeCompare(b.date));
-}
-function renderCalendar(){
-  const firstDay=new Date(YEAR,currentMonth,1).getDay();
-  const daysInMonth=new Date(YEAR,currentMonth+1,0).getDate();
-  const grid=$('calendarGrid');
-  grid.replaceChildren();
-  for(let i=0;i<firstDay;i++){
-    const blank=document.createElement('div');blank.className='day-cell empty';blank.setAttribute('aria-hidden','true');grid.append(blank);
-  }
-  for(let day=1;day<=daysInMonth;day++){
-    const key=dateKey(YEAR,currentMonth,day);
-    const dayEvents=EVENTS.filter(event=>event.date===key);
-    const cell=document.createElement('button');
-    cell.type='button';cell.className='day-cell'+(dayEvents.length?' has-event':'')+(selectedDate===key?' selected':'');
-    cell.setAttribute('aria-label',`${day} ${MONTHS[currentMonth]} 2027${dayEvents.length?', '+dayEvents.map(e=>e.name).join(', '):''}`);
-    const number=document.createElement('span');number.className='day-number';number.textContent=String(day);cell.append(number);
-    if(dayEvents.length){
-      const label=document.createElement('span');label.className='day-label';
-      label.textContent=dayEvents.length>1?`${dayEvents[0].name} +${dayEvents.length-1}`:dayEvents[0].name;
-      cell.append(label);
-    }
-    cell.addEventListener('click',()=>{selectedDate=key;renderCalendar();renderEvents();});
-    grid.append(cell);
-  }
-  $('monthHeading').textContent=`${MONTHS[currentMonth]} २०२७`;
-  $('eventsHeading').textContent=`${MONTHS[currentMonth]} २०२७ मधील सण आणि व्रत`;
-  monthSelect.value=String(currentMonth);
-}
-function renderEvents(){
-  const list=$('eventList');list.replaceChildren();
-  const events=filteredEvents().filter(event=>!selectedDate||event.date===selectedDate);
-  $('emptyMessage').hidden=events.length!==0;
-  events.forEach(event=>{
-    const date=new Date(`${event.date}T12:00:00`);
-    const item=document.createElement('article');item.className='event-item';
-    const dateBox=document.createElement('div');dateBox.className='event-date';
-    const day=document.createElement('strong');day.textContent=String(date.getDate());
-    const weekday=document.createElement('span');weekday.textContent=WEEKDAYS[date.getDay()];
-    dateBox.append(day,weekday);
-    const copy=document.createElement('div');copy.className='event-copy';
-    const name=document.createElement('strong');name.textContent=event.name;
-    const detail=document.createElement('small');detail.textContent=event.detail;
-    copy.append(name,detail);
-    const tag=document.createElement('span');tag.className='event-tag';tag.textContent=TYPE_LABELS[event.type]||'कार्यक्रम';
-    item.append(dateBox,copy,tag);list.append(item);
+
+/* =========================================
+   RENDER CALENDAR
+========================================= */
+
+function renderCalendar(month) {
+
+  currentMonth = month;
+
+  calendarGrid.innerHTML = "";
+
+  monthTitle.textContent = months[month].en;
+  monthMarathi.textContent = months[month].mr + " २०२७";
+
+  // Weekday headings
+
+  weekdays.forEach((day, index) => {
+
+    const heading = document.createElement("div");
+
+    heading.className = "weekday";
+    heading.innerHTML =
+      `${day}<br><small>${weekdaysMarathi[index]}</small>`;
+
+    calendarGrid.appendChild(heading);
   });
+
+  const firstDay = new Date(YEAR, month, 1).getDay();
+
+  const totalDays = new Date(YEAR, month + 1, 0).getDate();
+
+  // Empty cells before first day
+
+  for (let i = 0; i < firstDay; i++) {
+
+    const empty = document.createElement("div");
+
+    calendarGrid.appendChild(empty);
+  }
+
+  // Calendar days
+
+  for (let day = 1; day <= totalDays; day++) {
+
+    const cell = document.createElement("button");
+
+    cell.type = "button";
+    cell.className = "calendar-day";
+
+    const today = new Date();
+
+    const isToday =
+      today.getFullYear() === YEAR &&
+      today.getMonth() === month &&
+      today.getDate() === day;
+
+    const dayEvents = getEvents(month, day);
+
+    const hasHoliday = dayEvents.some(
+      event => event.category === "holiday"
+    );
+
+    if (isToday) {
+      cell.classList.add("today");
+    }
+
+    if (hasHoliday) {
+      cell.classList.add("holiday");
+    } else if (dayEvents.length > 0) {
+      cell.classList.add("event");
+    }
+
+    const number = document.createElement("span");
+    number.className = "day-en";
+    number.textContent = day;
+
+    const marathiNumber = document.createElement("span");
+    marathiNumber.className = "day-mr";
+    marathiNumber.textContent = toMarathiNumber(day);
+
+    cell.append(number, marathiNumber);
+
+    if (dayEvents.length > 0) {
+
+      const marker = document.createElement("span");
+
+      marker.className = "day-marker";
+
+      marker.textContent =
+        dayEvents.length > 1
+          ? `${dayEvents.length} कार्यक्रम`
+          : "● विशेष";
+
+      cell.appendChild(marker);
+    }
+
+    cell.setAttribute(
+      "aria-label",
+      `${day} ${months[month].en} 2027`
+    );
+
+    cell.addEventListener("click", () => {
+      showDayDetails(month, day);
+    });
+
+    calendarGrid.appendChild(cell);
+  }
+
 }
-function changeMonth(next){
-  currentMonth=Math.max(0,Math.min(11,next));selectedDate=null;renderCalendar();renderEvents();
+
+/* =========================================
+   DAY DETAILS
+========================================= */
+
+function showDayDetails(month, day) {
+
+  const date = new Date(YEAR, month, day);
+
+  const dayName = weekdays[date.getDay()];
+  const dayNameMr = weekdaysMarathi[date.getDay()];
+
+  const dayEvents = getEvents(month, day);
+
+  dayDetails.innerHTML = "";
+
+  const heading = document.createElement("h3");
+
+  heading.textContent =
+    `${day} ${months[month].en} 2027`;
+
+  const subheading = document.createElement("p");
+
+  subheading.textContent =
+    `${toMarathiNumber(day)} ${months[month].mr} २०२७ | ${dayName} (${dayNameMr})`;
+
+  dayDetails.append(heading, subheading);
+
+  if (dayEvents.length === 0) {
+
+    const noEvent = document.createElement("p");
+
+    noEvent.textContent =
+      "या दिवशी नोंदवलेला विशेष कार्यक्रम उपलब्ध नाही.";
+
+    dayDetails.appendChild(noEvent);
+
+  } else {
+
+    dayEvents.forEach(event => {
+
+      const item = document.createElement("p");
+
+      item.style.marginTop = "10px";
+
+      const title = document.createElement("strong");
+      title.textContent = `${event.mr} | ${event.en}`;
+
+      const type = document.createElement("span");
+      type.className = "event-type";
+      type.textContent = getCategoryName(event.category);
+
+      item.append(title, document.createTextNode(" "), type);
+
+      dayDetails.appendChild(item);
+
+    });
+
+  }
+
 }
-$('prevMonth').addEventListener('click',()=>changeMonth(currentMonth-1));
-$('nextMonth').addEventListener('click',()=>changeMonth(currentMonth+1));
-monthSelect.addEventListener('change',()=>changeMonth(Number(monthSelect.value)));
-filterSelect.addEventListener('change',()=>{selectedDate=null;renderCalendar();renderEvents();});
-searchInput.addEventListener('input',()=>{selectedDate=null;renderCalendar();renderEvents();});
-$('topBtn').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
-async function sharePage(){
-  const shareData={title:document.title,text:'मराठी सण उत्सव दिनदर्शिका २०२७ पाहा.',url:window.location.href};
-  try{
-    if(navigator.share) await navigator.share(shareData);
-    else if(navigator.clipboard){await navigator.clipboard.writeText(shareData.url);alert('वेबसाइटची लिंक कॉपी झाली.');}
-    else window.open('https://wa.me/?text='+encodeURIComponent(shareData.text+' '+shareData.url),'_blank','noopener');
-  }catch(error){if(error.name!=='AbortError') alert('शेअर करता आले नाही. कृपया लिंक कॉपी करा.');}
+
+/* =========================================
+   CATEGORY NAMES
+========================================= */
+
+function getCategoryName(category) {
+
+  const labels = {
+    holiday: "सार्वजनिक सुट्टी",
+    national: "राष्ट्रीय दिवस",
+    festival: "सण आणि उत्सव",
+    jayanti: "जयंती / स्मृतिदिन",
+    international: "आंतरराष्ट्रीय दिवस"
+  };
+
+  return labels[category] || "विशेष दिवस";
 }
-$('sharePageBtn').addEventListener('click',sharePage);
-$('whatsappBtn').addEventListener('click',()=>{
-  const text='मराठी सण उत्सव दिनदर्शिका २०२७ पाहा: '+window.location.href;
-  window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener');
+
+/* =========================================
+   MONTH NAVIGATION
+========================================= */
+
+document.getElementById("prevMonth")
+  .addEventListener("click", () => {
+
+    if (currentMonth > 0) {
+      renderCalendar(currentMonth - 1);
+    }
+
+  });
+
+document.getElementById("nextMonth")
+  .addEventListener("click", () => {
+
+    if (currentMonth < 11) {
+      renderCalendar(currentMonth + 1);
+    }
+
+  });
+
+/* =========================================
+   TODAY'S DATE
+========================================= */
+
+function updateToday() {
+
+  const now = new Date();
+
+  const englishDate = new Intl.DateTimeFormat(
+    "en-IN",
+    {
+      weekday: "long",
+      day: "numeric",
+      month: "long",
+      year: "numeric",
+      timeZone: "Asia/Kolkata"
+    }
+  ).format(now);
+
+  const marathiDate = new Intl.DateTimeFormat(
+    "mr-IN",
+    {
+      weekday: "long",
+      day: "numeric",
+      month: "long",
+      year: "numeric",
+      timeZone: "Asia/Kolkata"
+    }
+  ).format(now);
+
+  document.getElementById("todayDate").textContent =
+    englishDate;
+
+  document.getElementById("todayMarathi").textContent =
+    marathiDate;
+}
+
+document.getElementById("todayBtn")
+  .addEventListener("click", () => {
+
+    const now = new Date();
+
+    if (now.getFullYear() === YEAR) {
+
+      renderCalendar(now.getMonth());
+
+      showDayDetails(now.getMonth(), now.getDate());
+
+      document.getElementById("calendar")
+        .scrollIntoView({ behavior: "smooth" });
+
+    } else {
+
+      alert("2027 चे Calendar पाहण्यासाठी महिना निवडा.");
+
+      document.getElementById("calendar")
+        .scrollIntoView({ behavior: "smooth" });
+
+    }
+
+  });
+
+/* =========================================
+   EVENTS LIST
+========================================= */
+
+const eventList =
+  document.getElementById("eventList");
+
+const eventSearch =
+  document.getElementById("eventSearch");
+
+const eventFilter =
+  document.getElementById("eventFilter");
+
+function renderEvents() {
+
+  eventList.innerHTML = "";
+
+  const query = eventSearch.value
+    .trim()
+    .toLowerCase();
+
+  const category = eventFilter.value;
+
+  const filtered = events.filter(event => {
+
+    const matchesSearch =
+      event.en.toLowerCase().includes(query) ||
+      event.mr.toLowerCase().includes(query);
+
+    const matchesCategory =
+      category === "all" ||
+      event.category === category;
+
+    return matchesSearch && matchesCategory;
+
+  });
+
+  if (filtered.length === 0) {
+
+    const message = document.createElement("p");
+
+    message.className = "no-results";
+    message.textContent = "माहिती सापडली नाही.";
+
+    eventList.appendChild(message);
+    return;
+  }
+
+  filtered.forEach(event => {
+
+    const [month, day] = event.date.split("-").map(Number);
+
+    const card = document.createElement("article");
+    card.className = "event-card";
+
+    const dateBox = document.createElement("div");
+    dateBox.className = "event-date";
+
+    const dateNumber = document.createElement("strong");
+    dateNumber.textContent = day;
+
+    const monthName = document.createElement("span");
+    monthName.textContent = months[month - 1].en.slice(0, 3);
+
+    dateBox.append(dateNumber, monthName);
+
+    const info = document.createElement("div");
+    info.className = "event-info";
+
+    const title = document.createElement("h3");
+    title.textContent = event.mr;
+
+    const english = document.createElement("p");
+    english.textContent = event.en;
+
+    const type = document.createElement("span");
+    type.className = "event-type";
+    type.textContent = getCategoryName(event.category);
+
+    info.append(title, english, type);
+
+    card.append(dateBox, info);
+
+    eventList.appendChild(card);
+
+  });
+
+}
+
+eventSearch.addEventListener("input", renderEvents);
+eventFilter.addEventListener("change", renderEvents);
+
+/* =========================================
+   IMPORTANT DAYS
+========================================= */
+
+function renderImportantDays() {
+
+  const importantList =
+    document.getElementById("importantList");
+
+  importantList.innerHTML = "";
+
+  const importantEvents = events.filter(event =>
+    event.category === "national" ||
+    event.category === "international" ||
+    event.category === "jayanti"
+  );
+
+  importantEvents.forEach(event => {
+
+    const [month, day] = event.date.split("-").map(Number);
+
+    const card = document.createElement("article");
+    card.className = "event-card";
+
+    const dateBox = document.createElement("div");
+    dateBox.className = "event-date";
+
+    const number = document.createElement("strong");
+    number.textContent = day;
+
+    const monthName = document.createElement("span");
+    monthName.textContent = months[month - 1].en.slice(0, 3);
+
+    dateBox.append(number, monthName);
+
+    const info = document.createElement("div");
+    info.className = "event-info";
+
+    const title = document.createElement("h3");
+    title.textContent = event.en;
+
+    const subtitle = document.createElement("p");
+    subtitle.textContent = event.mr;
+
+    info.append(title, subtitle);
+
+    card.append(dateBox, info);
+
+    importantList.appendChild(card);
+
+  });
+
+}
+
+/* =========================================
+   WHATSAPP SHARE
+========================================= */
+
+document.getElementById("shareBtn")
+  .addEventListener("click", async () => {
+
+    const shareText =
+      "कालसेतू Calendar 2027 - मराठी आणि English दिनदर्शिका पाहा!\n" +
+      window.location.href;
+
+    if (navigator.share) {
+
+      try {
+
+        await navigator.share({
+          title: "कालसेतू Calendar 2027",
+          text: "मराठी आणि English Calendar 2027",
+          url: window.location.href
+        });
+
+      } catch (error) {
+
+        if (error.name !== "AbortError") {
+          console.error("Share failed:", error);
+        }
+
+      }
+
+    } else {
+
+      const whatsappURL =
+        "https://wa.me/?text=" +
+        encodeURIComponent(shareText);
+
+      window.open(whatsappURL, "_blank", "noopener");
+
+    }
+
+  });
+
+/* =========================================
+   BACK TO TOP
+========================================= */
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", () => {
+
+  backTop.classList.toggle(
+    "show",
+    window.scrollY > 400
+  );
+
 });
-renderCalendar();renderEvents();
+
+backTop.addEventListener("click", () => {
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+});
+
+/* =========================================
+   INITIALIZE
+========================================= */
+
+renderCalendar(0);
+updateToday();
+renderEvents();
+renderImportantDays();
+
