@@ -805,3 +805,131 @@ getElement("citySelect")?.addEventListener("change", () => {
 ========================================= */
 
 loadPanchang();
+/* =========================================
+   PANCHANG SHARE FUNCTIONALITY
+========================================= */
+
+const whatsappBtn = getElement("whatsappShare");
+const shareBtn = getElement("shareButton");
+const copyBtn = getElement("copyButton");
+
+function getPanchangShareURL() {
+    return window.location.href.split("#")[0];
+}
+
+function getPanchangShareText() {
+    const date = getElement("currentDate")?.textContent || "";
+
+    const tithi = getElement("tithi")?.textContent || "";
+    const nakshatra = getElement("nakshatra")?.textContent || "";
+    const rahukaal = getElement("rahukaal")?.textContent || "";
+
+    return (
+        "🙏 आजचे मराठी पंचांग 🙏\n\n" +
+        "📅 दिनांक: " + date + "\n" +
+        "🌙 तिथी: " + tithi + "\n" +
+        "⭐ नक्षत्र: " + nakshatra + "\n" +
+        "⏰ राहुकाळ: " + rahukaal + "\n\n" +
+        "संपूर्ण पंचांग पाहण्यासाठी येथे भेट द्या:\n"
+    );
+}
+
+// 1. WHATSAPP SHARE
+
+whatsappBtn?.addEventListener("click", function () {
+
+    const url = getPanchangShareURL();
+    const message = getPanchangShareText() + url;
+
+    const whatsappURL =
+        "https://api.whatsapp.com/send?text=" +
+        encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+
+});
+
+// 2. NATIVE SHARE WEBSITE
+
+shareBtn?.addEventListener("click", async function () {
+
+    const url = getPanchangShareURL();
+
+    const shareData = {
+        title: "आजचे मराठी पंचांग",
+        text: getPanchangShareText(),
+        url: url
+    };
+
+    try {
+
+        if (navigator.share) {
+
+            await navigator.share(shareData);
+
+        } else {
+
+            await copyPanchangLink();
+
+            alert("तुमच्या ब्राउझरमध्ये Share उपलब्ध नाही. लिंक Copy केली आहे.");
+
+        }
+
+    } catch (error) {
+
+        if (error.name !== "AbortError") {
+            console.error("Native Share Error:", error);
+            alert("शेअर करता आले नाही. पुन्हा प्रयत्न करा.");
+        }
+
+    }
+
+});
+
+// 3. COPY LINK
+
+async function copyPanchangLink() {
+
+    const url = getPanchangShareURL();
+
+    try {
+
+        if (navigator.clipboard && window.isSecureContext) {
+
+            await navigator.clipboard.writeText(url);
+
+        } else {
+
+            const textarea = document.createElement("textarea");
+
+            textarea.value = url;
+            textarea.style.position = "fixed";
+            textarea.style.left = "-9999px";
+
+            document.body.appendChild(textarea);
+
+            textarea.focus();
+            textarea.select();
+
+            const success = document.execCommand("copy");
+
+            textarea.remove();
+
+            if (!success) {
+                throw new Error("Copy failed");
+            }
+
+        }
+
+        alert("🙏 पंचांगाची लिंक Copy झाली!");
+
+    } catch (error) {
+
+        console.error("Copy Error:", error);
+        alert("लिंक Copy झाली नाही. कृपया पुन्हा प्रयत्न करा.");
+
+    }
+
+}
+
+copyBtn?.addEventListener("click", copyPanchangLink);
