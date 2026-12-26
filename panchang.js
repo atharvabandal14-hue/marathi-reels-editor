@@ -809,127 +809,63 @@ loadPanchang();
    PANCHANG SHARE FUNCTIONALITY
 ========================================= */
 
-const whatsappBtn = getElement("whatsappShare");
-const shareBtn = getElement("shareButton");
-const copyBtn = getElement("copyButton");
+const whatsappBtn = document.getElementById("whatsappShare");
+const shareBtn = document.getElementById("shareButton");
+const copyBtn = document.getElementById("copyButton");
 
-function getPanchangShareURL() {
+function getShareURL() {
     return window.location.href.split("#")[0];
 }
 
-function getPanchangShareText() {
-    const date = getElement("currentDate")?.textContent || "";
+// WhatsApp Share
+if (whatsappBtn) {
+    whatsappBtn.addEventListener("click", function () {
+        const message = "आजचे मराठी पंचांग पाहण्यासाठी येथे भेट द्या:\n" + getShareURL();
 
-    const tithi = getElement("tithi")?.textContent || "";
-    const nakshatra = getElement("nakshatra")?.textContent || "";
-    const rahukaal = getElement("rahukaal")?.textContent || "";
+        const url = "https://wa.me/?text=" + encodeURIComponent(message);
 
-    return (
-        "🙏 आजचे मराठी पंचांग 🙏\n\n" +
-        "📅 दिनांक: " + date + "\n" +
-        "🌙 तिथी: " + tithi + "\n" +
-        "⭐ नक्षत्र: " + nakshatra + "\n" +
-        "⏰ राहुकाळ: " + rahukaal + "\n\n" +
-        "संपूर्ण पंचांग पाहण्यासाठी येथे भेट द्या:\n"
-    );
+        window.open(url, "_blank");
+    });
 }
 
-// 1. WHATSAPP SHARE
+// Website Share
+if (shareBtn) {
+    shareBtn.addEventListener("click", async function () {
+        const data = {
+            title: "आजचे मराठी पंचांग",
+            text: "आजचे संपूर्ण मराठी पंचांग येथे पहा.",
+            url: getShareURL()
+        };
 
-whatsappBtn?.addEventListener("click", function () {
-
-    const url = getPanchangShareURL();
-    const message = getPanchangShareText() + url;
-
-    const whatsappURL =
-        "https://api.whatsapp.com/send?text=" +
-        encodeURIComponent(message);
-
-    window.open(whatsappURL, "_blank");
-
-});
-
-// 2. NATIVE SHARE WEBSITE
-
-shareBtn?.addEventListener("click", async function () {
-
-    const url = getPanchangShareURL();
-
-    const shareData = {
-        title: "आजचे मराठी पंचांग",
-        text: getPanchangShareText(),
-        url: url
-    };
-
-    try {
-
-        if (navigator.share) {
-
-            await navigator.share(shareData);
-
-        } else {
-
-            await copyPanchangLink();
-
-            alert("तुमच्या ब्राउझरमध्ये Share उपलब्ध नाही. लिंक Copy केली आहे.");
-
-        }
-
-    } catch (error) {
-
-        if (error.name !== "AbortError") {
-            console.error("Native Share Error:", error);
-            alert("शेअर करता आले नाही. पुन्हा प्रयत्न करा.");
-        }
-
-    }
-
-});
-
-// 3. COPY LINK
-
-async function copyPanchangLink() {
-
-    const url = getPanchangShareURL();
-
-    try {
-
-        if (navigator.clipboard && window.isSecureContext) {
-
-            await navigator.clipboard.writeText(url);
-
-        } else {
-
-            const textarea = document.createElement("textarea");
-
-            textarea.value = url;
-            textarea.style.position = "fixed";
-            textarea.style.left = "-9999px";
-
-            document.body.appendChild(textarea);
-
-            textarea.focus();
-            textarea.select();
-
-            const success = document.execCommand("copy");
-
-            textarea.remove();
-
-            if (!success) {
-                throw new Error("Copy failed");
+        try {
+            if (navigator.share) {
+                await navigator.share(data);
+            } else {
+                await navigator.clipboard.writeText(data.url);
+                alert("Website Link कॉपी झाली!");
             }
-
+        } catch (error) {
+            console.log("Share error:", error);
         }
-
-        alert("🙏 पंचांगाची लिंक Copy झाली!");
-
-    } catch (error) {
-
-        console.error("Copy Error:", error);
-        alert("लिंक Copy झाली नाही. कृपया पुन्हा प्रयत्न करा.");
-
-    }
-
+    });
 }
 
-copyBtn?.addEventListener("click", copyPanchangLink);
+// Copy Link
+if (copyBtn) {
+    copyBtn.addEventListener("click", async function () {
+        try {
+            await navigator.clipboard.writeText(getShareURL());
+            alert("Link Successfully Copied!");
+        } catch (error) {
+            const temp = document.createElement("textarea");
+            temp.value = getShareURL();
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand("copy");
+            temp.remove();
+
+            alert("Link Copied!");
+        }
+    });
+}
+   
