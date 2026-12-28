@@ -994,3 +994,25 @@ if (document.readyState === "loading") {
 } else {
     initializePanchang();
 }
+document.addEventListener("DOMContentLoaded", function () {
+
+    const whatsappButton = document.getElementById("whatsappShare");
+
+    if (!whatsappButton) {
+        console.error("WhatsApp button not found!");
+        return;
+    }
+
+    whatsappButton.addEventListener("click", function () {
+
+        const message = getShareText();
+
+        const whatsappURL =
+            "https://wa.me/?text=" +
+            encodeURIComponent(message);
+
+        window.location.href = whatsappURL;
+
+    });
+
+});
