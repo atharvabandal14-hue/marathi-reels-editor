@@ -994,9 +994,3 @@ if (document.readyState === "loading") {
 } else {
     initializePanchang();
 }
-bindClick("whatsappButton", function () {
-    const url = "https://wa.me/?text=" +
-        encodeURIComponent(getShareText());
-
-    window.open(url, "_blank", "noopener,noreferrer");
-});
