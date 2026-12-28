@@ -662,7 +662,7 @@ function displayHeader(dateKey) {
         picker.value = dateKey;
     }
 
-    setText("year", new Date().getFullYear());
+    setText("year", parseDateKey(dateKey).year);
 }
 
 
