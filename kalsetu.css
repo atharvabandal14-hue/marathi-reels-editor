@@ -419,3 +419,47 @@ footer a {
         grid-template-columns: 1fr;
     }
 }
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px auto;
+  padding: 15px;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.whatsapp-btn {
+  background: #25D366;
+  color: #fff;
+}
+
+.share-btn {
+  background: #a84300;
+  color: #fff;
+}
+
+.home-btn {
+  background: #fff1d6;
+  color: #702900;
+  border: 1px solid #e9a52b;
+}
+
+.action-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
