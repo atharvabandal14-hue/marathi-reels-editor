@@ -754,3 +754,39 @@ if ($("topBtn")) {
 /* START */
 
 initialize();
+const currentURL = window.location.href;
+const pageTitle = document.title;
+
+// WhatsApp Share
+const whatsappBtn = document.getElementById("whatsappShare");
+
+if (whatsappBtn) {
+  const message = encodeURIComponent(
+    pageTitle + "\n\nहे पेज नक्की पहा:\n" + currentURL
+  );
+
+  whatsappBtn.href = "https://wa.me/?text=" + message;
+}
+
+// Share Link
+const shareBtn = document.getElementById("shareLink");
+
+if (shareBtn) {
+  shareBtn.addEventListener("click", async () => {
+    try {
+      if (navigator.share) {
+        await navigator.share({
+          title: pageTitle,
+          url: currentURL
+        });
+      } else {
+        await navigator.clipboard.writeText(currentURL);
+        alert("Page link copied successfully!");
+      }
+    } catch (error) {
+      if (error.name !== "AbortError") {
+        alert("Unable to share link. Please try again.");
+      }
+    }
+  });
+}
