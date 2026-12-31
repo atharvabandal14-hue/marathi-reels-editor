@@ -1474,3 +1474,33 @@ button:focus-visible {
     }
 }
 
+.bhakti-card {
+  display: block;
+  text-decoration: none;
+  background: #fff8e8;
+  color: #4a2000;
+  padding: 20px;
+  border: 1px solid #e9a52b;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.bhakti-card .card-icon {
+  font-size: 35px;
+}
+
+.bhakti-card h3 {
+  color: #a84300;
+  margin: 10px 0;
+}
+
+.bhakti-card p {
+  font-size: 14px;
+}
+
+.bhakti-card span {
+  display: inline-block;
+  margin-top: 12px;
+  color: #a84300;
+  font-weight: 700;
+}
