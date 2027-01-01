@@ -1,16 +1,14 @@
 
 "use strict";
 
-/* =========================================
-   KALSETU - DRik PANCHANG ENGINE
+/* ==========================================
+   KALSETU PANCHANG ENGINE
    Astronomy Engine 2.1.19
-   Default: Pune, India
-   Time zone: Asia/Kolkata
-   Sidereal reference: Lahiri approximation
-========================================= */
+   Default City: Pune
+   Time Zone: IST
+========================================== */
 
 const TIME_ZONE = "Asia/Kolkata";
-const IST_OFFSET = 330;
 const DEG = Math.PI / 180;
 const MINUTE = 60000;
 const DAY = 86400000;
@@ -45,10 +43,11 @@ const tithiNames = [
 const nakshatras = [
     "अश्विनी", "भरणी", "कृत्तिका", "रोहिणी",
     "मृगशीर्ष", "आर्द्रा", "पुनर्वसू", "पुष्य",
-    "आश्लेषा", "मघा", "पूर्वाफाल्गुनी", "उत्तराफाल्गुनी",
-    "हस्त", "चित्रा", "स्वाती", "विशाखा",
-    "अनुराधा", "ज्येष्ठा", "मूळ", "पूर्वाषाढा",
-    "उत्तराषाढा", "श्रवण", "धनिष्ठा", "शततारका",
+    "आश्लेषा", "मघा", "पूर्वाफाल्गुनी",
+    "उत्तराफाल्गुनी", "हस्त", "चित्रा",
+    "स्वाती", "विशाखा", "अनुराधा", "ज्येष्ठा",
+    "मूळ", "पूर्वाषाढा", "उत्तराषाढा",
+    "श्रवण", "धनिष्ठा", "शततारका",
     "पूर्वाभाद्रपदा", "उत्तराभाद्रपदा", "रेवती"
 ];
 
@@ -71,12 +70,6 @@ const lunarMonths = [
     "चैत्र", "वैशाख", "ज्येष्ठ", "आषाढ",
     "श्रावण", "भाद्रपद", "आश्विन", "कार्तिक",
     "मार्गशीर्ष", "पौष", "माघ", "फाल्गुन"
-];
-
-const zodiacNames = [
-    "मेष", "वृषभ", "मिथुन", "कर्क",
-    "सिंह", "कन्या", "तूळ", "वृश्चिक",
-    "धनु", "मकर", "कुंभ", "मीन"
 ];
 
 const seasons = [
@@ -114,14 +107,6 @@ function mod(value, divisor) {
     return ((value % divisor) + divisor) % divisor;
 }
 
-function radians(value) {
-    return value * DEG;
-}
-
-function degrees(value) {
-    return value / DEG;
-}
-
 function normalize(value) {
     return mod(value, 360);
 }
@@ -147,7 +132,7 @@ function getISTParts(date) {
 function localDateToUTC(year, month, day, hour = 0) {
     return new Date(
         Date.UTC(year, month - 1, day, hour) -
-        IST_OFFSET * MINUTE
+        330 * MINUTE
     );
 }
 
@@ -159,6 +144,14 @@ function dateInputValue(date = new Date()) {
         String(p.month).padStart(2, "0"),
         String(p.day).padStart(2, "0")
     ].join("-");
+}
+
+function getWeekday(date) {
+    const p = getISTParts(date);
+
+    return new Date(
+        Date.UTC(p.year, p.month - 1, p.day)
+    ).getUTCDay();
 }
 
 function formatDate(date) {
@@ -184,41 +177,51 @@ function formatTime(date) {
     }).format(date);
 }
 
-function formatRange(start, end) {
-    if (!start || !end) return "उपलब्ध नाही";
-    return formatTime(start) + " ते " + formatTime(end);
+function formatRange(range) {
+    if (!range || !range[0] || !range[1]) {
+        return "उपलब्ध नाही";
+    }
+
+    return formatTime(range[0]) + " ते " +
+           formatTime(range[1]);
 }
 
 function setText(id, value) {
     const element = $(id);
-    if (element) element.textContent = value ?? "उपलब्ध नाही";
+
+    if (element) {
+        element.textContent =
+            value === undefined || value === null
+                ? "उपलब्ध नाही"
+                : String(value);
+    }
 }
 
-/* ASTRONOMY ENGINE CHECK */
+/* ASTRONOMY ENGINE */
 
 function checkAstronomy() {
     if (
         typeof Astronomy === "undefined" ||
-        typeof Astronomy.EclipticGeoMoon !== "function"
+        typeof Astronomy.EclipticGeoMoon !== "function" ||
+        typeof Astronomy.GeoVector !== "function"
     ) {
         throw new Error(
-            "Astronomy Engine लोड झालेले नाही. HTML मधील library script तपासा."
+            "Astronomy Engine लोड झालेले नाही. HTML मधील CDN script तपासा."
         );
     }
 }
 
-/* LAHIRI AYANAMSA APPROXIMATION */
+/* LAHIRI APPROXIMATION */
 
 function getAyanamsa(date) {
-    const jd =
-        date.getTime() / DAY + 2440587.5;
+    const jd = date.getTime() / DAY + 2440587.5;
+    const years = (jd - 2451545) / 365.2422;
 
-    const years = (jd - 2451545.0) / 365.2422;
-
-    return 23.85675 + years * (50.290966 / 3600);
+    return 23.85675 +
+        years * (50.290966 / 3600);
 }
 
-/* TROPICAL ECLIPTIC LONGITUDES */
+/* SUN AND MOON LONGITUDE */
 
 function getSolarLongitude(date) {
     const vector = Astronomy.GeoVector(
@@ -227,15 +230,23 @@ function getSolarLongitude(date) {
         true
     );
 
-    return normalize(
-        Astronomy.Ecliptic(vector).elon
-    );
+    const result = Astronomy.Ecliptic(vector);
+
+    if (!Number.isFinite(result.elon)) {
+        throw new Error("Sun longitude unavailable");
+    }
+
+    return normalize(result.elon);
 }
 
 function getLunarLongitude(date) {
-    return normalize(
-        Astronomy.EclipticGeoMoon(date).elon
-    );
+    const result = Astronomy.EclipticGeoMoon(date);
+
+    if (!Number.isFinite(result.elon)) {
+        throw new Error("Moon longitude unavailable");
+    }
+
+    return normalize(result.elon);
 }
 
 /* SIDEREAL POSITIONS */
@@ -243,11 +254,13 @@ function getLunarLongitude(date) {
 function getPositions(date) {
     const ayan = getAyanamsa(date);
 
-    const sunTropical = getSolarLongitude(date);
-    const moonTropical = getLunarLongitude(date);
+    const sun = normalize(
+        getSolarLongitude(date) - ayan
+    );
 
-    const sun = normalize(sunTropical - ayan);
-    const moon = normalize(moonTropical - ayan);
+    const moon = normalize(
+        getLunarLongitude(date) - ayan
+    );
 
     return {
         sun,
@@ -288,41 +301,38 @@ function getKaranaName(index) {
     return karanaNames[(index - 1) % 7];
 }
 
-/* FIND NEXT PANCHANG CHANGE */
+/* NEXT CHANGE TIME */
 
 function findNextChange(startDate, type, maxHours = 48) {
     const current = getIndexes(startDate)[type];
 
-    let previousTime = startDate.getTime();
-    let foundTime = null;
+    const step = 5 * MINUTE;
+    let low = startDate.getTime();
+    let high = null;
 
-    const step = 10 * MINUTE;
-    const limit = previousTime + maxHours * 3600000;
+    const limit = low + maxHours * 3600000;
 
     for (
-        let time = previousTime + step;
+        let time = low + step;
         time <= limit;
         time += step
     ) {
-        const index = getIndexes(new Date(time))[type];
-
-        if (index !== current) {
-            foundTime = time;
+        if (
+            getIndexes(new Date(time))[type] !== current
+        ) {
+            high = time;
             break;
         }
     }
 
-    if (!foundTime) return null;
-
-    let low = previousTime;
-    let high = foundTime;
+    if (high === null) return null;
 
     while (high - low > 1000) {
         const middle = Math.floor((low + high) / 2);
 
-        const index = getIndexes(new Date(middle))[type];
-
-        if (index === current) {
+        if (
+            getIndexes(new Date(middle))[type] === current
+        ) {
             low = middle;
         } else {
             high = middle;
@@ -344,7 +354,7 @@ function getRiseSet(date, city, body, direction) {
 
         const p = getISTParts(date);
 
-        const start = localDateToUTC(
+        const midnight = localDateToUTC(
             p.year,
             p.month,
             p.day
@@ -354,19 +364,23 @@ function getRiseSet(date, city, body, direction) {
             body,
             observer,
             direction,
-            start,
+            midnight,
             1,
             0
         );
 
-        return result ? result.ToDate() : null;
+        // Astronomy Engine AstroTime exposes its Date as .date.
+        return result && result.date instanceof Date
+            ? result.date
+            : null;
+
     } catch (error) {
-        console.warn("Rise/set calculation:", error);
+        console.warn("Rise/set:", error);
         return null;
     }
 }
 
-/* DAY TIME SEGMENTS */
+/* RAHUKAAL / YAMAGANDA / GULIKA */
 
 const rahuSegments = [8, 2, 7, 5, 6, 4, 3];
 const yamaSegments = [5, 4, 3, 2, 1, 7, 6];
@@ -379,11 +393,13 @@ function getSegment(sunrise, sunset, weekday, table) {
         (sunset.getTime() - sunrise.getTime()) / 8;
 
     const start =
-        sunrise.getTime() + (table[weekday] - 1) * duration;
+        sunrise.getTime() +
+        (table[weekday] - 1) * duration;
 
-    const end = start + duration;
-
-    return [new Date(start), new Date(end)];
+    return [
+        new Date(start),
+        new Date(start + duration)
+    ];
 }
 
 /* ABHIJIT MUHURTA */
@@ -400,112 +416,50 @@ function getAbhijit(sunrise, sunset) {
     ];
 }
 
-/* AYANA AND RITU */
+/* AYANA AND SEASON */
 
-function getAyana(siderealSun) {
-    return siderealSun >= 270 || siderealSun < 90
+function getAyana(sun) {
+    return sun >= 270 || sun < 90
         ? "उत्तरायण"
         : "दक्षिणायन";
 }
 
-function getRitu(siderealSun) {
-    return seasons[Math.floor(siderealSun / 30)];
+function getRitu(sun) {
+    return seasons[Math.floor(sun / 30)];
 }
 
-/* SAMVATSARA - APPROXIMATE YEAR CYCLE */
+/* SAMVATSARA */
 
 function getSamvatsara(date) {
     const p = getISTParts(date);
 
-    // Traditional new year generally falls around March/April.
+    // Before the traditional new year, previous cycle applies.
     const cycleYear = p.month < 4
         ? p.year - 1
         : p.year;
 
-    const index = mod(cycleYear - 1987, 60);
-
-    return samvatsaras[index];
+    return samvatsaras[mod(cycleYear - 1987, 60)];
 }
 
-/* LUNAR MONTH */
-
-function findFullMoon(date) {
-    const start = date.getTime();
-    const phase = getPositions(date).elongation;
-
-    // Search in the direction of the nearest relevant full moon.
-    const direction = phase < 180 ? 1 : -1;
-
-    let previous = start;
-    let found = null;
-
-    for (
-        let t = start + direction * 6 * 3600000;
-        Math.abs(t - start) <= 18 * DAY;
-        t += direction * 6 * 3600000
-    ) {
-        const angle = getPositions(new Date(t)).elongation;
-
-        if (
-            (direction === 1 && angle >= 180 && angle < 192) ||
-            (direction === -1 && angle < 180)
-        ) {
-            found = t;
-            break;
-        }
-
-        previous = t;
-    }
-
-    if (!found) return null;
-
-    let low = Math.min(previous, found);
-    let high = Math.max(previous, found);
-
-    // Find the 180-degree full-moon boundary.
-    for (let i = 0; i < 35; i++) {
-        const mid = (low + high) / 2;
-        const angle = getPositions(new Date(mid)).elongation;
-
-        if (direction === 1) {
-            if (angle < 180) low = mid;
-            else high = mid;
-        } else {
-            if (angle >= 180) low = mid;
-            else high = mid;
-        }
-    }
-
-    return new Date((low + high) / 2);
-}
+/* LUNAR MONTH - APPROXIMATE */
 
 function getLunarMonths(date) {
-    const fullMoon = findFullMoon(date);
+    const p = getPositions(date);
 
-    if (!fullMoon) {
-        return {
-            amanta: "गणना उपलब्ध नाही",
-            purnimanta: "गणना उपलब्ध नाही"
-        };
-    }
+    // Solar sign based estimate; exact adhik-maas and
+    // Amanta/Purnimanta determination needs new-moon
+    // and solar-ingress boundary calculations.
+    const sign = Math.floor(p.sun / 30);
 
-    const sun = getPositions(fullMoon).sun;
-    const signIndex = Math.floor(sun / 30);
-
-    const amanta = lunarMonths[signIndex];
-
-    const current = getIndexes(date).tithi;
-    const purnimantaIndex = current >= 15
-        ? (signIndex + 1) % 12
-        : signIndex;
+    const monthIndex = mod(sign - 0, 12);
 
     return {
-        amanta,
-        purnimanta: lunarMonths[purnimantaIndex]
+        amanta: lunarMonths[monthIndex],
+        purnimanta: lunarMonths[monthIndex]
     };
 }
 
-/* MAIN PANCHANG CALCULATION */
+/* MAIN CALCULATION */
 
 function calculatePanchang(date, city) {
     checkAstronomy();
@@ -518,26 +472,6 @@ function calculatePanchang(date, city) {
         date, city, Astronomy.Body.Sun, -1
     );
 
-    // Traditional daily Panchang is evaluated at local sunrise.
-    // If sunrise is unavailable, use 12:00 IST.
-    const referenceTime = sunrise || localDateToUTC(
-        ...Object.values(getISTParts(date)),
-        12
-    );
-
-    const positions = getPositions(referenceTime);
-    const indexes = getIndexes(referenceTime);
-
-    const weekday = date.getUTCDay() === 0
-        ? 0
-        : getISTParts(date).day === null
-            ? date.getDay()
-            : new Date(
-                Date.UTC(
-                    ...Object.values(getISTParts(date))
-                )
-            ).getUTCDay();
-
     const moonrise = getRiseSet(
         date, city, Astronomy.Body.Moon, +1
     );
@@ -545,6 +479,19 @@ function calculatePanchang(date, city) {
     const moonset = getRiseSet(
         date, city, Astronomy.Body.Moon, -1
     );
+
+    const parts = getISTParts(date);
+
+    const referenceTime = sunrise || localDateToUTC(
+        parts.year,
+        parts.month,
+        parts.day,
+        12
+    );
+
+    const positions = getPositions(referenceTime);
+    const indexes = getIndexes(referenceTime);
+    const weekday = getWeekday(date);
 
     const tithiEnd = findNextChange(
         referenceTime, "tithi", 36
@@ -562,24 +509,11 @@ function calculatePanchang(date, city) {
         referenceTime, "karana", 24
     );
 
-    const rahu = getSegment(
-        sunrise, sunset, weekday, rahuSegments
-    );
-
-    const yama = getSegment(
-        sunrise, sunset, weekday, yamaSegments
-    );
-
-    const gulika = getSegment(
-        sunrise, sunset, weekday, gulikaSegments
-    );
-
-    const abhijit = getAbhijit(sunrise, sunset);
-
     const months = getLunarMonths(referenceTime);
 
     return {
         weekday,
+
         sunrise,
         sunset,
         moonrise,
@@ -587,6 +521,7 @@ function calculatePanchang(date, city) {
 
         tithi: getTithiName(indexes.tithi),
         tithiEnd,
+
         paksha: indexes.tithi < 15
             ? "शुक्ल पक्ष"
             : "कृष्ण पक्ष",
@@ -608,29 +543,49 @@ function calculatePanchang(date, city) {
         amanta: months.amanta,
         purnimanta: months.purnimanta,
 
-        rahu,
-        yama,
-        gulika,
-        abhijit,
+        rahu: getSegment(
+            sunrise, sunset, weekday, rahuSegments
+        ),
+
+        yama: getSegment(
+            sunrise, sunset, weekday, yamaSegments
+        ),
+
+        gulika: getSegment(
+            sunrise, sunset, weekday, gulikaSegments
+        ),
+
+        abhijit: getAbhijit(sunrise, sunset),
 
         ayanamsa: positions.ayan
     };
 }
 
-/* RENDER PANCHANG */
+/* DISPLAY PANCHANG */
 
 function displayPanchang() {
     try {
         checkAstronomy();
 
-        const dateValue = $("dateInput").value;
-        const cityKey = $("citySelect").value;
+        const dateInput = $("dateInput");
+        const citySelect = $("citySelect");
+
+        if (!dateInput || !citySelect) {
+            throw new Error("Date किंवा city input सापडला नाही.");
+        }
+
+        const dateValue = dateInput.value;
+        const cityKey = citySelect.value;
 
         if (!dateValue || !cities[cityKey]) return;
 
-        const [year, month, day] = dateValue.split("-").map(Number);
+        const [year, month, day] =
+            dateValue.split("-").map(Number);
 
-        const date = localDateToUTC(year, month, day, 12);
+        const date = localDateToUTC(
+            year, month, day, 12
+        );
+
         const city = cities[cityKey];
 
         const data = calculatePanchang(date, city);
@@ -640,13 +595,32 @@ function displayPanchang() {
 
         setText("weekday", weekdays[data.weekday]);
 
-        setText("tithi", data.tithi + " · समाप्ती: " + formatTime(data.tithiEnd));
+        setText(
+            "tithi",
+            data.tithi + " · समाप्ती: " +
+            formatTime(data.tithiEnd)
+        );
+
         setText("todayTithi", data.tithi);
         setText("todayPaksha", data.paksha);
 
-        setText("nakshatra", data.nakshatra + " · समाप्ती: " + formatTime(data.nakshatraEnd));
-        setText("yoga", data.yoga + " · समाप्ती: " + formatTime(data.yogaEnd));
-        setText("karana", data.karana + " · समाप्ती: " + formatTime(data.karanaEnd));
+        setText(
+            "nakshatra",
+            data.nakshatra + " · समाप्ती: " +
+            formatTime(data.nakshatraEnd)
+        );
+
+        setText(
+            "yoga",
+            data.yoga + " · समाप्ती: " +
+            formatTime(data.yogaEnd)
+        );
+
+        setText(
+            "karana",
+            data.karana + " · समाप्ती: " +
+            formatTime(data.karanaEnd)
+        );
 
         setText("paksha", data.paksha);
         setText("ayana", data.ayana);
@@ -664,10 +638,10 @@ function displayPanchang() {
         setText("moonrise", formatTime(data.moonrise));
         setText("moonset", formatTime(data.moonset));
 
-        setText("rahukaal", data.rahu ? formatRange(...data.rahu) : "उपलब्ध नाही");
-        setText("yamaganda", data.yama ? formatRange(...data.yama) : "उपलब्ध नाही");
-        setText("gulika", data.gulika ? formatRange(...data.gulika) : "उपलब्ध नाही");
-        setText("abhijit", data.abhijit ? formatRange(...data.abhijit) : "उपलब्ध नाही");
+        setText("rahukaal", formatRange(data.rahu));
+        setText("yamaganda", formatRange(data.yama));
+        setText("gulika", formatRange(data.gulika));
+        setText("abhijit", formatRange(data.abhijit));
 
         console.info("KalSetu Panchang:", {
             date: dateValue,
@@ -678,14 +652,15 @@ function displayPanchang() {
     } catch (error) {
         console.error("KalSetu error:", error);
 
-        setText(
-            "todayTithi",
-            "पंचांग गणनेत त्रुटी आली."
-        );
+        setText("tithi", "गणनेत त्रुटी");
+        setText("nakshatra", "गणनेत त्रुटी");
+        setText("yoga", "गणनेत त्रुटी");
+        setText("karana", "गणनेत त्रुटी");
 
+        setText("todayTithi", "पंचांग गणना उपलब्ध नाही");
         setText(
             "todayPaksha",
-            "कृपया इंटरनेट आणि Astronomy Engine तपासा."
+            "Astronomy Engine आणि HTML IDs तपासा."
         );
     }
 }
@@ -695,18 +670,27 @@ function displayPanchang() {
 function initialize() {
     const dateInput = $("dateInput");
     const citySelect = $("citySelect");
+    const showButton = $("showPanchang");
 
     if (!dateInput || !citySelect) {
-        console.error("कालसेतू HTML मधील आवश्यक IDs सापडले नाहीत.");
+        console.error("Required HTML IDs missing.");
         return;
     }
 
-    dateInput.value = dateInputValue();
+    if (!dateInput.value) {
+        dateInput.value = dateInputValue();
+    }
 
-    $("showPanchang").addEventListener(
-        "click",
-        displayPanchang
-    );
+    if (!cities[citySelect.value]) {
+        citySelect.value = "pune";
+    }
+
+    if (showButton) {
+        showButton.addEventListener(
+            "click",
+            displayPanchang
+        );
+    }
 
     dateInput.addEventListener(
         "change",
@@ -723,27 +707,36 @@ function initialize() {
 
 /* MOBILE MENU */
 
-if ($("menuBtn")) {
-    $("menuBtn").addEventListener("click", () => {
-        $("navigation").classList.toggle("active");
+function initializeMenu() {
+    const menuBtn = $("menuBtn");
+    const navigation = $("navigation");
+
+    if (!menuBtn || !navigation) return;
+
+    menuBtn.addEventListener("click", () => {
+        navigation.classList.toggle("active");
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navigation.classList.remove("active");
+        });
     });
 }
 
-document.querySelectorAll("#navigation a").forEach(link => {
-    link.addEventListener("click", () => {
-        $("navigation").classList.remove("active");
-    });
-});
-
 /* BACK TO TOP */
 
-if ($("topBtn")) {
+function initializeTopButton() {
+    const topBtn = $("topBtn");
+
+    if (!topBtn) return;
+
     window.addEventListener("scroll", () => {
-        $("topBtn").style.display =
+        topBtn.style.display =
             window.scrollY > 300 ? "block" : "none";
     });
 
-    $("topBtn").addEventListener("click", () => {
+    topBtn.addEventListener("click", () => {
         window.scrollTo({
             top: 0,
             behavior: "smooth"
@@ -751,42 +744,69 @@ if ($("topBtn")) {
     });
 }
 
-/* START */
+/* WHATSAPP AND SHARE */
 
-initialize();
-const currentURL = window.location.href;
-const pageTitle = document.title;
+function initializeShare() {
+    const currentURL = window.location.href;
+    const pageTitle = document.title;
 
-// WhatsApp Share
-const whatsappBtn = document.getElementById("whatsappShare");
+    const whatsappBtn = $("whatsappShare");
 
-if (whatsappBtn) {
-  const message = encodeURIComponent(
-    pageTitle + "\n\nहे पेज नक्की पहा:\n" + currentURL
-  );
+    if (whatsappBtn) {
+        const message = encodeURIComponent(
+            pageTitle + "\n\nहे पेज नक्की पहा:\n" +
+            currentURL
+        );
 
-  whatsappBtn.href = "https://wa.me/?text=" + message;
+        whatsappBtn.href =
+            "https://wa.me/?text=" + message;
+
+        whatsappBtn.target = "_blank";
+        whatsappBtn.rel = "noopener noreferrer";
+    }
+
+    const shareBtn = $("shareLink");
+
+    if (shareBtn) {
+        shareBtn.addEventListener("click", async () => {
+            try {
+                if (navigator.share) {
+                    await navigator.share({
+                        title: pageTitle,
+                        url: currentURL
+                    });
+                } else if (navigator.clipboard) {
+                    await navigator.clipboard.writeText(
+                        currentURL
+                    );
+
+                    alert("पेजची लिंक कॉपी झाली!");
+                } else {
+                    throw new Error("Share unavailable");
+                }
+            } catch (error) {
+                if (error.name !== "AbortError") {
+                    alert("लिंक शेअर करता आली नाही.");
+                }
+            }
+        });
+    }
 }
 
-// Share Link
-const shareBtn = document.getElementById("shareLink");
+/* START */
 
-if (shareBtn) {
-  shareBtn.addEventListener("click", async () => {
-    try {
-      if (navigator.share) {
-        await navigator.share({
-          title: pageTitle,
-          url: currentURL
-        });
-      } else {
-        await navigator.clipboard.writeText(currentURL);
-        alert("Page link copied successfully!");
-      }
-    } catch (error) {
-      if (error.name !== "AbortError") {
-        alert("Unable to share link. Please try again.");
-      }
-    }
-  });
+function startKalSetu() {
+    initialize();
+    initializeMenu();
+    initializeTopButton();
+    initializeShare();
+}
+
+if (document.readyState === "loading") {
+    document.addEventListener(
+        "DOMContentLoaded",
+        startKalSetu
+    );
+} else {
+    startKalSetu();
 }
