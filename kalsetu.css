@@ -1,13 +1,13 @@
 
 /* =====================================================
-   KALSETU - PREMIUM MARATHI PANCHANG 2027
-   Theme: Saffron | Gold | Cream
+   KALSETU | PREMIUM MARATHI PANCHANG 2027
+   Design: Saffron | Gold | Cream
    Responsive: Mobile | Tablet | Desktop
 ===================================================== */
 
 
 /* =====================================================
-   1. ROOT VARIABLES
+   01. ROOT VARIABLES
 ===================================================== */
 
 :root {
@@ -31,10 +31,10 @@
     --border: #efd4a5;
 
     --shadow:
-        0 5px 22px rgba(91, 45, 0, .09);
+        0 5px 22px rgba(91, 45, 0, .08);
 
     --shadow-hover:
-        0 12px 28px rgba(91, 45, 0, .15);
+        0 10px 26px rgba(91, 45, 0, .14);
 
     --radius: 18px;
     --transition: .25s ease;
@@ -42,7 +42,7 @@
 
 
 /* =====================================================
-   2. RESET AND GLOBAL
+   02. RESET
 ===================================================== */
 
 * {
@@ -99,14 +99,9 @@ select:focus-visible {
     color: var(--dark);
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-}
-
 
 /* =====================================================
-   3. HEADER
+   03. HEADER
 ===================================================== */
 
 .site-header {
@@ -158,7 +153,7 @@ img {
 }
 
 .brand-icon {
-    font-size: 30px;
+    font-size: 29px;
 }
 
 .brand-text {
@@ -184,7 +179,7 @@ img {
 .navigation {
     display: flex;
     align-items: center;
-    gap: 23px;
+    gap: 22px;
 }
 
 .navigation a {
@@ -238,17 +233,17 @@ img {
 
 
 /* =====================================================
-   4. HERO SECTION
+   04. HERO
 ===================================================== */
 
 .hero {
-    min-height: 380px;
+    min-height: 370px;
 
-    padding: 75px 20px;
+    padding: 70px 20px;
 
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
 
     text-align: center;
 
@@ -306,15 +301,12 @@ img {
 
     font-size: 17px;
     font-weight: 700;
-
-    margin-bottom: 10px;
 }
 
 .hero h1 {
     color: #ffe4a1;
 
     font-size: clamp(32px, 6vw, 58px);
-
     font-weight: 800;
 
     margin: 12px 0;
@@ -326,18 +318,17 @@ img {
 }
 
 .hero p {
-    color: #fff8e9;
-
-    font-size: 16px;
+    max-width: 650px;
 
     margin: 12px auto 25px;
 
-    max-width: 650px;
+    color: #fff8e9;
+    font-size: 16px;
 }
 
 
 /* =====================================================
-   5. BUTTONS
+   05. BUTTONS
 ===================================================== */
 
 .primary-btn,
@@ -399,42 +390,12 @@ button:disabled {
 
 
 /* =====================================================
-   6. DATE AND CITY PANEL
-===================================================== */
-
-.date-panel {
-    width: min(900px, 92%);
-
-    margin: -30px auto 45px;
-
-    padding: 30px;
-
-    background: var(--white);
-
-    border: 1px solid var(--border);
-    border-radius: 22px;
-
-    box-shadow: var(--shadow);
-
-    position: relative;
-    z-index: 2;
-
-    text-align: center;
-}
-
-.date-panel .section-heading {
-    margin-bottom: 20px;
-}
-
-
-/* =====================================================
-   7. SECTION HEADINGS
+   06. COMMON SECTION HEADINGS
 ===================================================== */
 
 .section-heading {
     text-align: center;
-
-    margin-bottom: 28px;
+    margin-bottom: 25px;
 }
 
 .section-heading span {
@@ -449,7 +410,6 @@ button:disabled {
     color: var(--primary);
 
     font-size: clamp(22px, 5vw, 30px);
-
     font-weight: 800;
 }
 
@@ -460,19 +420,44 @@ button:disabled {
 
 
 /* =====================================================
-   8. LIVE CLOCK
+   07. DATE PANEL
+===================================================== */
+
+.date-panel {
+    width: min(900px, 92%);
+
+    margin: -30px auto 40px;
+
+    padding: 28px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    box-shadow: var(--shadow);
+
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+}
+
+
+/* =====================================================
+   08. LIVE CLOCK
 ===================================================== */
 
 .live-clock {
     display: grid;
 
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 
     gap: 12px;
 
     padding: 18px;
 
-    margin-bottom: 24px;
+    margin-bottom: 22px;
 
     background:
         linear-gradient(
@@ -517,7 +502,7 @@ button:disabled {
 
 
 /* =====================================================
-   9. DATE AND CITY SELECTORS
+   09. DATE AND CITY SELECTORS
 ===================================================== */
 
 .selectors {
@@ -554,7 +539,6 @@ button:disabled {
     padding: 12px;
 
     color: var(--text);
-
     background: var(--cream);
 
     border: 1px solid var(--border);
@@ -602,7 +586,7 @@ button:disabled {
 
 
 /* =====================================================
-   11. PANCHANG MAIN SECTION
+   11. MAIN PANCHANG SECTIONS
 ===================================================== */
 
 .panchang-section,
@@ -612,8 +596,7 @@ button:disabled {
 .festivals-section,
 .muhurat-section {
     width: min(1100px, 92%);
-
-    margin: 55px auto;
+    margin: 45px auto;
 }
 
 
@@ -622,9 +605,9 @@ button:disabled {
 ===================================================== */
 
 .selected-date-card {
-    padding: 25px;
+    padding: 23px;
 
-    margin-bottom: 24px;
+    margin-bottom: 22px;
 
     text-align: center;
 
@@ -644,17 +627,16 @@ button:disabled {
 
 .selected-date-card p {
     color: #fff5dc;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .selected-date-card h3 {
     color: #ffe2a0;
 
     font-size: clamp(21px, 4vw, 27px);
-
     font-weight: 800;
 
-    margin: 8px 0;
+    margin: 7px 0;
 }
 
 
@@ -668,9 +650,7 @@ button:disabled {
     grid-template-columns:
         repeat(3, minmax(0, 1fr));
 
-    gap: 17px;
-
-    width: 100%;
+    gap: 16px;
 }
 
 
@@ -680,9 +660,9 @@ button:disabled {
 
 .panchang-card {
     min-width: 0;
-    min-height: 160px;
+    min-height: 155px;
 
-    padding: 22px 14px;
+    padding: 19px 16px;
 
     display: flex;
     flex-direction: column;
@@ -696,12 +676,11 @@ button:disabled {
         linear-gradient(
             145deg,
             #ffffff,
-            #fffaf0
+            #fff7e9
         );
 
     border: 1px solid var(--border);
-
-    border-radius: 17px;
+    border-radius: 18px;
 
     box-shadow: var(--shadow);
 
@@ -711,7 +690,7 @@ button:disabled {
 }
 
 .panchang-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-4px);
 
     border-color: var(--gold);
 
@@ -721,8 +700,7 @@ button:disabled {
 .panchang-card span {
     display: block;
 
-    font-size: 30px;
-
+    font-size: 27px;
     margin-bottom: 5px;
 }
 
@@ -742,7 +720,6 @@ button:disabled {
     font-weight: 600;
 
     line-height: 1.8;
-
     margin-top: 4px;
 }
 
@@ -758,32 +735,31 @@ button:disabled {
 
     gap: 12px;
 
-    margin-top: 25px;
+    margin-top: 22px;
 }
 
 .today-summary > div {
-    padding: 16px 10px;
+    padding: 14px 10px;
 
     text-align: center;
 
     background: var(--cream-dark);
 
     border: 1px solid var(--border);
-
     border-radius: 14px;
 }
 
-.today-summary span {
+.today-summary span,
+.today-summary strong {
     display: block;
+}
 
+.today-summary span {
     color: var(--muted);
-
     font-size: 13px;
 }
 
 .today-summary strong {
-    display: block;
-
     color: var(--primary);
 
     font-size: 15px;
@@ -794,7 +770,7 @@ button:disabled {
 
 
 /* =====================================================
-   16. SUN AND MOON + DAILY PERIODS
+   16. SUN, MOON AND DAILY PERIODS
 ===================================================== */
 
 .info-grid {
@@ -803,14 +779,14 @@ button:disabled {
     grid-template-columns:
         repeat(3, minmax(0, 1fr));
 
-    gap: 17px;
+    gap: 16px;
 }
 
 .info-card {
     min-width: 0;
-    min-height: 155px;
+    min-height: 145px;
 
-    padding: 22px 14px;
+    padding: 19px 14px;
 
     display: flex;
     flex-direction: column;
@@ -824,11 +800,10 @@ button:disabled {
         linear-gradient(
             145deg,
             #ffffff,
-            #fffaf0
+            #fff7e9
         );
 
     border: 1px solid var(--border);
-
     border-radius: 17px;
 
     box-shadow: var(--shadow);
@@ -839,7 +814,7 @@ button:disabled {
 }
 
 .info-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-4px);
 
     border-color: var(--gold);
 
@@ -847,7 +822,7 @@ button:disabled {
 }
 
 .info-card span {
-    font-size: 28px;
+    font-size: 27px;
     margin-bottom: 5px;
 }
 
@@ -867,10 +842,7 @@ button:disabled {
     font-weight: 600;
 
     line-height: 1.7;
-
     margin-top: 4px;
-
-    overflow-wrap: anywhere;
 }
 
 
@@ -881,25 +853,54 @@ button:disabled {
 .calendar-section > p,
 .festivals-section > p,
 .muhurat-section > p {
-    text-align: center;
+    color: var(--text);
 
-    color: var(--muted);
+    text-align: center;
 
     margin-bottom: 20px;
 }
+
+
+/* CALENDAR TWO-COLUMN LAYOUT */
 
 .calendar-info {
     display: grid;
 
     grid-template-columns: repeat(2, minmax(0, 1fr));
 
-    gap: 17px;
+    gap: 15px;
+
+    align-items: stretch;
+}
+
+.calendar-info .info-card {
+    min-height: 125px;
+
+    padding: 20px;
+
+    align-items: flex-start;
+    text-align: left;
+    justify-content: center;
+
+    background: var(--cream-dark);
+}
+
+.calendar-info .info-card h3 {
+    font-size: 18px;
+}
+
+.calendar-info .info-card p {
+    font-size: 15px;
 }
 
 
 /* =====================================================
-   18. FESTIVAL SECTION
+   18. FESTIVALS
 ===================================================== */
+
+.festivals-section {
+    margin-top: 45px;
+}
 
 .festival-list {
     padding: 22px;
@@ -909,7 +910,6 @@ button:disabled {
     background: var(--white);
 
     border: 1px solid var(--border);
-
     border-radius: 17px;
 
     box-shadow: var(--shadow);
@@ -922,11 +922,11 @@ button:disabled {
 
 
 /* =====================================================
-   19. MUHURAT SECTION
+   19. MUHURAT
 ===================================================== */
 
 .muhurat-section {
-    padding: 25px;
+    padding: 24px;
 
     background:
         linear-gradient(
@@ -936,7 +936,6 @@ button:disabled {
         );
 
     border: 1px solid var(--border);
-
     border-radius: 18px;
 
     box-shadow: var(--shadow);
@@ -950,14 +949,13 @@ button:disabled {
 .disclaimer {
     width: min(1000px, 92%);
 
-    margin: 55px auto;
+    margin: 40px auto;
 
     padding: 25px;
 
     background: #fff0d4;
 
     border: 1px solid var(--border);
-
     border-radius: 18px;
 
     box-shadow: var(--shadow);
@@ -966,7 +964,8 @@ button:disabled {
 .disclaimer h2 {
     color: var(--primary);
 
-    font-size: 21px;
+    font-size: 23px;
+    font-weight: 800;
 
     margin-bottom: 8px;
 }
@@ -974,8 +973,7 @@ button:disabled {
 .disclaimer p {
     color: var(--text);
 
-    font-size: 14px;
-
+    font-size: 15px;
     line-height: 1.9;
 }
 
@@ -987,7 +985,7 @@ button:disabled {
 .site-footer {
     width: 100%;
 
-    margin-top: 60px;
+    margin-top: 50px;
 
     padding: 35px 15px;
 
@@ -1012,7 +1010,7 @@ button:disabled {
 }
 
 .site-footer p {
-    margin: 6px 0;
+    margin: 7px 0;
     font-size: 14px;
 }
 
@@ -1026,7 +1024,7 @@ button:disabled {
 
     gap: 22px;
 
-    margin: 15px 0;
+    margin: 16px 0;
 }
 
 .footer-links a {
@@ -1046,12 +1044,10 @@ button:disabled {
     position: fixed;
 
     left: 15px;
-    bottom: 20px;
+    bottom: 18px;
 
     display: flex;
     align-items: center;
-
-    flex-wrap: wrap;
 
     gap: 9px;
 
@@ -1059,14 +1055,17 @@ button:disabled {
 }
 
 .floating-actions button {
-    padding: 11px 16px;
+    display: inline-flex;
 
-    border: none;
+    align-items: center;
+    justify-content: center;
 
+    padding: 11px 17px;
+
+    border: 1px solid rgba(255,255,255,.15);
     border-radius: 30px;
 
     background: var(--primary);
-
     color: white;
 
     font-size: 13px;
@@ -1099,11 +1098,9 @@ button:disabled {
     height: 50px;
 
     border: none;
-
     border-radius: 50%;
 
     background: var(--primary);
-
     color: white;
 
     font-size: 26px;
@@ -1153,8 +1150,8 @@ button:disabled {
     /* HEADER */
 
     .site-header {
-        padding: 12px 5%;
         min-height: 65px;
+        padding: 12px 5%;
     }
 
     .brand-text strong {
@@ -1182,9 +1179,6 @@ button:disabled {
         align-items: stretch;
 
         gap: 0;
-
-        box-shadow:
-            0 8px 15px #54200033;
     }
 
     .navigation.active {
@@ -1196,8 +1190,7 @@ button:disabled {
 
         font-size: 15px;
 
-        border-bottom:
-            1px solid #ffffff22;
+        border-bottom: 1px solid #ffffff22;
     }
 
     .navigation a::after {
@@ -1208,8 +1201,8 @@ button:disabled {
     /* HERO */
 
     .hero {
-        min-height: 310px;
-        padding: 55px 18px;
+        min-height: 300px;
+        padding: 50px 18px;
     }
 
     .hero h1 {
@@ -1234,7 +1227,7 @@ button:disabled {
     }
 
 
-    /* PANCHANG */
+    /* SECTION SPACING */
 
     .panchang-section,
     .sun-moon-section,
@@ -1242,8 +1235,11 @@ button:disabled {
     .calendar-section,
     .festivals-section,
     .muhurat-section {
-        margin: 40px auto;
+        margin: 35px auto;
     }
+
+
+    /* PANCHANG CARDS */
 
     .panchang-grid,
     .info-grid {
@@ -1255,8 +1251,8 @@ button:disabled {
 
     .panchang-card,
     .info-card {
-        min-height: 145px;
-        padding: 17px 9px;
+        min-height: 140px;
+        padding: 15px 10px;
     }
 
     .panchang-card span,
@@ -1266,12 +1262,19 @@ button:disabled {
 
     .panchang-card h3,
     .info-card h3 {
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .panchang-card p,
     .info-card p {
         font-size: 13px;
+    }
+
+
+    /* SELECTED DATE */
+
+    .selected-date-card {
+        padding: 20px 12px;
     }
 
 
@@ -1293,14 +1296,26 @@ button:disabled {
     /* CALENDAR */
 
     .calendar-info {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+    .calendar-info .info-card {
+        min-height: 110px;
+        padding: 14px;
+    }
+
+    .calendar-info .info-card h3 {
+        font-size: 16px;
     }
 
 
-    /* OTHER SECTIONS */
+    /* DISCLAIMER */
 
-    .muhurat-section,
-    .disclaimer {
+    .disclaimer,
+    .muhurat-section {
         padding: 19px;
     }
 
@@ -1321,7 +1336,7 @@ button:disabled {
     }
 
     .floating-actions button {
-        padding: 9px 12px;
+        padding: 9px 13px;
         font-size: 12px;
     }
 
@@ -1339,11 +1354,12 @@ button:disabled {
     }
 
     .hero h1 {
-        font-size: 29px;
+        font-size: 28px;
     }
 
     .panchang-grid,
-    .info-grid {
+    .info-grid,
+    .calendar-info {
         grid-template-columns: 1fr;
     }
 
@@ -1367,15 +1383,11 @@ button:disabled {
         width: 100%;
     }
 
-    .calendar-info {
-        grid-template-columns: 1fr;
-    }
-
 }
 
 
 /* =====================================================
-   27. REDUCED MOTION ACCESSIBILITY
+   27. ACCESSIBILITY
 ===================================================== */
 
 @media (prefers-reduced-motion: reduce) {
