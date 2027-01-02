@@ -1,16 +1,49 @@
 
+/* ==========================================
+   KALSETU - PREMIUM MARATHI PANCHANG
+   Theme: Saffron | Gold | Cream
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap');
+
+
+/* ==========================================
+   ROOT VARIABLES
+========================================== */
+
 :root {
     --primary: #963b00;
+    --primary-dark: #682700;
+    --primary-light: #bd5700;
+
     --dark: #542000;
     --orange: #e87500;
     --gold: #d9a52c;
     --light-gold: #ffe4a6;
+
     --cream: #fff8e9;
+    --cream-dark: #fff0d4;
     --white: #ffffff;
+
     --text: #43230e;
+    --muted: #896b4e;
+
     --border: #efd4a5;
-    --shadow: 0 5px 22px rgba(91, 45, 0, .10);
+
+    --shadow:
+        0 5px 22px rgba(91, 45, 0, .09);
+
+    --shadow-hover:
+        0 12px 28px rgba(91, 45, 0, .15);
+
+    --radius: 18px;
+    --transition: .25s ease;
 }
+
+
+/* ==========================================
+   RESET
+========================================== */
 
 * {
     margin: 0;
@@ -24,10 +57,17 @@ html {
 }
 
 body {
-    font-family: "Noto Sans Devanagari", "Mukta", Arial, sans-serif;
+    font-family:
+        "Noto Sans Devanagari",
+        "Mukta",
+        Arial,
+        sans-serif;
+
     background: var(--cream);
     color: var(--text);
+
     line-height: 1.8;
+    overflow-x: hidden;
 }
 
 a {
@@ -35,8 +75,14 @@ a {
     text-decoration: none;
 }
 
-button, input, select {
+button,
+input,
+select {
     font: inherit;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
 }
 
 button:focus-visible,
@@ -47,27 +93,52 @@ select:focus-visible {
     outline-offset: 3px;
 }
 
-/* HEADER */
+::selection {
+    background: var(--light-gold);
+    color: var(--dark);
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
 
 .header {
-    min-height: 70px;
+    min-height: 72px;
+
     padding: 12px 6%;
-    background: linear-gradient(110deg, #692800, #b94d00);
-    color: white;
+
+    background:
+        linear-gradient(
+            110deg,
+            #692800,
+            #963b00,
+            #b94d00
+        );
+
+    color: var(--white);
+
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     gap: 20px;
+
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 3px 15px #54200033;
+
+    box-shadow:
+        0 3px 15px rgba(84, 32, 0, .2);
 }
 
 .brand {
     font-size: 23px;
     font-weight: 800;
     color: #ffe3a1;
+
+    white-space: nowrap;
+    letter-spacing: .5px;
 }
 
 .header nav {
@@ -79,50 +150,120 @@ select:focus-visible {
 .header nav a {
     font-size: 14px;
     font-weight: 600;
-    transition: .2s;
+
+    position: relative;
+
+    transition: var(--transition);
+}
+
+.header nav a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--light-gold);
+
+    transition: var(--transition);
 }
 
 .header nav a:hover {
-    color: #ffd27b;
+    color: var(--light-gold);
+}
+
+.header nav a:hover::after {
+    width: 100%;
 }
 
 .menu-btn {
     display: none;
+
     border: 0;
     color: white;
     background: transparent;
-    font-size: 26px;
+
+    font-size: 27px;
     cursor: pointer;
 }
 
-/* HERO */
+
+/* ==========================================
+   HERO
+========================================== */
 
 .hero {
-    min-height: 360px;
-    padding: 70px 20px;
+    min-height: 370px;
+
+    padding: 75px 20px;
+
     text-align: center;
     color: white;
+
     background:
-        radial-gradient(circle at center, #ffb52c55, transparent 55%),
-        linear-gradient(135deg, #762b00, #d66a00, #8b3300);
+        radial-gradient(
+            circle at center,
+            #ffb52c55,
+            transparent 55%
+        ),
+        linear-gradient(
+            135deg,
+            #762b00,
+            #d66a00,
+            #8b3300
+        );
+
     display: flex;
     justify-content: center;
     align-items: center;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+    content: "✦";
+
+    position: absolute;
+
+    color: #ffe4a155;
+    font-size: 90px;
+}
+
+.hero::before {
+    top: 15px;
+    left: 8%;
+}
+
+.hero::after {
+    bottom: 10px;
+    right: 8%;
 }
 
 .hero-content {
     max-width: 750px;
+    position: relative;
+    z-index: 1;
 }
 
 .eyebrow {
     color: #ffe2a1;
     letter-spacing: 1px;
+    font-weight: 600;
 }
 
 .hero h1 {
     font-size: clamp(40px, 8vw, 68px);
     color: #ffe4a1;
     margin: 12px 0;
+
+    text-shadow:
+        0 4px 15px rgba(0, 0, 0, .2);
 }
 
 .hero h2 {
@@ -131,91 +272,256 @@ select:focus-visible {
 }
 
 .hero p {
-    margin-bottom: 22px;
+    margin-bottom: 24px;
+    color: #fff8e9;
 }
 
-/* BUTTONS */
 
-.primary-btn {
-    display: inline-block;
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.primary-btn,
+.secondary-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
     border: none;
     border-radius: 30px;
-    background: linear-gradient(110deg, #ffd56c, #e9a12a);
-    color: #532000;
-    padding: 11px 24px;
+
+    padding: 12px 25px;
+
     font-weight: 800;
+    font-size: 15px;
+
     cursor: pointer;
-    transition: .2s;
+
+    transition: var(--transition);
+}
+
+.primary-btn {
+    background:
+        linear-gradient(
+            110deg,
+            #ffd56c,
+            #e9a12a
+        );
+
+    color: #532000;
+
+    box-shadow:
+        0 4px 12px rgba(84, 32, 0, .12);
 }
 
 .primary-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px #0002;
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 7px 18px rgba(84, 32, 0, .2);
 }
 
-/* DATE PANEL */
+.secondary-btn {
+    background: var(--cream-dark);
+
+    color: var(--primary);
+
+    border: 1px solid var(--gold);
+}
+
+.secondary-btn:hover {
+    background: var(--light-gold);
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: .65;
+    cursor: wait;
+    transform: none;
+}
+
+
+/* ==========================================
+   DATE PANEL
+========================================== */
 
 .date-panel {
     width: min(900px, 92%);
+
     margin: -30px auto 45px;
-    padding: 27px;
-    background: white;
+
+    padding: 30px;
+
+    background: var(--white);
+
     border: 1px solid var(--border);
-    border-radius: 20px;
+    border-radius: 22px;
+
     box-shadow: var(--shadow);
+
     position: relative;
+    z-index: 2;
+
     text-align: center;
 }
 
 .date-panel h2 {
     color: var(--primary);
     margin-bottom: 20px;
+    font-size: 23px;
 }
+
+
+/* ==========================================
+   LIVE CLOCK
+========================================== */
+
+.live-clock {
+    background:
+        linear-gradient(
+            135deg,
+            #fff1d6,
+            #fff9ed
+        );
+
+    border: 1px solid var(--border);
+    border-radius: 17px;
+
+    padding: 18px;
+
+    margin-bottom: 24px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 8px;
+
+    position: relative;
+}
+
+.live-clock p {
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.live-clock h3 {
+    color: var(--primary);
+
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.timezone-label {
+    grid-column: 1 / -1;
+
+    border-top: 1px solid var(--border);
+
+    padding-top: 7px;
+    margin-top: 7px;
+}
+
+
+/* ==========================================
+   DATE AND CITY SELECTORS
+========================================== */
 
 .selectors {
     display: grid;
     grid-template-columns: 1fr 1fr;
+
     gap: 18px;
+
     text-align: left;
+
     margin-bottom: 20px;
 }
 
 .selectors label {
     display: block;
+
     font-weight: 700;
+    color: var(--dark);
+
     margin-bottom: 7px;
 }
 
 .selectors input,
 .selectors select {
     width: 100%;
-    padding: 12px;
+
+    padding: 13px;
+
     border: 1px solid var(--border);
-    border-radius: 10px;
+    border-radius: 11px;
+
     background: var(--cream);
+
     color: var(--text);
+
+    outline: none;
+
+    transition: var(--transition);
+}
+
+.selectors input:focus,
+.selectors select:focus {
+    border-color: var(--orange);
+
+    box-shadow:
+        0 0 0 3px rgba(232, 117, 0, .12);
+}
+
+.date-actions {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
 }
 
 .selected-date {
-    margin-top: 10px;
-    font-size: 13px;
+    margin-top: 15px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    color: var(--primary);
 }
 
-/* SECTIONS */
+#panchangStatus {
+    margin-top: 12px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--primary);
+}
+
+
+/* ==========================================
+   COMMON SECTIONS
+========================================== */
 
 .section {
     width: min(1100px, 92%);
-    margin: 55px auto;
+
+    margin: 60px auto;
 }
 
 .section-heading {
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: 28px;
 }
 
 .section-heading span {
     display: block;
-    font-size: 30px;
+    font-size: 32px;
+    margin-bottom: 5px;
 }
 
 .section-heading h2 {
@@ -224,82 +530,188 @@ select:focus-visible {
 }
 
 .section-heading p {
-    color: #866344;
+    color: var(--muted);
     font-size: 14px;
 }
 
-/* TODAY CARD */
+
+/* ==========================================
+   TODAY PANCHANG CARD
+========================================== */
 
 .today-card {
-    background: linear-gradient(120deg, #793000, #c65a00);
+    background:
+        linear-gradient(
+            120deg,
+            #793000,
+            #c65a00
+        );
+
     color: white;
+
     text-align: center;
+
     padding: 25px;
-    border-radius: 18px;
-    margin-bottom: 22px;
+
+    border-radius: 19px;
+
+    margin-bottom: 24px;
+
     box-shadow: var(--shadow);
 }
 
 .today-card h3 {
     color: #ffe2a0;
-    font-size: 25px;
+
+    font-size: clamp(20px, 4vw, 25px);
+
     margin: 8px 0;
 }
 
-/* GRID */
+.today-card p {
+    color: #fff5dc;
+}
+
+
+/* ==========================================
+   SQUARE PANCHANG CARDS
+========================================== */
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
     gap: 17px;
 }
 
 .info-card {
-    padding: 22px 15px;
-    background: white;
+    min-height: 155px;
+
+    padding: 22px 14px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #fffaf0
+        );
+
     border: 1px solid var(--border);
-    border-radius: 16px;
+
+    border-radius: 17px;
+
     text-align: center;
+
     box-shadow: var(--shadow);
-    transition: .2s;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
     overflow-wrap: anywhere;
+
+    transition: var(--transition);
 }
 
 .info-card:hover {
-    transform: translateY(-4px);
+    transform: translateY(-5px);
+
     border-color: var(--gold);
+
+    box-shadow: var(--shadow-hover);
 }
 
 .info-card span {
-    font-size: 26px;
+    font-size: 28px;
+    margin-bottom: 5px;
 }
 
 .info-card h3 {
     color: var(--primary);
-    font-size: 16px;
+
+    font-size: 15px;
+    font-weight: 800;
+
     margin: 5px 0;
 }
 
 .info-card p {
+    color: var(--dark);
+
     font-weight: 700;
-    font-size: 15px;
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin-top: 4px;
 }
 
-/* OTHER BOXES */
 
-.calendar-box,
-.disclaimer {
-    background: white;
+/* ==========================================
+   PANCHANG TIMING DETAILS
+========================================== */
+
+.info-card p[id] {
+    word-break: normal;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================================
+   CALENDAR BOX
+========================================== */
+
+.calendar-box {
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #fff8e9
+        );
+
     border: 1px solid var(--border);
-    padding: 25px;
+
+    padding: 26px;
+
     border-radius: 18px;
+
     box-shadow: var(--shadow);
+
+    text-align: center;
 }
+
+.calendar-box h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.calendar-box p {
+    margin-bottom: 12px;
+}
+
+
+/* ==========================================
+   DISCLAIMER
+========================================== */
 
 .disclaimer {
     width: min(1000px, 92%);
-    margin: 50px auto;
+
+    margin: 55px auto;
+
     background: #fff0d4;
+
+    border: 1px solid var(--border);
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    box-shadow: var(--shadow);
 }
 
 .disclaimer h3 {
@@ -307,54 +719,174 @@ select:focus-visible {
     margin-bottom: 8px;
 }
 
-/* FOOTER */
+.disclaimer p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
 
 footer {
     text-align: center;
-    background: linear-gradient(120deg, #572000, #9a3c00);
+
+    background:
+        linear-gradient(
+            120deg,
+            #572000,
+            #9a3c00
+        );
+
     color: white;
-    padding: 30px 15px;
+
+    padding: 35px 15px;
+
     margin-top: 60px;
 }
 
 footer p:first-child {
     color: #ffdc88;
+
     font-size: 22px;
     font-weight: 800;
 }
 
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
 footer a {
     display: inline-block;
+
     margin: 10px 0;
+
     color: #ffe0a0;
+
     text-decoration: underline;
 }
 
-/* TOP BUTTON */
+
+/* ==========================================
+   SHARE BUTTONS
+========================================== */
+
+.page-actions {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 30px auto;
+
+    padding: 15px;
+
+    width: min(1000px, 95%);
+}
+
+.action-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+}
+
+.action-btn:hover {
+    transform: translateY(-3px);
+    opacity: .92;
+}
+
+.whatsapp-btn {
+    background: #25d366;
+    color: white;
+}
+
+.share-btn {
+    background: var(--primary);
+    color: white;
+}
+
+.home-btn {
+    background: var(--cream-dark);
+
+    color: #702900;
+
+    border: 1px solid var(--gold);
+}
+
+
+/* ==========================================
+   BACK TO TOP
+========================================== */
 
 #topBtn {
     display: none;
+
     position: fixed;
+
     right: 18px;
     bottom: 20px;
-    height: 45px;
-    width: 45px;
+
+    height: 46px;
+    width: 46px;
+
     border: none;
     border-radius: 50%;
+
     background: var(--primary);
+
     color: white;
+
     font-size: 25px;
+
     cursor: pointer;
+
     box-shadow: var(--shadow);
+
     z-index: 999;
+
+    transition: var(--transition);
 }
 
-/* MOBILE */
+#topBtn:hover {
+    background: var(--orange);
+    transform: translateY(-4px);
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
 
 @media (max-width: 768px) {
 
     .header {
         padding: 12px 5%;
+        min-height: 65px;
+    }
+
+    .brand {
+        font-size: 21px;
     }
 
     .menu-btn {
@@ -363,15 +895,23 @@ footer a {
 
     .header nav {
         display: none;
+
         position: absolute;
+
         top: 65px;
         left: 0;
         right: 0;
+
         background: #762d00;
+
         flex-direction: column;
         align-items: stretch;
+
         gap: 0;
+
         padding: 10px 20px;
+
+        box-shadow: 0 8px 15px #54200033;
     }
 
     .header nav.active {
@@ -380,7 +920,13 @@ footer a {
 
     .header nav a {
         padding: 12px;
-        border-bottom: 1px solid #ffffff22;
+
+        border-bottom:
+            1px solid #ffffff22;
+    }
+
+    .header nav a::after {
+        display: none;
     }
 
     .hero {
@@ -388,17 +934,30 @@ footer a {
         padding: 55px 18px;
     }
 
+    .date-panel {
+        padding: 22px 15px;
+        margin-top: -20px;
+    }
+
     .selectors {
         grid-template-columns: 1fr;
+        gap: 13px;
     }
 
     .grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
         gap: 11px;
     }
 
     .info-card {
+        min-height: 145px;
         padding: 17px 9px;
+    }
+
+    .info-card span {
+        font-size: 25px;
     }
 
     .info-card h3 {
@@ -409,57 +968,71 @@ footer a {
         font-size: 13px;
     }
 
-    .date-panel {
-        padding: 20px 15px;
+    .section {
+        margin: 45px auto;
+    }
+
+    .calendar-box,
+    .disclaimer {
+        padding: 19px;
+    }
+
+    .page-actions {
+        gap: 10px;
+    }
+
+    .action-btn {
+        padding: 11px 15px;
+        font-size: 13px;
     }
 }
 
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
 @media (max-width: 360px) {
+
     .grid {
         grid-template-columns: 1fr;
     }
-}
-.page-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin: 25px auto;
-  padding: 15px;
+
+    .live-clock {
+        grid-template-columns: 1fr;
+    }
+
+    .timezone-label {
+        grid-column: 1;
+    }
+
+    .date-actions {
+        flex-direction: column;
+    }
+
+    .date-actions button {
+        width: 100%;
+    }
+
+    .action-btn {
+        width: 100%;
+    }
+
 }
 
-.action-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 12px 20px;
-  border: none;
-  border-radius: 12px;
-  font-size: 15px;
-  font-weight: 600;
-  text-decoration: none;
-  cursor: pointer;
-  transition: 0.3s ease;
-}
 
-.whatsapp-btn {
-  background: #25D366;
-  color: #fff;
-}
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
 
-.share-btn {
-  background: #a84300;
-  color: #fff;
-}
+@media (prefers-reduced-motion: reduce) {
 
-.home-btn {
-  background: #fff1d6;
-  color: #702900;
-  border: 1px solid #e9a52b;
-}
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto;
+        transition-duration: .01ms;
+        animation-duration: .01ms;
+    }
 
-.action-btn:hover {
-  transform: translateY(-3px);
-  opacity: 0.9;
 }
